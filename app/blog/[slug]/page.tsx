@@ -56,9 +56,26 @@ export default async function BlogPostPage({
   const post = getPublishedPost(slug);
   if (!post) notFound();
 
-  const more = publishedPosts()
-    .filter((p) => p.slug !== post.slug)
-    .slice(0, 3);
+  // Related posts: same-category first, rotated by this post's index so the
+  // links spread across all posts instead of always pointing at the 3 newest.
+  // Old code (.filter(!current).slice(0, 3) on newest-first list) left 10 of
+  // 14 published posts with zero incoming links from other post pages.
+  const allPosts = publishedPosts();
+  const postIndex = allPosts.findIndex((p) => p.slug === post.slug);
+  const others = allPosts.filter((p) => p.slug !== post.slug);
+  const rotate = <T,>(list: T[], offset: number): T[] =>
+    list.length === 0
+      ? list
+      : [...list.slice(offset % list.length), ...list.slice(0, offset % list.length)];
+  const sameCategory = rotate(
+    others.filter((p) => p.category === post.category),
+    postIndex
+  );
+  const otherCategory = rotate(
+    others.filter((p) => p.category !== post.category),
+    postIndex
+  );
+  const more = [...sameCategory.slice(0, 2), ...otherCategory].slice(0, 3);
 
   return (
     <>
