@@ -286,6 +286,7 @@ export const blogPosts: BlogPost[] = [
     "category": "Guest Posting",
     "keyword": "guest posts vs niche edits",
     "publishDate": "2026-11-17",
+    "updatedDate": "2026-11-30",
     "readingMinutes": 7,
     "intro": [
       "For most websites buying their first links, the guest post is the safer first purchase. You get a new article written around your topic, you approve the content and the anchor text before anything goes live, and the link sits inside context you helped shape. A niche edit is the better second tool: it is faster and usually cheaper, and it places your link inside an article that already exists and is already indexed, which makes it ideal for pushing a specific page once you have something worth pushing.",
@@ -303,7 +304,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "What you are actually buying",
         "paragraphs": [
           "A guest post starts with a blank page. A writer produces an original article for the host website, built around a topic that suits their audience and your link. The article goes through the site's normal editorial process, it gets published, and your link appears inside it, pointing at a page you chose, with anchor text you agreed beforehand.",
-          "A niche edit, also called a link insertion, skips the writing entirely. The outreach targets articles that are already live: a guide, a roundup or a resource page that is already indexed and, ideally, already ranking. The site owner adjusts a relevant sentence or adds one, and your link joins content that search engines have already crawled and assessed."
+          "A niche edit, also called a link insertion, skips the writing entirely. The outreach targets articles that are already live: a guide, a roundup or a resource page that is already indexed and, ideally, already ranking. The site owner adjusts a relevant sentence or adds one, and your link joins content that search engines have already crawled and assessed. Our guide to what niche edits are explains the format on its own, including what makes a good insertion and the risks to watch for."
         ]
       },
       {
@@ -2161,6 +2162,783 @@ export const blogPosts: BlogPost[] = [
     "relatedService": {
       "href": "/guest-posts",
       "label": "See our guest post service"
+    }
+  },
+  {
+    "slug": "seo-audit-template",
+    "image": "/blog/seo-audit-template-worksheet.webp",
+    "imageAlt": "SEO audit template worksheet with a checklist clipboard and a magnifying glass reviewing a website page",
+    "title": "SEO Audit Template: A Practical Checklist for Any Website",
+    "seoTitle": "SEO Audit Template: A Practical Website Checklist",
+    "metaDescription": "Use this SEO audit template to check any website in a structured way: crawling, indexing, content, links and measurement, with a scoring sheet you can reuse.",
+    "excerpt": "An SEO audit template turns a vague worry about rankings into a structured check. This one covers crawling, indexing, content, links and measurement, and it works on any site.",
+    "category": "SEO",
+    "keyword": "seo audit template",
+    "publishDate": "2026-12-04",
+    "readingMinutes": 7,
+    "intro": [
+      "An SEO audit template is a structured list of checks you work through on a website, one section at a time, so nothing important is missed and the result is a clear list of fixes. Without one, audits drift. You look at a few pages, check a few scores, and finish with a vague feeling that something needs work. With one, you finish with a page by page record of what is fine, what is broken, and what to fix first.",
+      "I have audited sites for seven years, from small local businesses to ecommerce stores with thousands of pages, and the template below is the shape I return to every time. It is deliberately simple: five sections, each with a short list of checks, and a simple way to score what you find. You do not need expensive tools to start. Google Search Console and a careful read of your own pages will carry you through most of it."
+    ],
+    "keyTakeaways": [
+      "A template keeps an audit structured, so checks are recorded instead of guessed at.",
+      "Crawling and indexing come first: pages Google cannot reach cannot rank.",
+      "Content checks should judge whether each page answers a real question well.",
+      "Link checks should look at patterns across the whole profile, not single scores.",
+      "Score every check simply, then fix the highest value problems first."
+    ],
+    "sections": [
+      {
+        "heading": "What an SEO audit template should cover",
+        "paragraphs": [
+          "A useful template covers five areas: crawling and indexing, content, on page basics, links, and measurement. Each area gets its own section, and each check inside it gets a simple result: pass, fix, or investigate. That three way result matters, because it stops you spending an afternoon on a minor issue while a page that brings in enquiries sits unindexed.",
+          "Keep the template in a spreadsheet or a document you can reuse. One row per check, one column for the result, one column for the page or URL it applies to, and one column for the action. At the end you have a fix list that anyone on the team can work from, and next time you audit the site you can compare results instead of starting from scratch. If you want the fuller check by check version of this process, our SEO audit checklist walks through the same ground in more detail."
+        ]
+      },
+      {
+        "heading": "Start with crawling and indexing",
+        "paragraphs": [
+          "Open Google Search Console and look at which of your pages are indexed and which are not. Pages that should rank but are not indexed are the first problem to fix, and the cause is usually ordinary: a noindex tag left behind after development, a page blocked in robots.txt, a broken internal link, or a page that exists in your sitemap but returns an error. Work through the excluded pages report and sort the reasons before touching anything else.",
+          "Then check the sitemap itself. It should list the pages you want found, and only those pages. Old test pages, tag archives and retired products do not belong there. Also confirm that your important pages are reachable within a few clicks from the homepage, because a page buried deep in the site is crawled less often and passes less value to the pages around it."
+        ],
+        "bullets": [
+          "Indexed pages should match the pages you actually want to rank.",
+          "Check the excluded pages report and record the reason for each group.",
+          "Confirm the sitemap lists live pages only, with no errors or redirects.",
+          "Make sure key pages are a few clicks from the homepage, not buried."
+        ]
+      },
+      {
+        "heading": "Check the content page by page",
+        "paragraphs": [
+          "Read your most important pages as a customer would. Does each page answer one clear question or serve one clear purpose? Does the title and the first paragraph say what the page is about in plain language? Thin pages that repeat the same short paragraph under a different heading are a common find, and they are worth more attention than any score a tool gives you. While you read, note any missing or duplicated page titles too, and check that images carry descriptive alt text where they matter.",
+          "Look for duplication and overlap too. Two pages targeting the same question will compete with each other, and neither will rank as well as one strong page would. Where you find overlap, merge the weaker page into the stronger one and redirect it. Also check for pages with no clear purpose at all, such as old blog posts that never earned a visit. Updating, merging or removing them is part of the audit, not an afterthought."
+        ]
+      },
+      {
+        "heading": "Review links and authority honestly",
+        "paragraphs": [
+          "Export your backlinks from Search Console and look at the pattern, not the total. Which sites link to you, are they relevant to your subject, and do the links sit inside real content? A small set of relevant links from genuine sites is worth more than a long list of directory entries and footer links. Record the strongest links, because they show which pages already have support worth protecting.",
+          "Then look at your internal links. Important pages should receive links from related pages on your own site, with anchor text that describes what the reader will find. Orphan pages, pages with no internal links pointing at them, are easy to miss and easy to fix. If you also want a deeper method for judging the links pointing at your site, our guide to link audit SEO explains how to group and judge them properly."
+        ]
+      },
+      {
+        "heading": "Turn the findings into a fix list",
+        "paragraphs": [
+          "Score each check as pass, fix, or investigate, then sort the fixes by impact. Indexing problems on money pages come first, because nothing else matters until those pages can be found. After that, fix the content overlaps and the thin pages, then the on page basics, then the link gaps. Give each fix an owner and a date, even if the owner is you and the date is next week.",
+          "Finish by writing down what good looks like, so the next audit has something to compare against. Note the number of indexed pages, the top pages by clicks, and the pages that bring in enquiries or sales. When you run the template again in a few months, you will see whether the fixes moved those numbers. That comparison is the real value of the template: it turns an audit from a one off report into a record of progress."
+        ],
+        "bullets": [
+          "Fix indexing problems on money pages before anything else.",
+          "Then fix content overlaps, thin pages and on page basics.",
+          "Give every fix an owner and a date, even if both are you.",
+          "Record the baseline numbers so the next audit shows real progress."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "How long does an SEO audit take?",
+        "a": "A small site of a few dozen pages can be audited properly in a day. A larger site with hundreds or thousands of pages takes longer, because you should sample pages by type rather than reading every one. The template keeps the time honest: you work through the checks in order and stop when the list is complete."
+      },
+      {
+        "q": "Do I need paid tools to use this template?",
+        "a": "No. Google Search Console covers indexing, performance and Core Web Vitals, and a careful read of your own pages covers the content checks. Paid tools help with backlink data and crawling large sites, but they are not required to run a useful audit on a small or medium site."
+      },
+      {
+        "q": "How often should I audit my site?",
+        "a": "A full audit every six months is enough for most sites, with a shorter check after any redesign, migration or content change. If rankings drop suddenly or pages disappear from search, run the crawling and indexing section straight away rather than waiting for the next scheduled audit."
+      },
+      {
+        "q": "What is the difference between an audit template and an audit checklist?",
+        "a": "They overlap. Think of the template as the document you record results in, with rows for checks and columns for findings and actions, and the checklist as the list of checks themselves. Our SEO audit checklist covers the same checks in a step by step format."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Google Search Central: SEO starter guide",
+        "url": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide"
+      },
+      {
+        "label": "Google Search Central: Search Console beginner's guide",
+        "url": "https://developers.google.com/search/docs/monitoring-debug/search-console-start"
+      },
+      {
+        "label": "Google Search Central: Creating helpful, reliable, people-first content",
+        "url": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content"
+      },
+      {
+        "label": "Google Search Central: Build and submit a sitemap",
+        "url": "https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap"
+      }
+    ],
+    "relatedService": {
+      "href": "/services/seo",
+      "label": "See our SEO service"
+    }
+  },
+  {
+    "slug": "link-audit-seo",
+    "image": "/blog/link-audit-backlink-review.webp",
+    "imageAlt": "Backlink audit review sorting healthy green links from faded broken links above a dashboard panel",
+    "title": "Link Audit SEO: How to Review Your Backlink Profile Properly",
+    "seoTitle": "Link Audit SEO: Review Your Backlink Profile",
+    "metaDescription": "A link audit shows which backlinks help your site and which ones are noise. Learn how to export, group and judge your links, and when to leave them alone.",
+    "excerpt": "A link audit is a structured review of every site linking to yours. It shows which links help, which are harmless noise, and which few genuinely deserve action.",
+    "category": "Link Building",
+    "keyword": "link audit seo",
+    "publishDate": "2026-12-05",
+    "readingMinutes": 7,
+    "intro": [
+      "A link audit is a structured review of the websites linking to yours, done so you can see which links help your rankings, which are harmless noise, and which few genuinely deserve action. Most site owners never do one until something goes wrong: a ranking drop, a manual action, or a frightening score from a backlink tool. By then they are working under pressure, which is the worst time to judge hundreds of links.",
+      "I run link audits for clients as routine maintenance, and the process below is the one I use. It takes an export, some grouping, and honest judgement page by page. The goal is not a perfect profile. No real website has one. The goal is to know what you have, to remove or disavow only what truly needs it, and to stop worrying about the rest."
+    ],
+    "keyTakeaways": [
+      "A link audit reviews your whole backlink profile in groups, not link by link.",
+      "Export from Search Console and one backlink tool, then group by domain.",
+      "Judge links by relevance, placement and pattern, not by a single tool score.",
+      "Most low quality links are harmless noise that Google already ignores.",
+      "Disavow is a last resort, mainly for manual actions or clear link schemes."
+    ],
+    "sections": [
+      {
+        "heading": "What a link audit actually is",
+        "paragraphs": [
+          "A link audit answers three questions: who links to you, what kind of pages those links sit on, and whether the pattern looks natural or manufactured. It is not a hunt for a magic number. A site with fifty good referring domains and a clean pattern can outrank a site with five hundred messy ones, because relevance and trust matter more than volume.",
+          "The audit also gives you a baseline. Once you know which pages attract links and which domains link to you most, you can protect the good links when you redesign or move pages, and you can see whether new link building is adding anything useful. Without that baseline, every report looks like a new problem."
+        ]
+      },
+      {
+        "heading": "Export and group your links",
+        "paragraphs": [
+          "Start by exporting your links from Google Search Console, which shows the links Google has actually seen, and from one backlink tool, which usually finds more. Put them together and group by linking domain, not by individual link. A site with one domain linking to you from fifty pages is one relationship, and it should be judged once, not fifty times.",
+          "Then group the domains by type: real sites in your niche, directories, forums, social profiles, scraper sites, and anything you do not recognise. This grouping turns a list of thousands of links into a few dozen groups you can work through in an afternoon. Record the biggest groups first, because a pattern that affects a hundred links matters more than a single odd one."
+        ],
+        "bullets": [
+          "Export from Search Console and one backlink tool, then combine the lists.",
+          "Group by linking domain, so one site counts once however many links it has.",
+          "Sort domains into types: niche sites, directories, forums, scrapers, unknown.",
+          "Work through the biggest groups first, where patterns matter most."
+        ]
+      },
+      {
+        "heading": "Judge links by pattern, not by score",
+        "paragraphs": [
+          "Open a sample of pages from each group and read them like a visitor. Would a real person ever land on that page? Does the article read as if it was written for a reader, or was it assembled around a link? Is your link inside useful content, or in a footer, sidebar or author box that repeats across the whole site? Those answers tell you more than any toxicity score.",
+          "Then check the anchor text across the whole profile. A natural profile has a mix: brand names, plain URLs, generic phrases like click here, and only some keyword rich anchors. A profile where the same commercial phrase repeats dozens of times is a pattern worth investigating, because it suggests the links were built rather than earned. Our guide to toxic backlinks explains the warning signs in more detail, and it is worth reading alongside this audit."
+        ]
+      },
+      {
+        "heading": "What to do with the links you flag",
+        "paragraphs": [
+          "Most flagged links need no action at all. Scraper sites, weak directories and old blog comments are the normal mess that collects around any website, and Google is built to ignore them. Deleting or disavowing at random can remove links that were doing no harm, and it burns time you could spend building links that actually help.",
+          "For the small group that genuinely worries you, try removal first. Contact the site owner and ask for the link to be removed, and keep a note of what you asked and when. That record matters if you ever need to show Google you tried. Only consider a disavow file when there is a manual action, or a clear scheme of links you bought or built that cannot be removed. Keep the file narrow and precise, listing domains rather than single URLs where the whole domain is the problem."
+        ]
+      },
+      {
+        "heading": "When to leave links alone",
+        "paragraphs": [
+          "Leave a link alone when it comes from a real site, even a small one, and sits inside relevant content. Leave it alone when a tool scores it badly but you can see no pattern of manipulation behind it. And leave it alone when the only evidence against it is a score: tools apply their own rules, and Google does not use those scores to rank your site.",
+          "Repeat the audit every few months, and always after changing agencies or buying link building. Compare the new export with the last one and look for sudden bursts, strange anchor text and domains you do not recognise. A profile that grows steadily, with varied anchors and relevant sources, is exactly what a healthy site looks like, and a regular audit is how you prove it to yourself."
+        ],
+        "bullets": [
+          "Real sites with relevant content are worth keeping, whatever a tool says.",
+          "A bad score alone, with no pattern behind it, is not a reason to act.",
+          "Audit every few months and after any change of agency or link campaign.",
+          "Compare exports over time and watch for bursts and unfamiliar domains."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "How often should I audit my backlinks?",
+        "a": "Every few months is enough for most sites, plus a check after changing agencies, buying link building, or receiving a manual action. A sudden ranking drop that matches a link campaign is also a good reason to run one straight away."
+      },
+      {
+        "q": "How many bad links does it take to hurt a site?",
+        "a": "There is no fixed number, because Google judges patterns rather than counting individual links. A handful of junk links pointing at a normal site is rarely a problem. A large, deliberate scheme with repeated commercial anchor text is a different matter, and that is what an audit is designed to find."
+      },
+      {
+        "q": "Should I disavow links a tool marks as toxic?",
+        "a": "No, not on the strength of a score alone. Toxicity scores are created by third party tools using their own rules, and Google does not use them. Reserve disavow for a manual action or a clear link scheme you cannot remove, and be precise about which domains you include."
+      },
+      {
+        "q": "What is the difference between a link audit and checking toxic backlinks?",
+        "a": "A link audit is the full review of your whole profile: who links to you, what the pattern looks like, and what to do about it. Checking toxic backlinks is one step inside that review, focused on the links a tool has flagged. Our guide to toxic backlinks covers that step in detail if you want to understand the warning signs first."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Google Search Central: Spam policies for Google web search",
+        "url": "https://developers.google.com/search/docs/essentials/spam-policies"
+      },
+      {
+        "label": "Google Search: Disavow links to your site",
+        "url": "https://support.google.com/webmasters/answer/9044175"
+      },
+      {
+        "label": "Google Search Central: How to make your links crawlable",
+        "url": "https://developers.google.com/search/docs/crawling-indexing/links-crawlable"
+      },
+      {
+        "label": "Google Search Central: Qualify your outbound links to Google",
+        "url": "https://developers.google.com/search/docs/crawling-indexing/qualify-outbound-links"
+      }
+    ],
+    "relatedService": {
+      "href": "/link-building",
+      "label": "See our link building service"
+    }
+  }
+,
+  {
+    "slug": "digital-pr-campaigns",
+    "image": "/blog/digital-pr-campaign-coverage.webp",
+    "imageAlt": "Digital PR campaign with a megaphone broadcasting to press article cards linked back to a brand",
+    "title": "Digital PR Campaigns: How to Earn Press Coverage and Links",
+    "seoTitle": "Digital PR Campaigns: Earn Press Coverage and Links",
+    "metaDescription": "Digital PR campaigns earn links by giving journalists something worth covering. Learn how to find an angle, build the asset and pitch it without spam.",
+    "excerpt": "A digital PR campaign earns links by giving journalists something worth covering: data, a story, or a genuinely useful resource. Here is how to run one properly.",
+    "category": "Link Building",
+    "keyword": "digital pr campaigns",
+    "publishDate": "2026-12-06",
+    "readingMinutes": 7,
+    "intro": [
+      "A digital PR campaign is a planned effort to earn press coverage and links by giving journalists something worth writing about. That something is usually new data, a clear story, or a resource that helps their readers. The coverage brings links, brand mentions and referral traffic, and because a journalist chose to publish it, those links carry a weight that bought placements rarely match.",
+      "I have watched plenty of campaigns fail for the same reason: they started with the link and worked backwards. A survey with leading questions, a ranking nobody asked for, or a press release dressed up as news will not earn coverage from a good journalist. This guide explains how to build a campaign around something genuinely newsworthy, and how to pitch it without becoming spam."
+    ],
+    "keyTakeaways": [
+      "Digital PR earns links by giving journalists something worth covering.",
+      "The angle comes first: new data, a clear story, or a useful resource.",
+      "One strong asset beats five thin ones, so build it properly.",
+      "Pitch real journalists with a short, relevant email, not a blast list.",
+      "Measure coverage, links and referral traffic, then learn from the result."
+    ],
+    "sections": [
+      {
+        "heading": "What digital PR actually is",
+        "paragraphs": [
+          "Digital PR sits between traditional public relations and link building. Traditional PR chases brand mentions in print and broadcast. Link building chases links from websites. Digital PR does both at once: it earns coverage on news sites and blogs, and that coverage usually includes a link back to your site, because the journalist needs somewhere to send readers for the full story or the data.",
+          "The key difference from ordinary link building is who decides. In a guest post or a niche edit, you agree the placement with a site owner. In digital PR, a journalist decides your story is worth publishing. That independence is exactly why the links are valuable, and why the work is harder. You cannot buy the decision, so the story has to earn it."
+        ]
+      },
+      {
+        "heading": "Finding an angle worth covering",
+        "paragraphs": [
+          "A good angle is new, specific, or surprising in a way that matters to a real audience. New data is the most reliable source: a survey of your customers, an analysis of your own sales or search data, or public data you have organised into a clear finding. A local angle works well too, because regional journalists need stories about their own area and national outlets need examples that make a trend concrete.",
+          "Test the angle before you build anything. Would a journalist in your niche run this story, and would their readers care? If the answer depends on the reader already caring about your brand, it is not an angle, it is an advert. The strongest campaigns I have seen start from a question the audience already asks, then answer it with evidence nobody else has published."
+        ]
+      },
+      {
+        "heading": "Building the asset properly",
+        "paragraphs": [
+          "Once the angle is set, build one strong asset around it. That might be a short report with clear charts, an interactive page that lets readers explore the data, or a well written guide that answers the question better than anything else available. The asset lives on your site, because that is where the links should point, and it should be complete enough that a journalist can write their story from it without chasing you for basics.",
+          "Keep the asset honest. Show your method, say how many people you surveyed or where the data came from, and do not hide the limits of what you found. Journalists check sources, and a campaign that falls apart under one question does more damage than no campaign at all. If you want the wider comparison first, our guide to digital PR versus link building explains where the two approaches overlap and where they part ways."
+        ],
+        "bullets": [
+          "Build one strong asset, not five thin ones.",
+          "Host it on your site so coverage links back to you.",
+          "Show your method and your data source, and state the limits honestly.",
+          "Make sure a journalist can write the story from the asset alone."
+        ]
+      },
+      {
+        "heading": "Pitching journalists without becoming spam",
+        "paragraphs": [
+          "Find the journalists who actually cover your topic, read their recent work, and pitch them individually. The email should be short: one line that says what is new, one line that says why their readers would care, and a link to the asset. No attachments, no long press release pasted into the body, and no follow up that just repeats the first email.",
+          "Timing matters more than volume. A story tied to a season, an event, or a news cycle has a window, and pitching after that window closes wastes the work. Send the pitch, wait a few days, send one polite follow up with something new added, such as a fresh quote or a local angle, and then move on. A list of five hundred journalists who never asked to hear from you is not outreach, it is spam, and it will earn your domain a reputation you do not want."
+        ]
+      },
+      {
+        "heading": "Measuring what actually worked",
+        "paragraphs": [
+          "Count three things: coverage, links, and referral traffic. Coverage is every article that mentioned the campaign, whether it linked or not, because mentions build the brand even without a link. Links are the placements that point back to your site, and you should check that they work and that they point at the right page. Referral traffic shows whether readers actually clicked through, which is the honest test of whether the story interested anyone.",
+          "Then write down what you learned before the next campaign. Which angle got replies, which journalists responded, and which asset format was easiest to cover? Digital PR improves with each run, because you build a list of journalists who trust your data and a sense of which stories land. The campaigns that look effortless from the outside are usually the fifth or sixth attempt, not the first."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "How much does a digital PR campaign cost?",
+        "a": "It varies widely, because the cost is the time spent on research, data, design and pitching. A small campaign built around your own data can be run in house for little more than staff time. Larger campaigns with original surveys and interactive assets cost more, because each part needs real work. There is no standard price, and anyone quoting one without asking about the angle is guessing."
+      },
+      {
+        "q": "How long does a digital PR campaign take?",
+        "a": "A simple data campaign can go from idea to pitch in a few weeks. Larger campaigns with surveys or original research take longer, because collecting and checking data cannot be rushed. Coverage itself usually lands within days of the pitch if the story is timely, and it can keep trickling in for weeks after."
+      },
+      {
+        "q": "Do digital PR links help SEO?",
+        "a": "Yes, when they come from real publications and relevant coverage. A link from a news site that chose to cover your story is a strong, natural signal, and it often brings referral traffic too. Links from low quality sites that republish press releases add far less, which is why the quality of the coverage matters more than the count."
+      },
+      {
+        "q": "Is digital PR better than link building?",
+        "a": "It is different, not simply better. Digital PR earns links through newsworthy stories, while link building earns them through outreach to relevant sites. Most mature campaigns use both: digital PR for high authority coverage and brand mentions, link building for steady, targeted placements. Our comparison of digital PR versus link building explains the trade offs in detail."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Google Search Central: Creating helpful, reliable, people-first content",
+        "url": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content"
+      },
+      {
+        "label": "Google Search Central: Spam policies for Google web search",
+        "url": "https://developers.google.com/search/docs/essentials/spam-policies"
+      },
+      {
+        "label": "Google Search Central: How to make your links crawlable",
+        "url": "https://developers.google.com/search/docs/crawling-indexing/links-crawlable"
+      }
+    ],
+    "relatedService": {
+      "href": "/link-building",
+      "label": "See our link building service"
+    }
+  },
+  {
+    "slug": "what-is-anchor-text",
+    "image": "/blog/anchor-text-link-example.webp",
+    "imageAlt": "Highlighted anchor text inside an article with a link icon and an arrow to another relevant page",
+    "title": "What Is Anchor Text? A Plain Guide with Real Examples",
+    "seoTitle": "What Is Anchor Text? A Plain Guide with Examples",
+    "metaDescription": "Anchor text is the clickable words in a link. Learn the main types, how Google reads them, and how to write natural anchors that help readers and rankings.",
+    "excerpt": "Anchor text is the clickable words in a link. It tells readers where the link goes and helps Google understand the linked page, so getting it right matters.",
+    "category": "Link Building",
+    "keyword": "what is anchor text",
+    "publishDate": "2026-12-07",
+    "readingMinutes": 6,
+    "intro": [
+      "Anchor text is the clickable words in a hyperlink: the blue underlined phrase you click to move from one page to another. It matters for two reasons. First, it tells the reader what they will find if they click, so it is a small promise about the page on the other side. Second, it gives search engines a clue about what the linked page is about, because the words people use to link to a page often describe it accurately.",
+      "Most people use anchor text every day without thinking about it, and most of the time that is fine. It only becomes a problem when it is manipulated at scale, usually by repeating the same commercial phrase across dozens of links. This guide explains the main types of anchor text, how Google reads them, and how to write anchors that help readers first and rankings second."
+    ],
+    "keyTakeaways": [
+      "Anchor text is the clickable words in a link, and it describes the destination.",
+      "The main types are branded, generic, exact match, partial match and naked URLs.",
+      "A natural profile mixes all types instead of repeating one phrase.",
+      "Repeating the same commercial anchor across many links looks manipulated.",
+      "Good anchors help readers first and describe the linked page honestly."
+    ],
+    "sections": [
+      {
+        "heading": "What anchor text is, in plain terms",
+        "paragraphs": [
+          "When you write a sentence and link part of it to another page, the linked words are the anchor text. In a sentence like read our guide to link audits, the words guide to link audits are the anchor if they carry the link. The rest of the sentence is context. A reader who clicks should land on a page that matches what the anchor promised, and a search engine reading the page uses those words as one signal among many about the destination.",
+          "Anchor text exists on your own site and on other sites. Internal anchors connect your pages to each other. External anchors are the words other sites use when they link to you. You control the first group completely. You influence the second group only through the content you publish and the relationships you build, which is why earning natural anchors matters more than engineering them."
+        ]
+      },
+      {
+        "heading": "The main types of anchor text",
+        "paragraphs": [
+          "Branded anchors use a business or site name, such as SEODilated. Generic anchors use phrases like click here, read more, or this guide. Naked URLs use the raw address itself, such as www.example.com. Exact match anchors repeat the keyword the linked page targets, and partial match anchors include the keyword inside a longer phrase, such as a practical guide to link audits.",
+          "None of these types is good or bad on its own. A natural link profile contains all of them, because real people link in different ways. The problem starts when one type dominates, especially exact match. If fifty sites all link to your page with the same commercial phrase, that pattern suggests the links were arranged, not earned, and Google's spam policies treat that kind of manipulation seriously."
+        ],
+        "bullets": [
+          "Branded: the business or site name.",
+          "Generic: click here, read more, this guide.",
+          "Naked URL: the raw web address as the link.",
+          "Exact match: the keyword the page targets, repeated word for word.",
+          "Partial match: the keyword inside a longer, natural phrase."
+        ]
+      },
+      {
+        "heading": "How Google reads anchor text",
+        "paragraphs": [
+          "Google uses anchor text as one signal about the linked page, alongside the content of the page itself, the links pointing at it, and many other factors. A relevant anchor helps Google understand what a page covers, especially when the linking page is itself relevant to the topic. But anchor text is a supporting signal, not a ranking switch, and it cannot rescue a page whose content does not deserve to rank.",
+          "That is why over optimising anchors backfires. Years ago, repeating a keyword in every anchor was a common tactic, and it worked until Google learned to recognise the pattern. Today, a profile full of identical commercial anchors is a red flag, while a varied profile built from real mentions looks like what it is: a site people link to because it is useful."
+        ]
+      },
+      {
+        "heading": "Writing natural anchors on your own site",
+        "paragraphs": [
+          "On your own site, write anchors that describe the destination in a few honest words. Link the phrase that a reader would naturally expect to click, and make sure the linked page delivers on it. If you link the words pricing guide, the page should be a pricing guide, not a sales page with a passing mention of prices. That honesty is what keeps readers clicking your links instead of learning to ignore them.",
+          "Vary the wording where the same destination is linked more than once. You do not need a different phrase every time, but linking the same page with the same keyword phrase from every page on your site looks mechanical. Use the natural wording of each sentence instead, and link only where the reader would genuinely benefit from following the link. A page with twenty internal links, most of them forced, is harder to use than a page with five well chosen ones."
+        ]
+      },
+      {
+        "heading": "Common anchor text mistakes to avoid",
+        "paragraphs": [
+          "The most common mistake is repeating the same money keyword across every link you build or buy. It is easy to do, because it feels logical: if the page targets a phrase, surely every link should use it. In practice, that is the fastest way to make a link profile look manufactured, and it is one of the first things an auditor checks. Our link audit guide shows how to spot this pattern in your own profile.",
+          "Other mistakes are smaller but still worth fixing. Click here on its own tells the reader nothing, so pair it with a description or replace it. Long anchors that swallow a whole sentence are hard to read and harder to trust. And anchors that promise one thing and deliver another, such as linking free guide to a signup form, break trust with the reader. Write anchors the way you would want them written if you were the reader, and the rankings will take care of themselves more often than not."
+        ],
+        "bullets": [
+          "Do not repeat the same commercial phrase across many links.",
+          "Avoid bare click here anchors with no description of the destination.",
+          "Keep anchors short: a few words, not a whole sentence.",
+          "Never promise one thing in the anchor and deliver another on the page."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Does anchor text affect rankings?",
+        "a": "Yes, it is one signal among many. Relevant anchor text helps Google understand what the linked page covers, especially when the linking page is relevant too. But it cannot rescue a weak page, and over optimised anchors can hurt, because a profile full of identical commercial phrases looks manipulated."
+      },
+      {
+        "q": "What is the best type of anchor text?",
+        "a": "There is no single best type. A natural profile mixes branded, generic, partial match and naked URL anchors, because real people link in different ways. The best anchor for any single link is the phrase that honestly describes the destination and fits the sentence it sits in."
+      },
+      {
+        "q": "How many exact match anchors are too many?",
+        "a": "There is no fixed number, because Google judges the pattern across the whole profile. A few exact match anchors from relevant sites are normal. Dozens of identical commercial anchors, especially from links you arranged, form a pattern that looks manufactured. Keep exact match anchors a small share of the whole, and let most links use natural wording."
+      },
+      {
+        "q": "Should I change the anchor text of links I already have?",
+        "a": "Usually no. Changing anchors on links you control, such as internal links, is fine and often worth doing. But asking other sites to change their anchors looks odd, rarely works, and draws attention to links that were probably fine as they were. Fix the pattern going forward instead of rewriting history."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Google Search Central: Qualify your outbound links to Google",
+        "url": "https://developers.google.com/search/docs/crawling-indexing/qualify-outbound-links"
+      },
+      {
+        "label": "Google Search Central: How to make your links crawlable",
+        "url": "https://developers.google.com/search/docs/crawling-indexing/links-crawlable"
+      },
+      {
+        "label": "Google Search Central: Spam policies for Google web search",
+        "url": "https://developers.google.com/search/docs/essentials/spam-policies"
+      },
+      {
+        "label": "Google Search Central: SEO starter guide",
+        "url": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide"
+      }
+    ],
+    "relatedService": {
+      "href": "/link-building",
+      "label": "See our link building service"
+    }
+  }
+,
+  {
+    "slug": "broken-link-building",
+    "image": "/blog/broken-link-building-fix.webp",
+    "imageAlt": "Broken chain link on a web page being repaired and replaced with a working link to a helpful resource",
+    "title": "Broken Link Building: Find Dead Links and Replace Them",
+    "seoTitle": "Broken Link Building: Find Dead Links, Earn Links",
+    "metaDescription": "Broken link building means finding dead links on other sites and offering your page as a replacement. Learn the full process, from finding targets to pitching.",
+    "excerpt": "Broken link building means finding dead links on other sites and offering your page as a replacement. It works because you help the site owner fix a real problem.",
+    "category": "Link Building",
+    "keyword": "broken link building",
+    "publishDate": "2026-12-08",
+    "readingMinutes": 7,
+    "intro": [
+      "Broken link building is a simple idea: find a link on someone else's website that no longer works, then offer your page as a replacement. The site owner gets a dead link fixed, their readers stop hitting an error page, and you earn a link from a relevant page. Everyone gains something, which is why this tactic has lasted while so many link building tricks have not.",
+      "It works best when you already have a genuinely useful page to offer. If your page is a thin rewrite of the dead one, the site owner has no reason to accept, and you will burn a contact for nothing. This guide walks through the full process: finding broken links worth replacing, checking the fit, and writing a pitch that gets a yes."
+    ],
+    "keyTakeaways": [
+      "Broken link building replaces a dead link with your working page.",
+      "It works because you fix a real problem for the site owner.",
+      "Target resource pages and guides in your niche, not random sites.",
+      "Your replacement page must be at least as good as the dead one.",
+      "A short, specific pitch beats a long template every time."
+    ],
+    "sections": [
+      {
+        "heading": "What broken link building is",
+        "paragraphs": [
+          "Every website accumulates dead links over time. Pages move, sites close, and resources disappear, but the links pointing at them stay behind. A visitor who clicks one lands on an error page, and the site owner usually has no idea it is there. Broken link building is the practice of finding those dead links, then contacting the owner with a working replacement.",
+          "The replacement should be your page, but only when it genuinely fits. If the dead link pointed at a guide to winter pruning, your replacement should be a guide to winter pruning, not a product page that mentions pruning once. The fit is the whole tactic. A site owner who receives a relevant replacement is being helped. One who receives an irrelevant pitch is being spammed."
+        ]
+      },
+      {
+        "heading": "Finding broken links worth replacing",
+        "paragraphs": [
+          "Start with resource pages, guides and roundups in your niche, because those pages link out the most and are the most likely to contain dead links. A backlink tool can show you which links on a page return errors, and a browser extension that highlights broken links will do the same job while you browse. Work through a short list of the best pages in your niche rather than scanning the whole internet.",
+          "Judge each dead link before you pitch it. Check what the dead page used to be, using an archived copy if you need to, and ask whether your page covers the same ground properly. A dead link on a page with real traffic and a clear topic is worth more than ten on abandoned blogs. Record the page, the dead URL, and what it used to contain, so your pitch can be specific."
+        ],
+        "bullets": [
+          "Target resource pages, guides and roundups in your niche first.",
+          "Use a backlink tool or a broken link checker to find dead links.",
+          "Check what the dead page used to contain before you pitch.",
+          "Prioritise dead links on pages with real traffic and a clear topic."
+        ]
+      },
+      {
+        "heading": "Checking the page is a good fit",
+        "paragraphs": [
+          "Before you write anything, read the page that holds the dead link. Does your page belong there? Would a reader of that page genuinely benefit from clicking through to yours? If the answer is not a clear yes, move on. Pitching a weak fit wastes your time and the site owner's, and a few irrelevant pitches will teach editors to ignore your emails entirely.",
+          "Also check the site itself. Is it still maintained, with recent articles and a real audience? Does it link out to other resources, or is your dead link the only outbound link on the page? A maintained site that links generously is a good target. A site that has not been updated in years, or that exists mainly to sell links, is not worth the effort, whatever its scores say."
+        ]
+      },
+      {
+        "heading": "Writing the pitch",
+        "paragraphs": [
+          "Keep the pitch short and specific. Say which page you were reading, which link is broken, and what it used to point to. Then offer your page as a replacement, with one line explaining why it fits. That is the whole email. Site owners receive plenty of vague outreach, and a message that names the exact broken link proves you actually looked at their site.",
+          "Do not dress the pitch up as a favour you are doing out of kindness, and do not pretend you stumbled on the link by accident when you clearly searched for it. Honesty reads better than flattery. One polite follow up after a week is reasonable. After that, move on. A no, or no reply, is part of the process, and a second follow up rarely changes it."
+        ]
+      },
+      {
+        "heading": "What to do when it works, and when it does not",
+        "paragraphs": [
+          "When a site owner accepts, check the live link once it is placed. Confirm it points at the right page, uses sensible anchor text, and works. Then record it alongside your other placements, and send a short thank you. That small courtesy is how a one off replacement becomes a relationship, and the next time you publish a useful resource, that editor is far more likely to link to it without being asked.",
+          "When it does not work, learn from the pattern rather than the single rejection. If nobody replies, your targets may be wrong or your pitch may be too long. If owners reply but decline, your replacement page may not be good enough yet, and improving it is a better use of time than sending more emails. Broken link building rewards patience and good content, not volume, and the results compound as your resource pages improve."
+        ],
+        "bullets": [
+          "Check every accepted link once it is live, then record it.",
+          "Send a short thank you: it builds the relationship for next time.",
+          "If replies are rare, review your targets and shorten your pitch.",
+          "If owners decline, improve the replacement page before pitching more."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Is broken link building still effective?",
+        "a": "Yes, because it is based on helping rather than tricking. Websites always accumulate dead links, and owners are usually glad to have them pointed out with a working replacement ready. It works best in niches with plenty of resource pages, and it works poorly when the replacement content is thin or irrelevant."
+      },
+      {
+        "q": "Do I need paid tools for broken link building?",
+        "a": "Paid tools make it faster, because they can scan pages for dead links in bulk. But you can start with free options: browser extensions that highlight broken links, and a manual check of resource pages in your niche. The expensive part is not finding the links, it is having a replacement page worth linking to."
+      },
+      {
+        "q": "How many broken link pitches should I send?",
+        "a": "Fewer than most guides suggest. Ten careful pitches to well chosen pages will beat a hundred generic ones, because each pitch is specific and each replacement is a genuine fit. Start small, watch the reply rate, and scale only the approach that is actually getting links placed."
+      },
+      {
+        "q": "What if my page is not as good as the dead one?",
+        "a": "Then improve it before you pitch, or pick a different dead link. Site owners compare your page with what the dead link used to offer, and a weaker replacement will be declined. A page that is genuinely better than the original, or at least as good, is the reason this tactic works at all."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Google Search Central: How to make your links crawlable",
+        "url": "https://developers.google.com/search/docs/crawling-indexing/links-crawlable"
+      },
+      {
+        "label": "Google Search Central: Creating helpful, reliable, people-first content",
+        "url": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content"
+      },
+      {
+        "label": "Google Search Central: Spam policies for Google web search",
+        "url": "https://developers.google.com/search/docs/essentials/spam-policies"
+      }
+    ],
+    "relatedService": {
+      "href": "/link-building",
+      "label": "See our link building service"
+    }
+  },
+  {
+    "slug": "how-to-write-a-guest-post",
+    "image": "/blog/how-to-write-a-guest-post.webp",
+    "imageAlt": "Writer drafting a guest post on a laptop and sending the finished article to a publisher website",
+    "title": "How to Write a Guest Post Editors Actually Want to Publish",
+    "seoTitle": "How to Write a Guest Post Editors Want to Publish",
+    "metaDescription": "Writing a guest post that gets published starts before you type a word. Learn how to pick the angle, match the site, and write an article editors accept.",
+    "excerpt": "A guest post gets published when it helps the host site's readers. Pick the right angle, match the site's standards, and write something only you could have written.",
+    "category": "Guest Posting",
+    "keyword": "how to write a guest post",
+    "publishDate": "2026-12-09",
+    "readingMinutes": 7,
+    "intro": [
+      "Writing a guest post that gets published starts before you type a word. It starts with choosing a site whose readers you can genuinely help, and an angle that fits what that site already publishes. Editors reject most guest posts for the same two reasons: the topic does not fit their readers, or the article says nothing they have not already published. Both problems are decided before the writing begins.",
+      "I have written and placed guest posts for seven years, and the process below is the one I teach new writers on our team. It covers picking the angle, studying the site, structuring the article, and handling edits and follow ups. If you are new to the whole idea, our beginner's guide to what a guest post is explains the basics first."
+    ],
+    "keyTakeaways": [
+      "Pick a site and an angle that fits its readers before you start writing.",
+      "Study the site's recent articles, tone and guidelines first.",
+      "One clear question, answered well, beats a broad topic every time.",
+      "Use your own experience: specific detail is what editors accept.",
+      "Treat edits as normal, and follow up once, politely, if you hear nothing."
+    ],
+    "sections": [
+      {
+        "heading": "Start with the reader, not your link",
+        "paragraphs": [
+          "Every guest post has two audiences: the editor who decides whether to publish it, and the readers who decide whether to finish it. Both ask the same question, which is what will the reader be able to do differently after reading this? If you cannot answer that in one sentence, the angle needs more work. A post about a problem you actually solved, a process you use every week, or a mistake that cost you time will always beat a general overview of a topic.",
+          "Be honest about your motive too. Most people write guest posts partly for the link, and editors know that. The deal works when the article is useful enough that the link is a fair exchange. If the article only exists to carry a link, the editor will see it, and so will the readers. Write the article you would want to read if you found it on that site."
+        ]
+      },
+      {
+        "heading": "Study the site before you pitch",
+        "paragraphs": [
+          "Read at least five recent articles on the target site before you propose anything. Note the length, the structure, the tone, and the kind of examples they use. Check what they have already covered on your topic, so you do not pitch a duplicate, and read their guidelines page if they have one. Editors notice when a writer has done this homework, and they notice just as quickly when one has not.",
+          "Then pitch one specific idea, not a vague offer to write anything. A short email works best: the proposed title, two or three lines on what the article will cover, and one line on why it fits their readers. If you have published work elsewhere, link to your best example. Our guest post outreach email template shows the shape of a pitch that gets replies, with examples you can adapt."
+        ],
+        "bullets": [
+          "Read five recent articles to learn the site's tone and standards.",
+          "Check what the site already covered, so you do not pitch a duplicate.",
+          "Follow the guidelines page exactly if the site has one.",
+          "Pitch one specific idea, with a title and a short outline."
+        ]
+      },
+      {
+        "heading": "Structure that editors like",
+        "paragraphs": [
+          "Start with a short introduction that states the problem and the promise of the article. Follow it with clear headings that match the questions a reader would ask, in the order they would ask them. Short paragraphs, one point each, keep the article readable, and a short list or example under each heading gives the reader something concrete to take away.",
+          "End with a conclusion that sums up what to do next, not a sales pitch for your services. Most sites allow a short author bio with a link, and that is where your introduction belongs, not in the body of the article. If you link to your own site inside the article, do it once, where it genuinely helps the reader, and keep the anchor text natural. Our guide to anchor text explains how to choose wording that reads well and stays safe."
+        ]
+      },
+      {
+        "heading": "Writing the draft",
+        "paragraphs": [
+          "Write in your own voice, using plain language and specific detail. Draw on your own work wherever you can: a client problem you solved, a process you refined, a comparison you actually tested. General advice is easy to find and hard to publish, because every site already has plenty of it. Specific experience is what makes an article worth an editor's time.",
+          "Keep the length the editor asked for, and do not pad it to hit a word count. If the article is done in fewer words than expected, that is fine, as long as every part of the promise in the introduction is delivered. Read the draft aloud before you send it: awkward sentences, repeated words and missing steps are much easier to hear than to see on screen."
+        ]
+      },
+      {
+        "heading": "Editing, submitting and following up",
+        "paragraphs": [
+          "Expect edits. An editor who asks for changes is an editor who wants to publish your work, so treat their notes as part of the job, not as criticism. Make the changes promptly, keep a note of what you changed, and ask if anything is unclear rather than guessing. A writer who handles edits well gets invited back, and a second invitation is worth more than a first acceptance.",
+          "After you submit, wait. Editors are busy, and a week without a reply is normal. One polite follow up after seven to ten days is reasonable. If there is still no reply, move on to the next site rather than chasing the same editor. Once the post is live, share it, reply to comments, and thank the editor. That follow through is what turns a single guest post into an ongoing relationship."
+        ],
+        "bullets": [
+          "Treat edits as a sign the editor wants to publish your work.",
+          "Make changes promptly and ask when a note is unclear.",
+          "Follow up once after seven to ten days, then move on.",
+          "Share the published post, reply to comments and thank the editor."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "How long should a guest post be?",
+        "a": "Follow the site's guidelines first. Where no length is given, a useful guest post is usually long enough to answer its question properly and no longer. For most topics that means a solid, detailed article rather than a short overview, because the editor needs something their readers cannot already find on the site."
+      },
+      {
+        "q": "Can I include a link to my own site in a guest post?",
+        "a": "Usually yes, within the site's rules. Most sites allow one relevant link in the body and a link in the author bio. Keep the body link genuinely useful to the reader, use natural anchor text, and follow Google's guidance on qualifying links where appropriate. A link that exists only to pass ranking credit should be qualified."
+      },
+      {
+        "q": "What if the editor rejects my guest post?",
+        "a": "Rejection is normal, and it is rarely personal. Common reasons are a poor fit for the audience, a topic already covered, or a full publishing queue. Read the feedback if any is given, improve the article, and pitch it to a different site. Do not argue with the editor or resubmit the same article unchanged."
+      },
+      {
+        "q": "How do I find sites that accept guest posts?",
+        "a": "Start with sites you already read in your niche, and check whether they publish guest authors or have a write for us page. Our beginner's guide to what a guest post is covers the search in more detail. Look for real recent articles and genuine readers, and avoid sites that publish anything for anyone."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Google Search Central: Creating helpful, reliable, people-first content",
+        "url": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content"
+      },
+      {
+        "label": "Google Search Central: Spam policies for Google web search",
+        "url": "https://developers.google.com/search/docs/essentials/spam-policies"
+      },
+      {
+        "label": "Google Search Central: Qualify your outbound links to Google",
+        "url": "https://developers.google.com/search/docs/crawling-indexing/qualify-outbound-links"
+      }
+    ],
+    "relatedService": {
+      "href": "/guest-posts",
+      "label": "See our guest post service"
+    }
+  }
+,
+  {
+    "slug": "internal-linking-strategy",
+    "image": "/blog/internal-linking-structure.webp",
+    "imageAlt": "Website pages connected by internal links in a clear site structure with a home page at the top",
+    "title": "Internal Linking Strategy: Help Google and Readers Find Pages",
+    "seoTitle": "Internal Linking Strategy: A Practical Guide",
+    "metaDescription": "A good internal linking strategy connects your best pages so readers and search engines find them. Learn how to plan hubs, choose anchors and fix orphans.",
+    "excerpt": "Internal links are the paths through your website. A good strategy connects your best pages, helps readers find what they need, and shows Google what matters most.",
+    "category": "SEO",
+    "keyword": "internal linking strategy",
+    "publishDate": "2026-12-10",
+    "readingMinutes": 7,
+    "intro": [
+      "An internal linking strategy is a plan for how the pages on your website link to each other. Every internal link is a path, and the paths you build decide which pages readers can reach easily, which pages search engines crawl often, and which pages your site treats as important. A site with no plan still has links, but they grow randomly, and the pages that need the most support are often the ones nobody links to.",
+      "I have worked on sites where a brilliant guide sat three clicks from anywhere and earned no traffic, simply because nothing pointed at it. Fixing the links took an afternoon and changed the page's fortunes. This guide explains how to plan your internal links properly: hubs, anchor text, orphan pages, and the maintenance that keeps the structure healthy."
+    ],
+    "keyTakeaways": [
+      "Internal links decide which pages readers and search engines can reach easily.",
+      "Plan hub pages for each topic, with supporting pages linking back to them.",
+      "Use anchor text that describes the destination honestly.",
+      "Fix orphan pages that no other page links to.",
+      "Review your links regularly, especially after publishing new content."
+    ],
+    "sections": [
+      {
+        "heading": "What internal linking actually does",
+        "paragraphs": [
+          "Internal links do three jobs at once. For readers, they offer the next step: a related guide, a service page, or the detail behind a claim. For search engines, they show how pages relate to each other and which pages sit at the centre of a topic. And for crawling, they are the routes Google follows to discover new pages, which is why a page with no links pointing at it can sit undiscovered for months.",
+          "That is also why internal linking is one of the cheapest improvements in SEO. It needs no new content, no outreach, and no budget. You are simply connecting pages you already have, in a way that reflects what matters most on your site. The return is real: better crawling, clearer topical structure, and readers who stay longer because the next useful page is one click away."
+        ]
+      },
+      {
+        "heading": "Plan hubs before you add links",
+        "paragraphs": [
+          "Start by choosing hub pages, one for each main topic your site covers. A hub is the strongest, most complete page on that topic: a service page, a detailed guide, or a category page. Every supporting page on the same topic should link back to the hub, and the hub should link out to the best supporting pages. That shape tells Google the hub is the centre of the topic, and it gives readers a natural place to start.",
+          "Draw the structure on paper before you touch a single link. List your hubs, list the supporting pages under each one, and mark where the gaps are. You will usually find two problems straight away: supporting pages that never link to their hub, and hubs that link to nothing. Fix those first, because the structure is more important than the number of links. A site with fifty well placed links outperforms a site with five hundred random ones."
+        ],
+        "bullets": [
+          "Choose one hub page per main topic, the strongest page on that topic.",
+          "Supporting pages should link back to their hub.",
+          "Hubs should link out to the best supporting pages.",
+          "Draw the structure first, then add links to match it."
+        ]
+      },
+      {
+        "heading": "Choose anchor text that describes the page",
+        "paragraphs": [
+          "Anchor text is the clickable wording of a link, and on your own site you control it completely. Use wording that tells the reader exactly what they will find: link the phrase that describes the destination, not a vague click here, and not the same keyword phrase from every page. A reader deciding whether to click should be able to predict the destination from the anchor alone.",
+          "Vary the wording naturally. If ten pages all link to your SEO service with the same phrase, the pattern looks mechanical, and it wastes the chance to describe the page from different angles. One page might link with our SEO service, another with how we handle technical SEO, and a third with a plain mention of the service in context. Our guide to anchor text covers the different types in detail, and the same principles apply to internal links."
+        ]
+      },
+      {
+        "heading": "Fix orphan and buried pages",
+        "paragraphs": [
+          "An orphan page is a page that no other page on your site links to. Visitors can only reach it by typing the address or finding it in search, and search engines may not crawl it often. A site audit usually turns up several, often good pages that were published, shared once, and then forgotten. Linking to them from the relevant hub and from related articles is usually all it takes to bring them back into circulation.",
+          "Buried pages are the related problem: pages that exist in the structure but sit many clicks from the homepage, behind categories nobody visits. Check how many clicks your important pages are from the homepage, and shorten the path where it matters. A service page should be one or two clicks away, not five. Navigation menus, related article blocks and contextual links in the body all help, but the body links matter most, because they carry context with them."
+        ]
+      },
+      {
+        "heading": "Keep the structure maintained",
+        "paragraphs": [
+          "Internal linking is not a one off task. Every new article you publish should link to the relevant hub and to two or three related pages, and older articles should gain a link to the new one where it fits. That habit keeps the structure growing with the site instead of falling behind it, and it takes only a few minutes per article once it becomes routine.",
+          "Review the structure every few months, and always after a redesign or a migration. Check for broken internal links, pages that lost their links during a rebuild, and hubs that have grown stale as new supporting pages were added. Our SEO audit template includes an internal link check in its crawling section, and it is a good place to record what you find. A site whose links are maintained stays easy to use, easy to crawl, and easy to trust, which is exactly what both readers and search engines reward."
+        ],
+        "bullets": [
+          "Link every new article to its hub and to related pages.",
+          "Add a link back from older articles where the new page fits.",
+          "Check for broken internal links after any redesign or migration.",
+          "Review the structure every few months, not once and never again."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "How many internal links should a page have?",
+        "a": "There is no fixed number. A page should link where the reader would benefit, and nowhere else. A long guide might naturally link to ten related pages, while a short service page might link to three. Forcing links to hit a target number makes pages harder to read, and Google's guidance has always been to link where it helps the reader."
+      },
+      {
+        "q": "Do internal links help rankings?",
+        "a": "Yes, in a supporting role. Internal links help search engines discover pages, understand how they relate, and see which pages your site treats as important. They work best alongside good content and relevant external links. On their own they cannot make a weak page rank, but they can make sure a strong page is found and understood."
+      },
+      {
+        "q": "Should every page link back to the homepage?",
+        "a": "No. The homepage is already linked from your navigation on every page, so adding more links to it wastes the opportunity to point readers at useful content. Link to the pages that need support and that the reader would genuinely want next, and let the navigation handle the homepage."
+      },
+      {
+        "q": "What is an orphan page, and why does it matter?",
+        "a": "An orphan page is a live page that no other page on your site links to. It matters because visitors cannot navigate to it, and search engines may crawl it rarely or not at all. A quick check in your audit will find them, and a link from the relevant hub page and one or two related articles is usually all it takes to fix them."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Google Search Central: How to make your links crawlable",
+        "url": "https://developers.google.com/search/docs/crawling-indexing/links-crawlable"
+      },
+      {
+        "label": "Google Search Central: SEO starter guide",
+        "url": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide"
+      },
+      {
+        "label": "Google Search Central: Creating helpful, reliable, people-first content",
+        "url": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content"
+      },
+      {
+        "label": "Google Search Central: Build and submit a sitemap",
+        "url": "https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap"
+      }
+    ],
+    "relatedService": {
+      "href": "/services/seo",
+      "label": "See our SEO service"
     }
   }
 ];
