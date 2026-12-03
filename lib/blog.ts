@@ -1497,6 +1497,7 @@ export const blogPosts: BlogPost[] = [
     "category": "Link Building",
     "keyword": "how to build backlinks",
     "publishDate": "2026-11-28",
+    "updatedDate": "2026-12-03",
     "readingMinutes": 7,
     "intro": [
       "To build backlinks in 2026, publish pages that are genuinely worth linking to, then earn links through outreach, guest posting and digital PR. That is the whole method in one sentence. The links that move a small site forward come from real websites that referenced your content because it helped their readers, not from directories, link farms or paid placements dressed up as editorial.",
@@ -1513,15 +1514,15 @@ export const blogPosts: BlogPost[] = [
       {
         "heading": "Build pages worth linking to first",
         "paragraphs": [
-          "Before sending a single outreach email, ask whether the page you want links to deserves one. The pages that attract links naturally are useful resources: a detailed guide, a comparison, a free template, a checklist, or a study based on your own data. A thin service page rarely earns links, because there is nothing in it for the linking site or its readers. Spend your first effort on one or two strong resources rather than ten average pages.",
-          "Make the page easy to link to as well. Give it a clear title, a direct answer near the top, and headings a writer can quote. Add a simple chart or example where it helps, and keep the page updated so it stays worth referencing. I often find one strong resource earns more links over a year than a dozen rushed posts, because writers return to the page they trust."
+          "Before sending a single outreach email, ask whether the page you want links to deserves one. The pages that attract links naturally are [useful resources](https://ahrefs.com/blog/link-building/): a detailed guide, a comparison, a free template, a checklist, or a study based on your own data. A thin service page rarely earns links, because there is nothing in it for the linking site or its readers. Spend your first effort on one or two strong resources rather than ten average pages.",
+          "Make the page [easy to link to](https://developers.google.com/search/docs/crawling-indexing/links-crawlable) as well. Give it a clear title, a direct answer near the top, and headings a writer can quote. Add a simple chart or example where it helps, and keep the page updated so it stays worth referencing. I often find one strong resource earns more links over a year than a dozen rushed posts, because writers return to the page they trust."
         ]
       },
       {
         "heading": "Find link opportunities that fit your niche",
         "paragraphs": [
           "Once you have a page worth linking to, look for websites that already link to similar content. Search for your topic and note which sites appear in the results and reference lists of the best articles. Those sites have shown they link out, and they care about the subject. You can also look at where your competitors get their links, then ask which of those sites would find your resource useful too.",
-          "Keep the list small and relevant. Twenty well matched prospects are worth more than two hundred random ones. For each site, note who writes about your topic, a recent article they published, and the page where your resource would fit. That detail is what turns a cold email into a useful suggestion."
+          "Keep the list small and relevant. Twenty well matched prospects are worth more than two hundred random ones. For each site, note who writes about your topic, a recent article they published, and the page where your resource would fit. That detail is what turns a cold email into a useful suggestion. If you would rather skip the outreach, you can browse [14,000+ publisher sites](/websites) by niche, DR and price and order a placement directly."
         ],
         "bullets": [
           "Search your topic and list the sites that link out to guides like yours.",
@@ -1540,7 +1541,7 @@ export const blogPosts: BlogPost[] = [
       {
         "heading": "Use guest posting and digital PR carefully",
         "paragraphs": [
-          "Guest posting still works when the article is genuinely useful to the host site's readers. Choose sites your customers already read, pitch a topic that fits their audience, and write the best version of that article you can. The link should sit naturally inside content that earns its place. A guest post written only to place a link, on a site that accepts anything, helps nobody and can look like a link scheme to Google.",
+          "Guest posting still works when the article is genuinely useful to the host site's readers. Choose sites your customers already read, pitch a topic that fits their audience, and write the best version of that article you can. The link should sit naturally inside content that earns its place. And not every link counts the same. Learn the difference between [dofollow and nofollow links](/blog/dofollow-vs-nofollow-links) before you judge a placement. A guest post written only to place a link, on a site that accepts anything, helps nobody and can look like a link scheme to Google.",
           "Digital PR follows the same rule. A survey, a small study, or a genuinely interesting opinion can earn coverage and links from journalists and bloggers, but only when the story is real. Do not invent data or exaggerate a finding to make it newsworthy. One honest piece of research picked up by three publications beats a dozen press releases nobody reads."
         ],
         "bullets": [
@@ -1553,7 +1554,7 @@ export const blogPosts: BlogPost[] = [
       {
         "heading": "Track results and keep building",
         "paragraphs": [
-          "Link building rewards patience, so track the right numbers. Watch your referring domains, the pages that gain links, and your rankings for the searches that matter to your business. Do not judge a campaign after two weeks. Links take time to be discovered and counted, and rankings move slowly as your profile grows. I review progress monthly and compare it with the previous quarter, not last week.",
+          "[Link building](/link-building) rewards patience, so track the right numbers. Watch your referring domains, the pages that gain links, and your rankings for the searches that matter to your business. Do not judge a campaign after two weeks. Links take time to be discovered and counted, and rankings move slowly as your profile grows. I review progress monthly and compare it with the previous quarter, not last week.",
           "When a tactic works, repeat it. When an angle gets no replies after a fair test, change the angle before blaming the whole approach. Keep your best resource pages updated, because a link to an outdated page is a wasted opportunity. Small sites do not need hundreds of links to compete. They need a steady flow of relevant ones, earned month after month, from websites that matter in their niche."
         ]
       }
@@ -1569,7 +1570,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         "q": "Should I buy backlinks to get results faster?",
-        "a": "No. Buying links to manipulate rankings breaches Google's spam policies and can lead to a manual action that is painful to recover from. Paid placements that pass PageRank are link schemes, even when the seller calls them sponsored posts or editorial. Earn links through useful content and honest outreach instead. It is slower, but the results last."
+        "a": "No. Buying links to manipulate rankings breaches [Google's spam policies](https://developers.google.com/search/docs/essentials/spam-policies) and can lead to a manual action that is painful to recover from. Paid placements that pass PageRank are link schemes, even when the seller calls them sponsored posts or editorial. Earn links through useful content and honest outreach instead. It is slower, but the results last."
       },
       {
         "q": "What is the difference between building backlinks and getting backlinks?",
@@ -1592,6 +1593,14 @@ export const blogPosts: BlogPost[] = [
       {
         "label": "Google Search Central: SEO starter guide",
         "url": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide"
+      },
+      {
+        "label": "Ahrefs: Link Building Guide",
+        "url": "https://ahrefs.com/blog/link-building/"
+      },
+      {
+        "label": "Google Search Central: How to make your links crawlable",
+        "url": "https://developers.google.com/search/docs/crawling-indexing/links-crawlable"
       }
     ],
     "relatedService": {

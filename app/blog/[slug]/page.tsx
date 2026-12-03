@@ -46,6 +46,27 @@ const paraStyle: React.CSSProperties = {
   marginBottom: 18,
 };
 
+/** Render [label](url) spans inside a plain-text paragraph. Internal links
+ *  use Next <Link>, external links open in a new tab. No
+ *  dangerouslySetInnerHTML anywhere, so no markup can leak through. */
+function renderRichText(text: string): React.ReactNode {
+  const parts = text.split(/(\[[^\]]+\]\([^)]+\))/g);
+  return parts.map((part, i) => {
+    const m = /^\[([^\]]+)\]\(([^)]+)\)$/.exec(part);
+    if (!m) return part;
+    const [, label, href] = m;
+    return href.startsWith("/") ? (
+      <Link key={i} href={href}>
+        {label}
+      </Link>
+    ) : (
+      <a key={i} href={href} target="_blank" rel="noopener">
+        {label}
+      </a>
+    );
+  });
+}
+
 export default async function BlogPostPage({
   params,
 }: {
@@ -136,7 +157,7 @@ export default async function BlogPostPage({
           <div style={{ maxWidth: 760 }}>
             {post.intro.map((para, i) => (
               <p key={i} style={paraStyle}>
-                {para}
+                {renderRichText(para)}
               </p>
             ))}
           </div>
@@ -166,7 +187,7 @@ export default async function BlogPostPage({
             <div style={{ maxWidth: 760 }}>
               {sec.paragraphs.map((para, i) => (
                 <p key={i} style={paraStyle}>
-                  {para}
+                  {renderRichText(para)}
                 </p>
               ))}
               {sec.bullets ? (
@@ -197,7 +218,7 @@ export default async function BlogPostPage({
             {post.faqs.map((f) => (
               <details className="faq-item" key={f.q}>
                 <summary>{f.q}</summary>
-                <p>{f.a}</p>
+                <p>{renderRichText(f.a)}</p>
               </details>
             ))}
           </div>
