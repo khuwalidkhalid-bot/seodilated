@@ -162,7 +162,7 @@ export default function AeoPage() {
           <div className="section-head">
             <span className="eyebrow">Why AEO, Why Now</span>
             <h2>Search changed. The answer is the new ranking.</h2>
-            <p>Three shifts made AEO a service in its own right, separate from the SEO work that still matters underneath it.</p>
+            <p>Three shifts made AEO a service in its own right, separate from <Link href="/services/seo">the SEO work</Link> that still matters underneath it.</p>
           </div>
           <div className="grid grid-3">
             {shifts.map((s) => (
@@ -207,7 +207,7 @@ export default function AeoPage() {
           <div className="section-head">
             <span className="eyebrow">What Is Included</span>
             <h2>Everything inside an AEO engagement.</h2>
-            <p>Audit, content, entity work and mentions in one scope, led by a specialist certified by Semrush in AI Search Essentials and Off-Page SEO.</p>
+            <p>Audit, content, entity work and <Link href="/link-building">mentions</Link> in one scope, led by a specialist certified by Semrush in AI Search Essentials and Off-Page SEO.</p>
           </div>
           <ul className="check-list">
             {included.map((item) => (
