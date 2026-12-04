@@ -158,7 +158,7 @@ export default function GuestPostsPage() {
           <div className="section-head">
             <span className="eyebrow">Why Guest Posts Work</span>
             <h2>One placement, four kinds of value.</h2>
-            <p>A well-placed guest post is not just a link. It is authority, audience and brand trust arriving in a single placement.</p>
+            <p>A well-placed <Link href="/blog/what-is-a-guest-post">guest post</Link> is not just a link. It is authority, audience and brand trust arriving in a single placement.</p>
           </div>
           <div className="grid grid-2">
             {benefits.map((b) => (
@@ -176,7 +176,7 @@ export default function GuestPostsPage() {
           <div className="section-head">
             <span className="eyebrow">What Is Included</span>
             <h2>Every guest post order includes all of this.</h2>
-            <p>Publisher sourcing, writing, placement, verification and reporting sit in one price per placement, quoted before you pay.</p>
+            <p><Link href="/websites">Publisher sourcing</Link>, writing, placement, verification and reporting sit in one price per placement, quoted before you pay.</p>
           </div>
           <ul className="check-list">
             {included.map((item) => (
