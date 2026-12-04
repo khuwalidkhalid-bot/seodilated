@@ -17,6 +17,27 @@ export function generateStaticParams() {
   return serviceDetails.map((s) => ({ slug: s.slug }));
 }
 
+/** Render [label](url) spans inside a plain-text paragraph. Internal links
+ *  use Next <Link>, external links open in a new tab. No
+ *  dangerouslySetInnerHTML anywhere, so no markup can leak through. */
+function renderRichText(text: string): React.ReactNode {
+  const parts = text.split(/(\[[^\]]+\]\([^)]+\))/g);
+  return parts.map((part, i) => {
+    const m = /^\[([^\]]+)\]\(([^)]+)\)$/.exec(part);
+    if (!m) return part;
+    const [, label, href] = m;
+    return href.startsWith("/") ? (
+      <Link key={i} href={href}>
+        {label}
+      </Link>
+    ) : (
+      <a key={i} href={href} target="_blank" rel="noopener">
+        {label}
+      </a>
+    );
+  });
+}
+
 const SERVICE_SEO_TITLES: Record<string, string> = {
   seo: "SEO Services",
   "advance-seo": "Advance SEO Services (AEO & GEO)",
@@ -111,7 +132,7 @@ export default async function ServiceDetailPage({
                   marginBottom: i === detail.intro.length - 1 ? 0 : 18,
                 }}
               >
-                {para}
+                {renderRichText(para)}
               </p>
             ))}
           </div>
@@ -195,7 +216,7 @@ export default async function ServiceDetailPage({
             {detail.faqs.map((f) => (
               <details className="faq-item" key={f.q}>
                 <summary>{f.q}</summary>
-                <p>{f.a}</p>
+                <p>{renderRichText(f.a)}</p>
               </details>
             ))}
           </div>
