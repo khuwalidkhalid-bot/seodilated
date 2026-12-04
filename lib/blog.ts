@@ -5,6 +5,13 @@
  * Every post must include: an answer-first intro (AEO), key takeaways,
  * structured sections, FAQs (schema), and a Sources list of external
  * references, plus one related service for the internal link.
+ *
+ * INTERNAL LINKING RULE (owner's order, 2026-12-05): every new post MUST
+ * include 2-4 in-body internal links written as [label](/path) inside its
+ * intro, section paragraphs or FAQ answers (the renderer turns them into
+ * real links). Use descriptive, varied anchor text and topically relevant
+ * targets (related posts, the matching service or landing page, /websites).
+ * Never ship a post with zero in-body internal links.
  */
 
 export const BLOG_CATEGORIES = [
@@ -75,7 +82,7 @@ export const blogPosts: BlogPost[] = [
     "readingMinutes": 7,
     "intro": [
       "To appear in ChatGPT answers, your business needs to be easy to find, easy to understand and worth citing. In practice, that means your key pages must be crawlable and indexed, your facts must be stated plainly, and other trusted websites should mention your brand in the right context. There is no submission form and no paid switch that places you inside an answer.",
-      "I treat this as an extension of ordinary SEO rather than a separate dark art. When a client asks why a competitor is named and they are not, the cause is usually mundane: the competitor has a clearer page, a more consistent business profile, or better coverage on third-party sites. Work through those basics first, because they are the parts you can control."
+      "I treat this as an extension of [ordinary SEO](/services/seo) rather than a separate dark art. When a client asks why a competitor is named and they are not, the cause is usually mundane: the competitor has a clearer page, a more consistent business profile, or better coverage on third-party sites. Work through those basics first, because they are the parts you can control."
     ],
     "keyTakeaways": [
       "ChatGPT can only cite pages and sources its search system can reach, read and index.",
@@ -121,7 +128,7 @@ export const blogPosts: BlogPost[] = [
       {
         "heading": "Earn mentions beyond your own website",
         "paragraphs": [
-          "Many ChatGPT answers lean on third-party sources, because a business describing itself is only one side of the story. Mentions in relevant trade publications, local news, partner pages, professional directories, review profiles and well-matched guest articles help establish that your business exists in a wider context. The mention does not always need to be a link to matter, although a natural link makes the source easier to follow and verify.",
+          "Many ChatGPT answers lean on third-party sources, because a business describing itself is only one side of the story. Mentions in relevant trade publications, local news, partner pages, professional directories, review profiles and well-matched [guest articles](/guest-posts) help establish that your business exists in a wider context. The mention does not always need to be a link to matter, although a natural link makes the source easier to follow and verify.",
           "Quality and relevance matter more than volume. Ten mentions on unrelated sites with thin articles will not build the same confidence as two solid pieces on websites your customers already read. Avoid buying bulk placements or using networks built only to sell links. Apart from the risk under Google’s spam policies, weak sources are unlikely to be the ones an AI system chooses to cite."
         ]
       },
@@ -129,7 +136,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Test real questions and keep a record",
         "paragraphs": [
           "Choose a short list of questions your buyers would actually ask, such as “best accountant for contractors in Bristol” or “who supplies office plants in Manchester”. Ask them in ChatGPT on a regular schedule, note which businesses are named, and record the sources cited. Patterns appear quickly: perhaps rivals are cited from a directory you have neglected, or from a guide your site does not yet cover properly.",
-          "Then improve one gap at a time. Update the thin page, correct the directory entry, pitch the relevant publication, or add a genuinely useful guide that answers the question better. Recheck after the changes have had time to be crawled. Answers vary by wording, location and timing, so judge progress over several checks rather than one screenshot. Anyone promising a guaranteed place in ChatGPT answers is selling certainty that the system itself does not offer."
+          "Then improve one gap at a time. Update the thin page, correct the directory entry, [pitch the relevant publication](/blog/digital-pr-campaigns), or add a genuinely useful guide that answers the question better. Recheck after the changes have had time to be crawled. Answers vary by wording, location and timing, so judge progress over several checks rather than one screenshot. Anyone promising a guaranteed place in ChatGPT answers is selling certainty that the system itself does not offer."
         ]
       }
     ],
@@ -199,7 +206,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "What people actually mean by a toxic backlink",
         "paragraphs": [
           "When a tool calls a backlink toxic, it usually means the linking page has signals the tool does not like. The domain may have little organic traffic, publish on every topic under the sun, link out to hundreds of unrelated sites, or sit in a neighbourhood full of casinos, loans, adult pages and hacked content. None of that proves Google is counting the link against you. It only says the link is unlikely to help.",
-          "That distinction matters. A useless link and a dangerous link are not the same thing. A useless link is ignored or simply carries no weight. A dangerous link is one that forms part of a pattern Google could read as an attempt to cheat: paid placements disguised as editorial links, exact match anchor text repeated at scale, sitewide links from irrelevant sites, or links built through networks that exist only to sell ranking signals."
+          "That distinction matters. A useless link and a dangerous link are not the same thing. A useless link is ignored or simply carries no weight. A dangerous link is one that forms part of a pattern Google could read as an attempt to cheat: paid placements disguised as editorial links, exact match [anchor text](/blog/what-is-anchor-text) repeated at scale, sitewide links from irrelevant sites, or links built through networks that exist only to sell ranking signals."
         ]
       },
       {
@@ -233,8 +240,8 @@ export const blogPosts: BlogPost[] = [
       {
         "heading": "What to do, step by step",
         "paragraphs": [
-          "Export your links from Search Console and from one backlink tool, then work through them in groups rather than one by one. Group by domain, look at the anchor text, the type of page and how the link was likely obtained. Keep links from real sites with real readers, even if a tool scores them poorly. Flag links that are sitewide, paid looking, hacked, or part of an obvious network.",
-          "For the worst group, contact site owners and ask for removal where that is realistic. Keep a simple record of what you asked and when. If there is a manual action, or a clear scheme that cannot be undone by outreach, prepare a careful disavow file at domain level for the clear offenders and submit it through Google's tool. Then stop. Endless disavowing becomes its own superstition, and it does not replace building links your competitors would be pleased to have. If you are also working out how many links a page actually needs before you build more, read our guide How Many Backlinks Do I Need to Rank first, so the clean up and the new building pull in the same direction."
+          "Export your links from Search Console and from one backlink tool, then [work through them in groups](/blog/link-audit-seo) rather than one by one. Group by domain, look at the anchor text, the type of page and how the link was likely obtained. Keep links from real sites with real readers, even if a tool scores them poorly. Flag links that are sitewide, paid looking, hacked, or part of an obvious network.",
+          "For the worst group, contact site owners and ask for removal where that is realistic. Keep a simple record of what you asked and when. If there is a manual action, or a clear scheme that cannot be undone by outreach, prepare a careful disavow file at domain level for the clear offenders and submit it through Google's tool. Then stop. Endless disavowing becomes its own superstition, and it does not replace building links your competitors would be pleased to have. If you are also working out how many links a page actually needs before you build more, read our guide [How Many Backlinks Do I Need to Rank](/blog/how-many-backlinks-do-i-need-to-rank) first, so the clean up and the new building pull in the same direction."
         ]
       }
     ],
@@ -289,7 +296,7 @@ export const blogPosts: BlogPost[] = [
     "updatedDate": "2026-11-30",
     "readingMinutes": 7,
     "intro": [
-      "For most websites buying their first links, the guest post is the safer first purchase. You get a new article written around your topic, you approve the content and the anchor text before anything goes live, and the link sits inside context you helped shape. A niche edit is the better second tool: it is faster and usually cheaper, and it places your link inside an article that already exists and is already indexed, which makes it ideal for pushing a specific page once you have something worth pushing.",
+      "For most websites buying their first links, the [guest post](/blog/what-is-a-guest-post) is the safer first purchase. You get a new article written around your topic, you approve the content and the anchor text before anything goes live, and the link sits inside context you helped shape. A niche edit is the better second tool: it is faster and usually cheaper, and it places your link inside an article that already exists and is already indexed, which makes it ideal for pushing a specific page once you have something worth pushing.",
       "The confusion is understandable, because both end with the same result: a link to your site on someone else's website. The difference is everything that happens before that link appears, and that difference decides the price, the timeline and the risk. After seven years of placing both types for clients, this is the honest comparison I give people before they spend anything."
     ],
     "keyTakeaways": [
@@ -304,7 +311,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "What you are actually buying",
         "paragraphs": [
           "A guest post starts with a blank page. A writer produces an original article for the host website, built around a topic that suits their audience and your link. The article goes through the site's normal editorial process, it gets published, and your link appears inside it, pointing at a page you chose, with anchor text you agreed beforehand.",
-          "A niche edit, also called a link insertion, skips the writing entirely. The outreach targets articles that are already live: a guide, a roundup or a resource page that is already indexed and, ideally, already ranking. The site owner adjusts a relevant sentence or adds one, and your link joins content that search engines have already crawled and assessed. Our guide to what niche edits are explains the format on its own, including what makes a good insertion and the risks to watch for."
+          "A niche edit, also called a link insertion, skips the writing entirely. The outreach targets articles that are already live: a guide, a roundup or a resource page that is already indexed and, ideally, already ranking. The site owner adjusts a relevant sentence or adds one, and your link joins content that search engines have already crawled and assessed. Our guide to [what niche edits are](/blog/what-are-niche-edits) explains the format on its own, including what makes a good insertion and the risks to watch for."
         ]
       },
       {
@@ -324,7 +331,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "What drives the cost of each",
         "paragraphs": [
           "A guest post bundles several costs into one price: the outreach labour, the writing, the site's placement fee and the hours spent in edits and follow-ups. You are buying a small publishing project, not just a link, and the price reflects that.",
-          "A niche edit removes the writing and most of the waiting, so it usually costs less on a comparable site. What you are paying for instead is access to an existing asset: a page with history, rankings and readers that took its owner time to build. In both formats the underlying price drivers are the same: the authority of the site, whether it has genuine traffic, how commercial your niche is, and how selective the editor is."
+          "A niche edit removes the writing and most of the waiting, so it usually costs less on a comparable site. What you are paying for instead is access to an existing asset: a page with history, rankings and readers that took its owner time to build. In both formats the underlying [price drivers](/blog/how-much-does-link-building-cost) are the same: the authority of the site, whether it has genuine traffic, how commercial your niche is, and how selective the editor is."
         ]
       },
       {
@@ -443,15 +450,15 @@ export const blogPosts: BlogPost[] = [
       {
         "heading": "Referring domains versus total backlinks",
         "paragraphs": [
-          "A site can have thousands of backlinks and very little strength if most of them come from a small set of domains. Sitewide links, partner badges and repeated directory entries inflate the total without adding much trust. Referring domains, meaning the number of separate websites linking to you, gives a cleaner picture of how widely your site is recognised.",
+          "A site can have thousands of backlinks and very little strength if most of them come from a small set of domains. Sitewide links, partner badges and repeated directory entries inflate the total without adding much trust. [Referring domains](/blog/what-is-a-good-domain-rating), meaning the number of separate websites linking to you, gives a cleaner picture of how widely your site is recognised.",
           "Even that number needs context. Ten referring domains earned through useful content, partnerships and coverage usually beat ten bought in a hurry from unrelated sites. Watch the trend as well. A profile that grows steadily, with varied anchor text and relevant sources, looks natural because it is natural. Sudden spikes followed by silence look like a campaign, because they usually are one."
         ]
       },
       {
         "heading": "A practical way to set your target",
         "paragraphs": [
-          "Take the ranking pages for your target search and find the middle of the pack for referring domains to the page. Use that as a planning range, not a promise. If your page sits far below it, links are probably part of the gap. If your page already matches it and still does not rank, look elsewhere first: search intent, content depth, internal links, page experience and whether your site has enough topical coverage around the subject.",
-          "Then build in stages and measure honestly. Add relevant links over time, improve the page as new questions appear in Search Console, and watch whether impressions and positions respond. Rankings rarely move in a straight line. The aim is not to hit a magic total. The aim is to become one of the strongest, most credible answers for that search, and to keep earning that place."
+          "Take the ranking pages for your target search and find the middle of the pack for referring domains to the page. Use that as a planning range, not a promise. If your page sits far below it, links are probably part of the gap. If your page already matches it and still does not rank, look elsewhere first: search intent, content depth, [internal links](/blog/internal-linking-strategy), page experience and whether your site has enough topical coverage around the subject.",
+          "Then [build in stages](/blog/how-to-build-backlinks) and measure honestly. Add relevant links over time, improve the page as new questions appear in Search Console, and watch whether impressions and positions respond. Rankings rarely move in a straight line. The aim is not to hit a magic total. The aim is to become one of the strongest, most credible answers for that search, and to keep earning that place."
         ]
       }
     ],
@@ -506,7 +513,7 @@ export const blogPosts: BlogPost[] = [
     "readingMinutes": 7,
     "intro": [
       "The difference between dofollow and nofollow links is simple: a dofollow link is an ordinary link that can pass ranking signals, while a nofollow link carries a rel attribute telling Google not to treat it as a straightforward vote for the target page. Since September 2019, Google has treated nofollow as a hint rather than a strict instruction, so the old black and white view no longer holds.",
-      "In link building work, this distinction gets exaggerated. Clients sometimes ask for only dofollow links, as if nofollow links were worthless, or worry that a handful of nofollow links will harm a campaign. Neither view matches how real link profiles look. What matters is where the link sits, whether the page is relevant and trusted, and whether the link exists for readers or only for search engines."
+      "In [link building](/link-building) work, this distinction gets exaggerated. Clients sometimes ask for only dofollow links, as if nofollow links were worthless, or worry that a handful of nofollow links will harm a campaign. Neither view matches how real link profiles look. What matters is where the link sits, whether the page is relevant and trusted, and whether the link exists for readers or only for search engines."
     ],
     "keyTakeaways": [
       "Dofollow is not an attribute. It is the name people give to a normal link without rel=\"nofollow\".",
@@ -539,8 +546,8 @@ export const blogPosts: BlogPost[] = [
       {
         "heading": "Which type helps rankings more?",
         "paragraphs": [
-          "For direct ranking influence, a followed editorial link from a relevant, trusted page is normally the stronger asset. That is why guest posting and digital PR campaigns aim for links placed inside genuine articles, written for readers, on sites with their own traffic and standards. The link supports the target page because the context suggests a real recommendation, not because one word in the code performs magic.",
-          "The mistake is turning that into a rule that every link must be followed. Real businesses collect nofollow links naturally from social profiles, directories, news coverage, forums and platforms that apply the attribute by default. A profile made only of followed links from purchased placements can look less natural than a mixed one. When I review a site, I look at the whole pattern: relevance, anchors, growth over time and whether the referring sites are places a customer would recognise."
+          "For direct ranking influence, a followed editorial link from a relevant, trusted page is normally the stronger asset. That is why [guest posting](/guest-posts) and [digital PR campaigns](/blog/digital-pr-campaigns) aim for links placed inside genuine articles, written for readers, on sites with their own traffic and standards. The link supports the target page because the context suggests a real recommendation, not because one word in the code performs magic.",
+          "The mistake is turning that into a rule that every link must be followed. Real businesses collect nofollow links naturally from social profiles, directories, news coverage, forums and platforms that apply the attribute by default. A profile made only of followed links from purchased placements can look less natural than a mixed one. When I review a site, I look at the whole pattern: relevance, [anchors](/blog/what-is-anchor-text), growth over time and whether the referring sites are places a customer would recognise."
         ]
       },
       {
@@ -614,7 +621,7 @@ export const blogPosts: BlogPost[] = [
     "publishDate": "2026-11-20",
     "readingMinutes": 7,
     "intro": [
-      "The link building strategies for ecommerce that genuinely fit a real budget are the unglamorous ones: claim the supplier and partner links you have already earned, buy a small number of niche edits inside buying guides, place guest posts on niche blogs your customers actually read, and publish product-led content that gives other sites a reason to link to you. None of that requires a big brand or a PR agency. What it does require is the right order, because a small budget spread thinly across everything achieves nothing.",
+      "The link building strategies for ecommerce that genuinely fit a real budget are the unglamorous ones: claim the supplier and partner links you have already earned, buy a small number of [niche edits](/blog/what-are-niche-edits) inside buying guides, place [guest posts on niche blogs](/guest-posts) your customers actually read, and publish product-led content that gives other sites a reason to link to you. None of that requires a big brand or a PR agency. What it does require is the right order, because a small budget spread thinly across everything achieves nothing.",
       "Big retailers win links simply by existing. A household name appears in every roundup by default, while an independent store has to earn each link deliberately. That sounds like a disadvantage, until you realise it forces the one thing that actually works: relevance. A handful of links from sites in your exact niche will do more for a small store than a long list of generic placements."
     ],
     "keyTakeaways": [
@@ -654,7 +661,7 @@ export const blogPosts: BlogPost[] = [
       {
         "heading": "Publish product-led content worth linking to",
         "paragraphs": [
-          "Links become far easier to earn when your store contains something linkable beyond product pages. Buying guides built on the questions your customers genuinely ask, sizing and care resources, comparison pages and original observations drawn from your own sales and returns all give bloggers, journalists and guide writers a reason to cite you instead of a bigger competitor.",
+          "Links become far easier to earn when [your store contains something linkable beyond product pages](/blog/ecommerce-seo-tips). Buying guides built on the questions your customers genuinely ask, sizing and care resources, comparison pages and original observations drawn from your own sales and returns all give bloggers, journalists and guide writers a reason to cite you instead of a bigger competitor.",
           "This route is slower than buying placements, so it should run alongside them rather than instead of them. The payoff compounds: the same content that earns links also answers pre-purchase questions, which helps conversion when the traffic arrives. Keep those pages clear and well structured, with sensible structured data, so search engines can understand them and surface them properly."
         ]
       },
@@ -838,7 +845,7 @@ export const blogPosts: BlogPost[] = [
     "publishDate": "2026-11-22",
     "readingMinutes": 7,
     "intro": [
-      "Answer engine optimisation, or AEO, is the work of making your content easy for AI systems and voice assistants to quote as a direct answer. SEO is the wider work of making your pages visible and credible in search results. The two overlap heavily: crawlable pages, clear facts and trusted mentions help both. The real difference is the result you are optimising for, a cited answer versus a ranked listing, and that difference changes how you structure a page.",
+      "[Answer engine optimisation, or AEO](/aeo), is the work of making your content easy for AI systems and voice assistants to quote as a direct answer. SEO is the wider work of making your pages visible and credible in search results. The two overlap heavily: crawlable pages, clear facts and trusted mentions help both. The real difference is the result you are optimising for, a cited answer versus a ranked listing, and that difference changes how you structure a page.",
       "I have spent seven years doing SEO for clients, and AEO is best understood as a layer on top of that work rather than a replacement for it. A page that ranks well but states nothing plainly is rarely quoted. A page that states everything plainly but is never crawled is never seen at all. This guide explains where AEO and SEO agree, where they part, and what to do first if you only have time for one of them."
     ],
     "keyTakeaways": [
@@ -852,14 +859,14 @@ export const blogPosts: BlogPost[] = [
       {
         "heading": "What AEO actually means",
         "paragraphs": [
-          "AEO means shaping content so that an AI system can lift a short, accurate statement from it and present it as the answer to a question. The systems that do this include chatbots such as ChatGPT, Google AI Overviews, and voice assistants that read out a single answer rather than a list of links. None of them offers a submission form or a paid switch. They draw on the same indexed web that search engines use, which is why AEO starts with the same foundations as SEO.",
+          "AEO means shaping content so that an AI system can lift a short, accurate statement from it and present it as the answer to a question. The systems that do this include chatbots such as [ChatGPT](/blog/how-to-appear-in-chatgpt-answers), Google AI Overviews, and voice assistants that read out a single answer rather than a list of links. None of them offers a submission form or a paid switch. They draw on the same indexed web that search engines use, which is why AEO starts with the same foundations as SEO.",
           "The practical test is simple. Ask a question your customers actually ask, in the words they would use. If an AI system answers it and names your business, your content is doing the job. If it answers with a competitor, read the source it cites. Usually the competitor has a clearer page, a better structured answer, or a stronger mention on a third party site. That gap is the work."
         ]
       },
       {
         "heading": "What SEO covers that AEO does not",
         "paragraphs": [
-          "SEO covers the whole job of making a website visible in search: technical health, crawlability, site structure, internal links, page speed, mobile experience, local profiles and the link profile that supports authority. AEO does not fix any of that. A page that search engines cannot crawl will not be quoted by an AI system either, because the system cannot read what it cannot reach.",
+          "SEO covers the whole job of making a website visible in search: technical health, crawlability, site structure, [internal links](/blog/internal-linking-strategy), page speed, mobile experience, local profiles and the link profile that supports authority. AEO does not fix any of that. A page that search engines cannot crawl will not be quoted by an AI system either, because the system cannot read what it cannot reach.",
           "SEO also covers intent beyond direct questions. A service page must convince a visitor to enquire, a category page must help a shopper compare options, and a local page must show where a business operates. Those pages need depth, proof and calls to action that a short quoted answer never shows. AEO is a slice of the work, not the whole job."
         ]
       },
@@ -980,14 +987,14 @@ export const blogPosts: BlogPost[] = [
       {
         "heading": "How the content should work",
         "paragraphs": [
-          "Guest posts for a store should read like articles for the host site's readers, not adverts for your products. The best topics come from your own customers: care guides, buying advice, honest comparisons, and the mistakes people make before they buy. A writer who understands the niche can produce that. A writer handed a keyword and a link target cannot, and the result reads like filler around a sales link.",
-          "Anchor text deserves the same care. Branded and natural anchors, pointing at the most useful page for the reader, look like a genuine recommendation. Exact match commercial anchors repeated across many placements look like a campaign, because they are one. Agree the anchor approach before work starts, and insist on approving content before it goes live."
+          "[Guest posts for a store](/guest-posts) should read like articles for the host site's readers, not adverts for your products. The best topics come from your own customers: care guides, buying advice, honest comparisons, and the mistakes people make before they buy. A writer who understands the niche can produce that. A writer handed a keyword and a link target cannot, and the result reads like filler around a sales link.",
+          "[Anchor text](/blog/what-is-anchor-text) deserves the same care. Branded and natural anchors, pointing at the most useful page for the reader, look like a genuine recommendation. Exact match commercial anchors repeated across many placements look like a campaign, because they are one. Agree the anchor approach before work starts, and insist on approving content before it goes live."
         ]
       },
       {
         "heading": "Pricing models and what they hide",
         "paragraphs": [
-          "Per placement pricing is easy to understand: you pay for each agreed link that goes live. It suits a defined test, but it can reward volume over judgement, so the agreement should cover site criteria, content standards and what happens if a link is removed. A monthly retainer buys a programme: strategy, outreach, content and reporting over time. It suits competitive markets where steady growth matters more than a one off batch.",
+          "Per placement pricing is easy to understand: you pay for each agreed link that goes live. It suits a defined test, but it can reward volume over judgement, so the agreement should cover site criteria, content standards and what happens if a link is removed. A [monthly retainer buys a programme](/managed-link-building): strategy, outreach, content and reporting over time. It suits competitive markets where steady growth matters more than a one off batch.",
           "Very cheap per link pricing usually saves money in one of three places: site vetting, content quality, or outreach effort. Those savings show up later as weak results, lost placements, or a profile you would not want inspected closely. Expensive work should also explain itself. A higher price should buy visible things: stricter site selection, better writing, clearer reporting and replacements when something goes wrong."
         ]
       },
@@ -1061,7 +1068,7 @@ export const blogPosts: BlogPost[] = [
     "readingMinutes": 7,
     "intro": [
       "A niche edit, also called a link insertion, is a link placed inside an article that is already published, already indexed and often already ranking. Instead of commissioning a new article, the site owner edits an existing page, usually by adjusting a sentence or adding one, so your link joins content that search engines have already assessed.",
-      "After seven years placing both guest posts and niche edits, I use niche edits when a client has a strong page sitting just short of the positions it wants. They are faster than guest posts and often cheaper, because there is nothing new to write. The trade off is control: you inherit someone else's context, so checking the page matters more than checking the price."
+      "After seven years placing both guest posts and niche edits, I use niche edits when a client has a strong page sitting just short of the positions it wants. They are faster than guest posts and [often cheaper](/blog/how-much-does-link-building-cost), because there is nothing new to write. The trade off is control: you inherit someone else's context, so checking the page matters more than checking the price."
     ],
     "keyTakeaways": [
       "A niche edit inserts your link into an existing article rather than creating a new one.",
@@ -1103,14 +1110,14 @@ export const blogPosts: BlogPost[] = [
         "heading": "The risks, stated plainly",
         "paragraphs": [
           "Niche edits are paid links, and Google's spam policies are clear that buying links to manipulate rankings counts as link spam. Anyone who tells you the format is completely safe is selling you something. The practical question is whether the placement would still make editorial sense if rankings did not exist: a relevant link, on a genuine page, that helps the reader.",
-          "The worst placements share the same signs. Insertions into hacked sites, irrelevant articles, or pages already stuffed with unrelated outbound links are the ones that cause trouble. So are sudden bursts of identical anchor text across many pages. Keep anchor text mostly branded or natural, link to pages that genuinely help the reader of the host article, and build at a pace that matches the growth of your site."
+          "The worst placements share the same signs. Insertions into hacked sites, irrelevant articles, or pages already stuffed with unrelated outbound links are the ones that cause trouble. So are sudden bursts of identical anchor text across many pages. Keep [anchor text](/blog/what-is-anchor-text) mostly branded or natural, link to pages that genuinely help the reader of the host article, and build at a pace that matches the growth of your site."
         ]
       },
       {
         "heading": "Niche edits vs guest posts",
         "paragraphs": [
           "Neither format wins outright. A guest post gives you a new article, control over the context, and a fresh referring domain, but it costs more and takes weeks. A niche edit is faster and usually cheaper, and it places your link inside a page with history, but you control far less of the text around it. The choice depends on what your site needs next.",
-          "If your site is new, or the page you want to rank has thin content and no links yet, guest posts build the base. If you already have solid pages sitting just outside the positions you want, niche edits are often the smarter spend. Most mature campaigns end up using both: guest posts to widen the base, niche edits to push the specific pages that are close."
+          "If your site is new, or the page you want to rank has thin content and no links yet, [guest posts build the base](/blog/guest-posts-vs-niche-edits). If you already have solid pages sitting just outside the positions you want, niche edits are often the smarter spend. Most mature campaigns end up using both: guest posts to widen the base, niche edits to push the specific pages that are close."
         ]
       }
     ],
@@ -1168,7 +1175,7 @@ export const blogPosts: BlogPost[] = [
     "publishDate": "2026-11-25",
     "readingMinutes": 7,
     "intro": [
-      "Link building for ecommerce works best as a sequence: first claim the free links from suppliers, brands and partners, then place niche edits inside the buying guides your customers already read, then add guest posts on niche blogs, and finally publish content on your own store that earns links by itself. Done in that order, a modest budget reaches the pages that make the money. Done out of order, the same budget disappears.",
+      "Link building for ecommerce works best as a sequence: first claim the free links from suppliers, brands and partners, then place [niche edits](/blog/what-are-niche-edits) inside the buying guides your customers already read, then add [guest posts on niche blogs](/blog/link-building-strategies-for-ecommerce), and finally publish content on your own store that earns links by itself. Done in that order, a modest budget reaches the pages that make the money. Done out of order, the same budget disappears.",
       "I have run this sequence for stores of every size over seven years, and the order matters more than the spend. A new store that buys guest posts before claiming its supplier links is paying for links it could have had for the price of a polite email. A store that skips content and buys only placements has nothing for other sites to cite. This is the plan I would follow for a new store, step by step."
     ],
     "keyTakeaways": [
@@ -1194,7 +1201,7 @@ export const blogPosts: BlogPost[] = [
       {
         "heading": "Step 2: fix the pages your links will point to",
         "paragraphs": [
-          "A link is only as useful as the page it lands on. Before buying placements, make sure your category pages deserve them: clear titles, useful introductory content, filters that work, genuine reviews, and internal links that connect categories to the products beneath them. A thin category page with no content gives Google little reason to rank it, however many links point at it.",
+          "A link is only as useful as the page it lands on. Before buying placements, make sure your category pages deserve them: clear titles, useful introductory content, filters that work, genuine reviews, and [internal links](/blog/internal-linking-strategy) that connect categories to the products beneath them. A thin category page with no content gives Google little reason to rank it, however many links point at it.",
           "Check the basics as well. Every category page should load quickly, work properly on a phone, and answer the questions shoppers ask before they buy. If a page would not convince a visitor, it will not convince a search engine either. Fixing the page first means every link you build afterwards lands on something worth ranking."
         ]
       },
@@ -1302,8 +1309,8 @@ export const blogPosts: BlogPost[] = [
       {
         "heading": "Why each part works",
         "paragraphs": [
-          "The subject line does two jobs: it says guest post, so the editor knows what the email is, and it names a topic, so they can judge it without opening anything else. The opening line proves you have read the site, which separates you from the bulk pitches that open with praise for a site the sender has never visited. One specific detail from a real article is worth more than a paragraph of flattery.",
-          "The pitch itself is a topic, not a link. Editors accept ideas for their readers, not requests for placement on their site. The credibility line is short and honest: one relevant publication if you have one, and nothing invented if you do not. The close asks for an outline, not a yes to the whole article, because a small step is easier to agree to than a large one."
+          "The subject line does two jobs: it says [guest post](/blog/what-is-a-guest-post), so the editor knows what the email is, and it names a topic, so they can judge it without opening anything else. The opening line proves you have read the site, which separates you from the bulk pitches that open with praise for a site the sender has never visited. One specific detail from a real article is worth more than a paragraph of flattery.",
+          "The pitch itself is a topic, not a link. Editors accept ideas for their readers, not requests for placement on their site. The credibility line is short and honest: [one relevant publication](/blog/how-to-write-a-guest-post) if you have one, and nothing invented if you do not. The close asks for an outline, not a yes to the whole article, because a small step is easier to agree to than a large one."
         ]
       },
       {
@@ -1429,7 +1436,7 @@ export const blogPosts: BlogPost[] = [
       {
         "heading": "Why a high DR does not buy rankings",
         "paragraphs": [
-          "Google ranks pages, not whole websites, and weighs far more than link strength. A page with a high DR behind it can still lose to a lower DR rival whose page answers the search better, loads faster, or matches the intent behind the query more closely. I see this often in client audits: a strong domain with thin service pages loses to a smaller site with a genuinely helpful guide.",
+          "Google ranks pages, not whole websites, and weighs far more than link strength. A page with a high DR behind it can still lose to a lower DR rival whose page answers the search better, loads faster, or matches the intent behind the query more closely. I see this often in [client audits](/blog/seo-audit-checklist): a strong domain with thin service pages loses to a smaller site with a genuinely helpful guide.",
           "DR also says nothing about whether links are relevant. A link from a respected site in your industry supports your authority. A link from an unrelated site carries less weight, even if it lifts your DR. That is why chasing the number leads people astray. The goal is links that make sense for your business, from sites your customers would recognise, not the highest score you can buy or trade for."
         ]
       },
@@ -1437,7 +1444,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "How to improve your Domain Rating honestly",
         "paragraphs": [
           "DR rises when other websites link to you, so the work is about earning those links. Start by publishing content with a clear purpose: a useful guide, a comparison, a free tool, or original research from your own experience. Then tell the right people it exists. Outreach to sites that have linked to similar content before works far better than sending one email to thousands of strangers.",
-          "Guest posting on relevant sites, digital PR around genuine news or data, and offering your page as a replacement for broken links elsewhere are all legitimate routes. Each one takes time, and results build gradually rather than overnight. Avoid any service that promises a fast DR increase, because that usually means links bought in bulk from sites built only to sell them."
+          "[Guest posting](/blog/what-is-a-guest-post) on relevant sites, [digital PR](/blog/digital-pr-campaigns) around genuine news or data, and offering your page as a [replacement for broken links](/blog/broken-link-building) elsewhere are all legitimate routes. Each one takes time, and results build gradually rather than overnight. Avoid any service that promises a fast DR increase, because that usually means links bought in bulk from sites built only to sell them."
         ],
         "bullets": [
           "Publish one genuinely useful resource other sites would want to reference.",
@@ -1631,7 +1638,7 @@ export const blogPosts: BlogPost[] = [
     "readingMinutes": 7,
     "intro": [
       "An SEO audit checklist is a structured pass through your website that finds the issues holding back your search visibility, then ranks them so you fix the important ones first. In short, learning how to perform an SEO audit means checking crawlability, indexation, technical foundations, content quality and links, in that order, and writing down what you find before you change anything.",
-      "I have run this process for clients across many industries over the past seven years, and the pattern rarely changes: most sites lose traffic to a handful of basic problems, not one exotic bug. A slow template, pages Google cannot reach, thin content or a broken internal link structure will cost you more than any single missing keyword. This checklist walks through the audit I run myself, step by step, so you can do the same on your own site."
+      "I have run this process for clients across many industries over the past seven years, and the pattern rarely changes: most sites lose traffic to a handful of basic problems, not one exotic bug. A slow template, pages Google cannot reach, thin content or a broken [internal link structure](/blog/internal-linking-strategy) will cost you more than any single missing keyword. This checklist walks through the audit I run myself, step by step, so you can do the same on your own site."
     ],
     "keyTakeaways": [
       "Start with crawlability and indexation, because pages Google cannot reach cannot rank.",
@@ -1664,7 +1671,7 @@ export const blogPosts: BlogPost[] = [
       {
         "heading": "Audit speed, mobile and site structure",
         "paragraphs": [
-          "Once pages can be crawled, check whether they load well for real visitors. Test your main templates on both mobile and desktop, looking at load time and layout shifts as well as the Core Web Vitals report in Search Console. Compress oversized images, remove unused scripts, and check that your hosting responds quickly, because a slow site frustrates visitors long before it affects rankings.",
+          "Once pages can be crawled, check whether they load well for real visitors. Test your main templates on both mobile and desktop, looking at load time and layout shifts as well as the Core Web Vitals report in Search Console. Compress oversized images, remove unused scripts, and check that your hosting responds quickly, because [a slow site frustrates visitors](/services/performance-optimization) long before it affects rankings.",
           "Then check the structure. Every page should sit within a few clicks of the homepage, URLs should be short and readable, and your HTTPS setup should be consistent, with no mixed content warnings. Confirm your canonical tags point to the right version of each page, and that your navigation and breadcrumbs reflect the way customers actually browse your services."
         ],
         "bullets": [
@@ -1684,7 +1691,7 @@ export const blogPosts: BlogPost[] = [
       {
         "heading": "Assess links, then build your fix list",
         "paragraphs": [
-          "Finally, look at links. Inside the site, check for broken internal links, pages that receive almost no internal links despite being important, and links pointing to redirected or removed pages. Externally, review who links to you, flagging anything that looks bought, irrelevant or spammy, and note which of your best pages have the fewest links, because those are often your easiest wins.",
+          "Finally, look at links. Inside the site, check for broken internal links, pages that receive almost no internal links despite being important, and links pointing to redirected or removed pages. Externally, [review who links to you](/blog/link-audit-seo), flagging anything that looks bought, irrelevant or spammy, and note which of your best pages have the fewest links, because those are often your easiest wins.",
           "With the findings in hand, build your fix list and order it by impact: crawl blocks and indexation problems first, then speed and structure, then content, then links. Assign each fix an owner and a date, and re-crawl the site after each round of changes so you can confirm the issue is genuinely gone. An audit that ends in a tidy document nobody acts on is wasted effort, so the fix list is the real deliverable."
         ]
       }
@@ -1743,7 +1750,7 @@ export const blogPosts: BlogPost[] = [
     "publishDate": "2026-11-30",
     "readingMinutes": 7,
     "intro": [
-      "Digital PR earns links by creating stories journalists want to cover, while link building earns links by placing content on relevant websites, usually through outreach or guest posts. Neither is better in every situation: digital PR tends to win on authority and brand exposure, link building tends to win on control, relevance and predictable cost, so the right choice depends on your budget, timeline and goals.",
+      "Digital PR earns links by creating stories journalists want to cover, while link building earns links by placing content on relevant websites, usually through outreach or guest posts. Neither is better in every situation: [digital PR](/blog/digital-pr-campaigns) tends to win on authority and brand exposure, link building tends to win on control, relevance and [predictable cost](/blog/how-much-does-link-building-cost), so the right choice depends on your budget, timeline and goals.",
       "Over seven years in SEO I have used both approaches for clients, and most businesses benefit from a mix. A UK business launching a new product might get more from one strong data story in national press than from a dozen guest posts, while a niche ecommerce store often needs steady, relevant links that digital PR alone cannot supply. This guide compares both approaches on the points that actually decide results."
     ],
     "keyTakeaways": [
@@ -1764,7 +1771,7 @@ export const blogPosts: BlogPost[] = [
       {
         "heading": "What link building actually is",
         "paragraphs": [
-          "Link building covers the deliberate work of earning links from relevant websites, most often through outreach and guest posting. You identify sites your audience already reads, propose a useful article or resource, and place it with a link back to a page on your site. Done well, it builds a steady stream of relevant links to the pages that need them most: service pages, product pages and key guides.",
+          "Link building covers the deliberate work of earning links from relevant websites, most often through outreach and guest posting. You identify sites your audience already reads, [propose a useful article or resource](/blog/what-is-a-guest-post), and place it with a link back to a page on your site. Done well, it builds a steady stream of relevant links to the pages that need them most: service pages, product pages and key guides.",
           "The strength of link building is its precision. You choose the site, agree the topic, control the anchor text within sensible limits, and decide when the link goes live. That control is also its weakness: placements on sites nobody reads add little, and paying for links on low-quality sites can do real damage. The work only pays off when the sites are genuinely relevant and the content is genuinely useful."
         ],
         "bullets": [
@@ -1797,7 +1804,7 @@ export const blogPosts: BlogPost[] = [
       {
         "heading": "Which should you choose, and can you combine them?",
         "paragraphs": [
-          "Choose digital PR when you have a genuine story, a budget that can absorb an occasional miss, and a goal that includes brand awareness as well as links. Choose link building when you need predictable links to specific pages, your budget is modest, or your market is so niche that journalists rarely cover it. A UK solicitor, specialist manufacturer or local ecommerce store will often get more from link building, while a consumer brand with survey data will often get more from digital PR.",
+          "Choose digital PR when you have a genuine story, a budget that can absorb an occasional miss, and a goal that includes brand awareness as well as links. Choose [link building](/link-building) when you need predictable links to specific pages, your budget is modest, or your market is so niche that journalists rarely cover it. A UK solicitor, specialist manufacturer or local ecommerce store will often get more from link building, while a consumer brand with survey data will often get more from digital PR.",
           "In practice, combining the two works best for most businesses. Use digital PR a few times a year for the big authority wins and the brand exposure, and use link building month to month for steady, relevant links to the pages that convert. That way you never wait on a journalist's inbox for your only links, and never settle for small placements when a bigger story could lift the whole site."
         ]
       }
@@ -1856,7 +1863,7 @@ export const blogPosts: BlogPost[] = [
     "publishDate": "2026-12-01",
     "readingMinutes": 7,
     "intro": [
-      "Product pages rank when they are clear, crawlable and genuinely useful to the buyer. The ten fixes in this guide cover the work I check first on any store: product titles that name the item plainly, unique descriptions written for real customers, crawlable links from category pages, internal links that point to the products that matter, images that load fast with honest alt text, and review and stock information that stays accurate. None of these is a trick, and none works alone, but together they give Google a store it can understand and trust.",
+      "Product pages rank when they are clear, crawlable and genuinely useful to the buyer. The ten fixes in this guide cover the work I check first on any store: product titles that name the item plainly, unique descriptions written for real customers, crawlable links from category pages, [internal links](/blog/internal-linking-strategy) that point to the products that matter, images that load fast with honest alt text, and review and stock information that stays accurate. None of these is a trick, and none works alone, but together they give Google a store it can understand and trust.",
       "Over seven years of SEO work I have seen the same pattern again and again. A store owner spends on ads and new design while the product pages underneath carry thin copy, broken links and duplicate titles. The fixes below cost little and most can be done by the store team in a few weeks. Start with the pages that already earn sales or sit close to page one, then work through the rest in order of revenue."
     ],
     "keyTakeaways": [
@@ -1871,7 +1878,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Write product titles and descriptions for buyers first",
         "paragraphs": [
           "A product title should name the item the way a customer would search for it, with the brand, model and one defining feature, and nothing more. Titles stuffed with extra keywords read badly and rarely help, because Google already understands the page from the title, headings and surrounding text. Keep the format consistent across the store so buyers can scan a category page quickly and compare products without guessing what each one is.",
-          "Descriptions need the same honesty. Write a short paragraph that explains what the product does, who it suits and what is included in the box, then add the specifications buyers actually check, such as size, material, compatibility and warranty. Copying the supplier description word for word leaves your page identical to dozens of other stores, which gives Google no reason to prefer yours. Unique copy takes time, so start with best sellers and work down the list."
+          "Descriptions need the same honesty. Write a short paragraph that explains what the product does, who it suits and what is included in the box, then add the specifications buyers actually check, such as size, material, compatibility and warranty. Copying the supplier description word for word leaves your page identical to dozens of other stores, which gives Google no reason to prefer yours. [Unique copy](/services/content-writing) takes time, so start with best sellers and work down the list."
         ],
         "bullets": [
           "Name the brand, model and key feature in every title.",
@@ -1890,7 +1897,7 @@ export const blogPosts: BlogPost[] = [
       {
         "heading": "Use internal links to spread authority to product pages",
         "paragraphs": [
-          "Category pages and popular blog posts usually hold the most authority on a store, so the links from those pages decide which products Google treats as important. Link from a category page to the products that convert best, using anchor text that names the product rather than a generic phrase like click here. The same applies to buying guides and comparison posts, which should link to the products they discuss instead of only linking back to the homepage.",
+          "Category pages and popular blog posts usually hold the most authority on a store, so the links from those pages decide which products Google treats as important. Link from a category page to the products that convert best, using anchor text that names the product rather than a generic phrase like click here. The same applies to [buying guides and comparison posts](/blog/link-building-for-ecommerce), which should link to the products they discuss instead of only linking back to the homepage.",
           "Keep the linking natural and limited. A category page with fifty identical links helps nobody, and a blog post that links every product name looks like a sales page rather than a guide. I aim for a small number of relevant links per page, placed where a reader would genuinely want them, and I revisit the links whenever a product is discontinued so the store never sends shoppers or crawlers to a dead page."
         ],
         "bullets": [
@@ -1970,7 +1977,7 @@ export const blogPosts: BlogPost[] = [
     "readingMinutes": 7,
     "intro": [
       "Good keyword research answers one question: which search terms are worth your time. The checklist in this guide starts with seed terms taken from real customers, expands them with related searches and questions, checks the intent behind each term, and ends with a shortlist mapped to specific pages. Terms that match your service, match what the searcher wants and sit within reach of your site are the ones to target. Everything else goes on a list for later, or gets dropped.",
-      "I have run this process for clients across many niches over seven years, and the mistakes are always the same. People chase the biggest volume term in their niche, ignore what the searcher actually wants, and build a page that never stands a chance. The checklist below prevents that. It is deliberately slow at the start, because an hour spent choosing the right terms saves weeks of writing pages that target the wrong ones."
+      "I have run this process for clients across many niches over seven years, and the mistakes are always the same. People chase the biggest volume term in their niche, ignore what the searcher actually wants, and build a page that never stands a chance. The checklist below prevents that. It is deliberately slow at the start, because an hour spent choosing the right terms saves weeks of [writing pages](/services/content-writing) that target the wrong ones."
     ],
     "keyTakeaways": [
       "Start with seed terms from real customer language, not from a tool alone.",
@@ -1984,7 +1991,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Start with seed terms from real customers",
         "paragraphs": [
           "Seed terms are the starting words and phrases your customers actually use, and the best source is your own business. Read enquiry emails, support tickets and sales call notes, and write down the exact words customers use to describe their problem. A plumber hears blocked drain at midnight, while a tool might suggest drainage solutions, and the customer wording is usually closer to what people type into Google.",
-          "Add the terms from your service pages and your own knowledge of the niche, then keep the list short, around twenty to thirty seeds for a small site. A long seed list creates noise, while a short list keeps the research focused on terms connected to work you actually do. Every seed should relate to a service you offer or a problem you solve, because a term with no matching page is a term you cannot target properly."
+          "Add the terms from your [service pages](/services/seo) and your own knowledge of the niche, then keep the list short, around twenty to thirty seeds for a small site. A long seed list creates noise, while a short list keeps the research focused on terms connected to work you actually do. Every seed should relate to a service you offer or a problem you solve, because a term with no matching page is a term you cannot target properly."
         ],
         "bullets": [
           "Collect exact phrases from enquiries, calls and support tickets.",
@@ -2017,7 +2024,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Judge difficulty honestly",
         "paragraphs": [
           "Difficulty is not a number in a tool, it is a judgement about the pages you must beat. Open the top results and ask whether they are strong: established sites with deep content, many quality links and clear expertise. A new or small site can outrank weak pages, thin directory listings and outdated posts, but it will rarely outrank a detailed guide from a trusted brand on the first attempt. Be honest about where your site stands today.",
-          "Use the tool difficulty score only as a rough filter, then confirm it by reading the results yourself. I sort terms into three groups: terms I can target now, terms to target after building more content and links, and terms to leave alone for now. This keeps the plan realistic and stops the team writing pages that never had a chance. Review the groups every few months, because a term that was too hard can become reachable as your site grows."
+          "Use the tool difficulty score only as a rough filter, then confirm it by reading the results yourself. I sort terms into three groups: terms I can target now, terms to target after [building more content and links](/blog/how-to-build-backlinks), and terms to leave alone for now. This keeps the plan realistic and stops the team writing pages that never had a chance. Review the groups every few months, because a term that was too hard can become reachable as your site grows."
         ]
       },
       {
@@ -2103,7 +2110,7 @@ export const blogPosts: BlogPost[] = [
       {
         "heading": "How guest posting works in practice",
         "paragraphs": [
-          "The process usually starts with finding a site that accepts guest contributions and covers topics close to your own work. Read several of its recent articles first, so you understand its tone, its audience and what it has already covered. Then send a short pitch, normally by email, suggesting one or two specific article ideas and explaining briefly why each one would interest their readers.",
+          "The process usually starts with finding a site that accepts guest contributions and covers topics close to your own work. Read several of its recent articles first, so you understand its tone, its audience and what it has already covered. Then [send a short pitch, normally by email](/blog/guest-post-outreach-email-template), suggesting one or two specific article ideas and explaining briefly why each one would interest their readers.",
           "If the editor likes your idea, they will confirm the topic, the expected length and any guidelines on links and formatting. You then write the article, send it back for review, and revise it if asked. That is normal. Once it is published, share it, reply to comments and thank the editor. A good first experience often leads to a second invitation."
         ]
       },
@@ -2131,7 +2138,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "How to start guest posting as a beginner",
         "paragraphs": [
           "Start small, with sites that are realistic for a first pitch. A smaller niche blog with an engaged audience is often a better first step than a large publication with a long queue. Read its guidelines page if it has one, and follow it exactly. Editors notice when a writer has actually read the guidelines, and they notice just as quickly when one has not.",
-          "Write your best work for the first few posts, even if the site is small. Those published articles become your portfolio, and your next pitch is much stronger when you can point to real examples. Keep a simple record of where you pitched, what you proposed and what happened, so you can follow up politely and learn which ideas editors respond to. Guest posting is a slow skill, and it improves with every honest attempt."
+          "[Write your best work](/blog/how-to-write-a-guest-post) for the first few posts, even if the site is small. Those published articles become your portfolio, and your next pitch is much stronger when you can point to real examples. Keep a simple record of where you pitched, what you proposed and what happened, so you can follow up politely and learn which ideas editors respond to. Guest posting is a slow skill, and it improves with every honest attempt."
         ],
         "bullets": [
           "Pitch one specific idea, not a vague offer to write anything.",
@@ -2210,13 +2217,13 @@ export const blogPosts: BlogPost[] = [
         "heading": "What an SEO audit template should cover",
         "paragraphs": [
           "A useful template covers five areas: crawling and indexing, content, on page basics, links, and measurement. Each area gets its own section, and each check inside it gets a simple result: pass, fix, or investigate. That three way result matters, because it stops you spending an afternoon on a minor issue while a page that brings in enquiries sits unindexed.",
-          "Keep the template in a spreadsheet or a document you can reuse. One row per check, one column for the result, one column for the page or URL it applies to, and one column for the action. At the end you have a fix list that anyone on the team can work from, and next time you audit the site you can compare results instead of starting from scratch. If you want the fuller check by check version of this process, our SEO audit checklist walks through the same ground in more detail."
+          "Keep the template in a spreadsheet or a document you can reuse. One row per check, one column for the result, one column for the page or URL it applies to, and one column for the action. At the end you have a fix list that anyone on the team can work from, and next time you audit the site you can compare results instead of starting from scratch. If you want the fuller check by check version of this process, our [SEO audit checklist](/blog/seo-audit-checklist) walks through the same ground in more detail."
         ]
       },
       {
         "heading": "Start with crawling and indexing",
         "paragraphs": [
-          "Open Google Search Console and look at which of your pages are indexed and which are not. Pages that should rank but are not indexed are the first problem to fix, and the cause is usually ordinary: a noindex tag left behind after development, a page blocked in robots.txt, a broken internal link, or a page that exists in your sitemap but returns an error. Work through the excluded pages report and sort the reasons before touching anything else.",
+          "Open Google Search Console and look at which of your pages are indexed and which are not. Pages that should rank but are not indexed are the first problem to fix, and the cause is usually ordinary: a noindex tag left behind after development, a page blocked in robots.txt, a [broken internal link](/blog/internal-linking-strategy), or a page that exists in your sitemap but returns an error. Work through the excluded pages report and sort the reasons before touching anything else.",
           "Then check the sitemap itself. It should list the pages you want found, and only those pages. Old test pages, tag archives and retired products do not belong there. Also confirm that your important pages are reachable within a few clicks from the homepage, because a page buried deep in the site is crawled less often and passes less value to the pages around it."
         ],
         "bullets": [
@@ -2237,7 +2244,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Review links and authority honestly",
         "paragraphs": [
           "Export your backlinks from Search Console and look at the pattern, not the total. Which sites link to you, are they relevant to your subject, and do the links sit inside real content? A small set of relevant links from genuine sites is worth more than a long list of directory entries and footer links. Record the strongest links, because they show which pages already have support worth protecting.",
-          "Then look at your internal links. Important pages should receive links from related pages on your own site, with anchor text that describes what the reader will find. Orphan pages, pages with no internal links pointing at them, are easy to miss and easy to fix. If you also want a deeper method for judging the links pointing at your site, our guide to link audit SEO explains how to group and judge them properly."
+          "Then look at your internal links. Important pages should receive links from related pages on your own site, with anchor text that describes what the reader will find. Orphan pages, pages with no internal links pointing at them, are easy to miss and easy to fix. If you also want a deeper method for judging the links pointing at your site, our guide to [link audit SEO](/blog/link-audit-seo) explains how to group and judge them properly."
         ]
       },
       {
@@ -2343,7 +2350,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Judge links by pattern, not by score",
         "paragraphs": [
           "Open a sample of pages from each group and read them like a visitor. Would a real person ever land on that page? Does the article read as if it was written for a reader, or was it assembled around a link? Is your link inside useful content, or in a footer, sidebar or author box that repeats across the whole site? Those answers tell you more than any toxicity score.",
-          "Then check the anchor text across the whole profile. A natural profile has a mix: brand names, plain URLs, generic phrases like click here, and only some keyword rich anchors. A profile where the same commercial phrase repeats dozens of times is a pattern worth investigating, because it suggests the links were built rather than earned. Our guide to toxic backlinks explains the warning signs in more detail, and it is worth reading alongside this audit."
+          "Then check the [anchor text](/blog/what-is-anchor-text) across the whole profile. A natural profile has a mix: brand names, plain URLs, generic phrases like click here, and only some keyword rich anchors. A profile where the same commercial phrase repeats dozens of times is a pattern worth investigating, because it suggests the links were built rather than earned. Our guide to [toxic backlinks](/blog/what-is-a-toxic-backlink) explains the warning signs in more detail, and it is worth reading alongside this audit."
         ]
       },
       {
@@ -2423,7 +2430,7 @@ export const blogPosts: BlogPost[] = [
     "readingMinutes": 7,
     "intro": [
       "A digital PR campaign is a planned effort to earn press coverage and links by giving journalists something worth writing about. That something is usually new data, a clear story, or a resource that helps their readers. The coverage brings links, brand mentions and referral traffic, and because a journalist chose to publish it, those links carry a weight that bought placements rarely match.",
-      "I have watched plenty of campaigns fail for the same reason: they started with the link and worked backwards. A survey with leading questions, a ranking nobody asked for, or a press release dressed up as news will not earn coverage from a good journalist. This guide explains how to build a campaign around something genuinely newsworthy, and how to pitch it without becoming spam."
+      "I have watched plenty of campaigns fail for the same reason: they started with the link and worked backwards. A survey with leading questions, a ranking nobody asked for, or a press release dressed up as news will not earn coverage from a good journalist. This guide explains how to build a campaign around something genuinely newsworthy, and how to [pitch it without becoming spam](/blog/guest-post-outreach-email-template)."
     ],
     "keyTakeaways": [
       "Digital PR earns links by giving journalists something worth covering.",
@@ -2451,7 +2458,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Building the asset properly",
         "paragraphs": [
           "Once the angle is set, build one strong asset around it. That might be a short report with clear charts, an interactive page that lets readers explore the data, or a well written guide that answers the question better than anything else available. The asset lives on your site, because that is where the links should point, and it should be complete enough that a journalist can write their story from it without chasing you for basics.",
-          "Keep the asset honest. Show your method, say how many people you surveyed or where the data came from, and do not hide the limits of what you found. Journalists check sources, and a campaign that falls apart under one question does more damage than no campaign at all. If you want the wider comparison first, our guide to digital PR versus link building explains where the two approaches overlap and where they part ways."
+          "Keep the asset honest. Show your method, say how many people you surveyed or where the data came from, and do not hide the limits of what you found. Journalists check sources, and a campaign that falls apart under one question does more damage than no campaign at all. If you want the wider comparison first, our guide to [digital PR versus link building](/blog/digital-pr-vs-link-building) explains where the two approaches overlap and where they part ways."
         ],
         "bullets": [
           "Build one strong asset, not five thin ones.",
@@ -2539,15 +2546,15 @@ export const blogPosts: BlogPost[] = [
       {
         "heading": "What anchor text is, in plain terms",
         "paragraphs": [
-          "When you write a sentence and link part of it to another page, the linked words are the anchor text. In a sentence like read our guide to link audits, the words guide to link audits are the anchor if they carry the link. The rest of the sentence is context. A reader who clicks should land on a page that matches what the anchor promised, and a search engine reading the page uses those words as one signal among many about the destination.",
-          "Anchor text exists on your own site and on other sites. Internal anchors connect your pages to each other. External anchors are the words other sites use when they link to you. You control the first group completely. You influence the second group only through the content you publish and the relationships you build, which is why earning natural anchors matters more than engineering them."
+          "When you write a sentence and link part of it to another page, the linked words are the anchor text. In a sentence like read our [guide to link audits](/blog/link-audit-seo), the words guide to link audits are the anchor if they carry the link. The rest of the sentence is context. A reader who clicks should land on a page that matches what the anchor promised, and a search engine reading the page uses those words as one signal among many about the destination.",
+          "Anchor text exists on your own site and on other sites. [Internal anchors](/blog/internal-linking-strategy) connect your pages to each other. External anchors are the words other sites use when they link to you. You control the first group completely. You influence the second group only through the content you publish and the relationships you build, which is why earning natural anchors matters more than engineering them."
         ]
       },
       {
         "heading": "The main types of anchor text",
         "paragraphs": [
           "Branded anchors use a business or site name, such as SEODilated. Generic anchors use phrases like click here, read more, or this guide. Naked URLs use the raw address itself, such as www.example.com. Exact match anchors repeat the keyword the linked page targets, and partial match anchors include the keyword inside a longer phrase, such as a practical guide to link audits.",
-          "None of these types is good or bad on its own. A natural link profile contains all of them, because real people link in different ways. The problem starts when one type dominates, especially exact match. If fifty sites all link to your page with the same commercial phrase, that pattern suggests the links were arranged, not earned, and Google's spam policies treat that kind of manipulation seriously."
+          "None of these types is good or bad on its own. A natural link profile contains all of them, because real people link in different ways. The problem starts when one type dominates, especially exact match. If fifty sites all link to your page with the same commercial phrase, that pattern suggests [the links were arranged, not earned](/blog/what-is-a-toxic-backlink), and Google's spam policies treat that kind of manipulation seriously."
         ],
         "bullets": [
           "Branded: the business or site name.",
@@ -2640,8 +2647,8 @@ export const blogPosts: BlogPost[] = [
     "publishDate": "2026-12-08",
     "readingMinutes": 7,
     "intro": [
-      "Broken link building is a simple idea: find a link on someone else's website that no longer works, then offer your page as a replacement. The site owner gets a dead link fixed, their readers stop hitting an error page, and you earn a link from a relevant page. Everyone gains something, which is why this tactic has lasted while so many link building tricks have not.",
-      "It works best when you already have a genuinely useful page to offer. If your page is a thin rewrite of the dead one, the site owner has no reason to accept, and you will burn a contact for nothing. This guide walks through the full process: finding broken links worth replacing, checking the fit, and writing a pitch that gets a yes."
+      "[Broken link building](/link-building) is a simple idea: find a link on someone else's website that no longer works, then offer your page as a replacement. The site owner gets a dead link fixed, their readers stop hitting an error page, and you earn a link from a relevant page. Everyone gains something, which is why this tactic has lasted while so many link building tricks have not.",
+      "It works best when you already have a genuinely useful page to offer. If your page is a thin rewrite of the dead one, the site owner has no reason to accept, and you will burn a contact for nothing. This guide walks through the full process: finding broken links worth replacing, checking the fit, and [writing a pitch that gets a yes](/blog/guest-post-outreach-email-template)."
     ],
     "keyTakeaways": [
       "Broken link building replaces a dead link with your working page.",
@@ -2750,7 +2757,7 @@ export const blogPosts: BlogPost[] = [
     "readingMinutes": 7,
     "intro": [
       "Writing a guest post that gets published starts before you type a word. It starts with choosing a site whose readers you can genuinely help, and an angle that fits what that site already publishes. Editors reject most guest posts for the same two reasons: the topic does not fit their readers, or the article says nothing they have not already published. Both problems are decided before the writing begins.",
-      "I have written and placed guest posts for seven years, and the process below is the one I teach new writers on our team. It covers picking the angle, studying the site, structuring the article, and handling edits and follow ups. If you are new to the whole idea, our beginner's guide to what a guest post is explains the basics first."
+      "I have written and placed guest posts for seven years, and the process below is the one I teach new writers on our team. It covers picking the angle, studying the site, structuring the article, and handling edits and follow ups. If you are new to the whole idea, our beginner's guide to [what a guest post is](/blog/what-is-a-guest-post) explains the basics first."
     ],
     "keyTakeaways": [
       "Pick a site and an angle that fits its readers before you start writing.",
@@ -2771,7 +2778,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Study the site before you pitch",
         "paragraphs": [
           "Read at least five recent articles on the target site before you propose anything. Note the length, the structure, the tone, and the kind of examples they use. Check what they have already covered on your topic, so you do not pitch a duplicate, and read their guidelines page if they have one. Editors notice when a writer has done this homework, and they notice just as quickly when one has not.",
-          "Then pitch one specific idea, not a vague offer to write anything. A short email works best: the proposed title, two or three lines on what the article will cover, and one line on why it fits their readers. If you have published work elsewhere, link to your best example. Our guest post outreach email template shows the shape of a pitch that gets replies, with examples you can adapt."
+          "Then pitch one specific idea, not a vague offer to write anything. A short email works best: the proposed title, two or three lines on what the article will cover, and one line on why it fits their readers. If you have published work elsewhere, link to your best example. Our [guest post outreach email template](/blog/guest-post-outreach-email-template) shows the shape of a pitch that gets replies, with examples you can adapt."
         ],
         "bullets": [
           "Read five recent articles to learn the site's tone and standards.",
@@ -2784,7 +2791,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Structure that editors like",
         "paragraphs": [
           "Start with a short introduction that states the problem and the promise of the article. Follow it with clear headings that match the questions a reader would ask, in the order they would ask them. Short paragraphs, one point each, keep the article readable, and a short list or example under each heading gives the reader something concrete to take away.",
-          "End with a conclusion that sums up what to do next, not a sales pitch for your services. Most sites allow a short author bio with a link, and that is where your introduction belongs, not in the body of the article. If you link to your own site inside the article, do it once, where it genuinely helps the reader, and keep the anchor text natural. Our guide to anchor text explains how to choose wording that reads well and stays safe."
+          "End with a conclusion that sums up what to do next, not a sales pitch for your services. Most sites allow a short author bio with a link, and that is where your introduction belongs, not in the body of the article. If you link to your own site inside the article, do it once, where it genuinely helps the reader, and keep the anchor text natural. Our [guide to anchor text](/blog/what-is-anchor-text) explains how to choose wording that reads well and stays safe."
         ]
       },
       {
@@ -2894,7 +2901,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Choose anchor text that describes the page",
         "paragraphs": [
           "Anchor text is the clickable wording of a link, and on your own site you control it completely. Use wording that tells the reader exactly what they will find: link the phrase that describes the destination, not a vague click here, and not the same keyword phrase from every page. A reader deciding whether to click should be able to predict the destination from the anchor alone.",
-          "Vary the wording naturally. If ten pages all link to your SEO service with the same phrase, the pattern looks mechanical, and it wastes the chance to describe the page from different angles. One page might link with our SEO service, another with how we handle technical SEO, and a third with a plain mention of the service in context. Our guide to anchor text covers the different types in detail, and the same principles apply to internal links."
+          "Vary the wording naturally. If ten pages all link to [your SEO service](/services/seo) with the same phrase, the pattern looks mechanical, and it wastes the chance to describe the page from different angles. One page might link with our SEO service, another with how we handle technical SEO, and a third with a plain mention of the service in context. Our [guide to anchor text](/blog/what-is-anchor-text) covers the different types in detail, and the same principles apply to internal links."
         ]
       },
       {
@@ -2908,7 +2915,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Keep the structure maintained",
         "paragraphs": [
           "Internal linking is not a one off task. Every new article you publish should link to the relevant hub and to two or three related pages, and older articles should gain a link to the new one where it fits. That habit keeps the structure growing with the site instead of falling behind it, and it takes only a few minutes per article once it becomes routine.",
-          "Review the structure every few months, and always after a redesign or a migration. Check for broken internal links, pages that lost their links during a rebuild, and hubs that have grown stale as new supporting pages were added. Our SEO audit template includes an internal link check in its crawling section, and it is a good place to record what you find. A site whose links are maintained stays easy to use, easy to crawl, and easy to trust, which is exactly what both readers and search engines reward."
+          "Review the structure every few months, and always after a redesign or a migration. Check for broken internal links, pages that lost their links during a rebuild, and hubs that have grown stale as new supporting pages were added. Our [SEO audit template](/blog/seo-audit-template) includes an internal link check in its crawling section, and it is a good place to record what you find. A site whose links are maintained stays easy to use, easy to crawl, and easy to trust, which is exactly what both readers and search engines reward."
         ],
         "bullets": [
           "Link every new article to its hub and to related pages.",
