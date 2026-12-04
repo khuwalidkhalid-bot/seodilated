@@ -723,10 +723,11 @@ export const blogPosts: BlogPost[] = [
     "category": "Link Building",
     "keyword": "how much does link building cost",
     "publishDate": "2026-11-21",
+    "updatedDate": "2026-12-04",
     "readingMinutes": 6,
     "intro": [
-      "Link building costs vary because you are not buying a standard product. You are paying for access to real websites, editorial judgement, content, outreach time and the risk that some placements will fail and need replacing. A quote only makes sense when you know which of those things it actually includes.",
-      "This is the conversation I have with clients before any numbers are discussed. Two agencies can use the same words, guest post or digital PR, and mean completely different work. One may have a vetted list, a writer who understands the niche and a process for checking traffic and relevance. Another may be reselling the same recycled sites to every buyer. The cheaper quote is not always the bargain it appears to be."
+      "Link building costs vary because you are not buying a standard product. You are paying for access to real websites, editorial judgement, content, outreach time and the risk that some placements will fail and need replacing. A quote only makes sense when you know which of those things it actually includes. The pricing benchmarks in this guide are as of December 2026.",
+      "This is the conversation I have with clients before any numbers are discussed. Two agencies can use the same words, [guest post](/guest-posts) or digital PR, and mean completely different work. One may have a vetted list, a writer who understands the niche and a process for checking traffic and relevance. Another may be reselling the same recycled sites to every buyer. The cheaper quote is not always the bargain it appears to be."
     ],
     "keyTakeaways": [
       "There is no standard market price for a backlink or a guest post.",
@@ -739,7 +740,7 @@ export const blogPosts: BlogPost[] = [
       {
         "heading": "What you are actually paying for",
         "paragraphs": [
-          "A proper placement has several costs hidden inside it. Someone has to find suitable sites, check that they have real readers, pitch an idea an editor will accept, write or brief the content, manage revisions, and then verify that the link is live and correctly placed. If the placement later disappears, a responsible provider deals with that too. The link itself is only the visible end of the chain.",
+          "A proper placement has several costs hidden inside it. Someone has to find [suitable sites](/websites), check that they have real readers, pitch an idea an editor will accept, write or brief the content, manage revisions, and then verify that the link is live and correctly placed. If the placement later disappears, a responsible provider deals with that too. The link itself is only the visible end of the chain.",
           "You are also paying for restraint. Good outreach says no far more often than it says yes: no to sites with fake traffic, no to pages stuffed with unrelated sponsored posts, no to editors who will publish anything for anyone. That filtering takes time, and it is one of the main reasons careful work cannot be priced like bulk work."
         ]
       },
@@ -753,21 +754,21 @@ export const blogPosts: BlogPost[] = [
         ],
         "heading": "The drivers that move the price",
         "paragraphs": [
-          "The largest driver is the quality of the target site. A relevant website with genuine organic traffic, a real audience and an editor who protects their standards is harder to reach and more valuable once you are there. Niche matters too. Finance, law, health and competitive software topics usually need more outreach effort and better content than a broad lifestyle topic, because editors receive more pitches and readers expect more expertise.",
+          "The largest driver is the quality of the target site. A relevant website with genuine organic traffic, a real audience and an editor who protects their standards is harder to reach and more valuable once you are there. Niche matters too. Finance, law, health and competitive software topics usually need more outreach effort and better content than a broad lifestyle topic, because editors receive more pitches and readers expect more expertise. Published pricing research puts the range at roughly $100 to over $1,500 per link, with competitive niches reaching around $2,000, as [Siege Media's 2026 cost guide](https://www.siegemedia.com/seo/link-building-cost) reports.",
           "Content is the second driver. A short, generic article costs less to produce than a well researched piece written to a publication's style, with proper sources and a reason to exist beyond your link. Then there is control: the more specific your requirements on anchor text, placement, geography and approval, the more work each successful link takes."
         ]
       },
       {
         "heading": "How the main pricing models work",
         "paragraphs": [
-          "Per placement pricing means you pay for each agreed link that goes live. It is easy to understand and suits buyers who want specific sites or a defined test. The risk is that it can reward volume over judgement, so the agreement should cover site criteria, content standards and what happens if a link is removed.",
+          "Per placement pricing means you pay for each agreed link that goes live. It is easy to understand and suits buyers who want specific sites or a defined test. The risk is that it can reward volume over judgement, so the agreement should cover site criteria, content standards and what happens if a link is removed. Published research shows how wide the gap between formats is: [Ahrefs' outreach study](https://ahrefs.com/blog/buy-backlinks/) found sites asking $361.44 on average for a link added to an existing page, and $77.80 for a paid guest post before content costs. The two formats are different kinds of work, as our [guest posts vs niche edits](/blog/guest-posts-vs-niche-edits) guide explains.",
           "A monthly retainer buys an ongoing programme: strategy, outreach, content and reporting over time. It suits competitive markets where steady growth matters more than a one off batch. Hourly or day based pricing is closer to consultancy. You pay for the specialist's time and direction, which can work well if you have writers or outreach staff in house. None of these models is automatically better. The right choice depends on whether you need placements, a programme or expertise."
         ]
       },
       {
         "heading": "Why cheap and expensive work are rarely the same work",
         "paragraphs": [
-          "When a quote looks unusually cheap, ask where the saving comes from. It may be efficient systems and long standing publisher relationships, which is fair enough. Or it may be skipped checks, thin content, sites that sell to everyone, or links placed where no reader will ever see them. Those savings show up later as weak results, lost placements or a profile you would not want a competitor, or Google, to inspect closely.",
+          "When a quote looks unusually cheap, ask where the saving comes from. It may be efficient systems and long standing publisher relationships, which is fair enough. Or it may be skipped checks, thin content, sites that sell to everyone, or links placed where no reader will ever see them. Those savings show up later as weak results, lost placements or a profile you would not want a competitor to inspect closely, and paid links are exactly what [Google's spam policies](https://developers.google.com/search/docs/essentials/spam-policies) warn against.",
           "Expensive work should also explain itself. A higher price should buy visible things: stricter site selection, better writing, clearer reporting, honest advice about what not to target, and replacements when something goes wrong. If a provider cannot describe those things plainly, a premium price is just a premium price. Price is a clue, never the whole answer."
         ]
       },
@@ -809,6 +810,14 @@ export const blogPosts: BlogPost[] = [
       {
         "label": "Google Search Central: Creating helpful, reliable, people-first content",
         "url": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content"
+      },
+      {
+        "label": "Ahrefs: Should You Buy Backlinks in 2024? It Depends",
+        "url": "https://ahrefs.com/blog/buy-backlinks/"
+      },
+      {
+        "label": "Siege Media: How Much Does Link Building Cost in 2026?",
+        "url": "https://www.siegemedia.com/seo/link-building-cost"
       }
     ],
     "relatedService": {
