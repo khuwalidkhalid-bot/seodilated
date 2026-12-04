@@ -172,7 +172,7 @@ export default function LinkBuildingPage() {
           <div className="section-head">
             <span className="eyebrow">Link Types</span>
             <h2>Three ways we build your links.</h2>
-            <p>Most campaigns mix guest posts and niche edits. If you want it fully handled, the managed service runs the whole program for you.</p>
+            <p>Most campaigns mix <Link href="/guest-posts">guest posts</Link> and <Link href="/blog/what-are-niche-edits">niche edits</Link>. If you want it fully handled, the <Link href="/managed-link-building">managed service</Link> runs the whole program for you.</p>
           </div>
           <div className="grid grid-3">
             {types.map((t) => (
@@ -191,7 +191,7 @@ export default function LinkBuildingPage() {
           <div className="section-head">
             <span className="eyebrow">Quality Checks</span>
             <h2>Checked before placement. Covered after it.</h2>
-            <p>A link is only worth buying if the site behind it is real. These six checks run on every publisher before it is ever proposed to you.</p>
+            <p>A link is only worth buying if the site behind it is real. These six checks run on <Link href="/websites">every publisher</Link> before it is ever proposed to you.</p>
           </div>
           <div className="grid grid-3">
             {checks.map((c) => (
