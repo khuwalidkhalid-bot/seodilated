@@ -284,8 +284,8 @@ export const blogPosts: BlogPost[] = [
   },
   {
     "slug": "guest-posts-vs-niche-edits",
-    "image": "/blog/guest-post-vs-niche-edit-comparison.webp",
-    "imageAlt": "Comparison of writing a new guest post article and inserting a link into an existing published article",
+    "image": "/blog/guest-post-vs-niche-edit-side-by-side.webp",
+    "imageAlt": "Side-by-side comparison of guest posts and niche edits: timeline, control and average placement cost from Ahrefs' paid-link study",
     "title": "Guest Posts vs Niche Edits: Which Link Should You Buy First?",
     "seoTitle": "Guest Posts vs Niche Edits: Which Should You Buy First?",
     "metaDescription": "Guest posts vs niche edits compared by a working link builder: control, speed, cost and risk, plus a simple rule for which one your site should buy first.",
@@ -293,7 +293,7 @@ export const blogPosts: BlogPost[] = [
     "category": "Guest Posting",
     "keyword": "guest posts vs niche edits",
     "publishDate": "2026-11-17",
-    "updatedDate": "2026-11-30",
+    "updatedDate": "2026-12-05",
     "readingMinutes": 7,
     "intro": [
       "For most websites buying their first links, the [guest post](/blog/what-is-a-guest-post) is the safer first purchase. You get a new article written around your topic, you approve the content and the anchor text before anything goes live, and the link sits inside context you helped shape. A niche edit is the better second tool: it is faster and usually cheaper, and it places your link inside an article that already exists and is already indexed, which makes it ideal for pushing a specific page once you have something worth pushing.",
@@ -330,14 +330,14 @@ export const blogPosts: BlogPost[] = [
         ],
         "heading": "What drives the cost of each",
         "paragraphs": [
-          "A guest post bundles several costs into one price: the outreach labour, the writing, the site's placement fee and the hours spent in edits and follow-ups. You are buying a small publishing project, not just a link, and the price reflects that.",
+          "A guest post bundles several costs into one price: the outreach labour, the writing, the site's placement fee and the hours spent in edits and follow-ups. You are buying a small publishing project, not just a link, and the price reflects that. The gap between the two formats is large: [Ahrefs' study of paid links](https://ahrefs.com/blog/buy-backlinks/) found sites asking $361.44 on average for a link added to an existing page, and $77.80 for a paid guest post before content costs.",
           "A niche edit removes the writing and most of the waiting, so it usually costs less on a comparable site. What you are paying for instead is access to an existing asset: a page with history, rankings and readers that took its owner time to build. In both formats the underlying [price drivers](/blog/how-much-does-link-building-cost) are the same: the authority of the site, whether it has genuine traffic, how commercial your niche is, and how selective the editor is."
         ]
       },
       {
         "heading": "The risks, stated plainly",
         "paragraphs": [
-          "Both formats are paid links, and Google's spam policies are clear that buying links to manipulate rankings counts as link spam. Anyone who tells you either format is completely safe is selling you something. The practical question is not how to hide what you are doing, but whether the placement would still make editorial sense if rankings did not exist.",
+          "Both formats are paid links, and [Google's spam policies](https://developers.google.com/search/docs/essentials/spam-policies) are clear that buying links to manipulate rankings counts as link spam. Anyone who tells you either format is completely safe is selling you something. The practical question is not how to hide what you are doing, but whether the placement would still make editorial sense if rankings did not exist.",
           "For guest posts, the risk concentrates in the site: blogs that publish any topic for anyone, filled with thin articles and no real audience, add little and can form a pattern that is easy to spot. For niche edits, the risk concentrates in the page: insertions into hacked sites, irrelevant articles, or pages already stuffed with unrelated outbound links are the ones that cause trouble. A relevant link on a genuine page, with a natural anchor, is a very different proposition from either of those.",
           "Keep anchor text mostly branded or natural, link to pages that genuinely help the reader of the host article, and build at a pace that matches the growth of your site. That discipline protects you far more than the choice between the two formats."
         ]
@@ -374,6 +374,10 @@ export const blogPosts: BlogPost[] = [
       }
     ],
     "sources": [
+      {
+        "label": "Ahrefs: How Much Do Backlinks Cost?",
+        "url": "https://ahrefs.com/blog/buy-backlinks/"
+      },
       {
         "label": "Google Search Central: Spam policies for Google web search",
         "url": "https://developers.google.com/search/docs/essentials/spam-policies"
