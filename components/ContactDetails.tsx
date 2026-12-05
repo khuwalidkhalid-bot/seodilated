@@ -56,6 +56,16 @@ export default function ContactDetails() {
           <a href={phoneHref}>{phone}</a>
         </div>
       </div>
+      <div className="contact-detail">
+        <div className="icon">⌖</div>
+        <div>
+          <h4>Address</h4>
+          <p>
+            Nanpantan Rd, Loughborough, Leicestershire, LE11 3YD, United
+            Kingdom
+          </p>
+        </div>
+      </div>
       {socialLinks.map((link) => (
         <div className="contact-detail" key={link.id}>
           <div className="icon">{platformIcon(link.platform)}</div>
