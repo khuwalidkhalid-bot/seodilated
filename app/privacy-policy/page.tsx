@@ -21,7 +21,8 @@ export default function PrivacyPolicyPage() {
         SEODilated is the data controller of the personal data described in
         this policy. We provide SEO services, including guest posts, niche
         edits, press releases and wider SEO services, through our website at
-        www.seodilated.com.
+        www.seodilated.com. Our business address is Nanpantan Rd,
+        Loughborough, Leicestershire, LE11 3YD, United Kingdom.
       </p>
       <p>
         If you have any questions about this policy or how we handle your
@@ -180,6 +181,9 @@ export default function PrivacyPolicyPage() {
         </a>
         <br />
         Phone: <a href="tel:+447832367128">+44 7832 367128</a>
+        <br />
+        Address: Nanpantan Rd, Loughborough, Leicestershire, LE11 3YD,
+        United Kingdom
         <br />
         Website: www.seodilated.com
       </p>
