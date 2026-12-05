@@ -118,6 +118,10 @@ export default function Footer() {
                 <a href={phoneHref}>{phone}</a>
               </li>
               <li>
+                Nanpantan Rd, Loughborough, Leicestershire, LE11 3YD, United
+                Kingdom
+              </li>
+              <li>
                 <Link href="/contact">Free site review</Link>
               </li>
             </ul>
