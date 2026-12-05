@@ -94,6 +94,9 @@ export default function RefundPolicyPage() {
         </a>
         <br />
         Phone: <a href="tel:+447832367128">+44 7832 367128</a>
+        <br />
+        Address: Nanpantan Rd, Loughborough, Leicestershire, LE11 3YD,
+        United Kingdom
       </p>
     </LegalShell>
   );
