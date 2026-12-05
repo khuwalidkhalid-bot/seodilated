@@ -12,6 +12,8 @@ export const SITE_DESCRIPTION =
   "SEODilated is a full-service digital agency: SEO, AEO and GEO, guest posting, link building, web development, ecommerce, content and social media.";
 export const CONTACT_EMAIL = "contact@seodilated.com";
 export const CONTACT_PHONE = "+44 7832 367128";
+export const BUSINESS_ADDRESS =
+  "Nanpantan Rd, Loughborough, Leicestershire, LE11 3YD, United Kingdom";
 export const OG_IMAGE_PATH = "/seodilated-cover.png";
 export const LOGO_PATH = "/seodilated-icon.png";
 
@@ -95,6 +97,14 @@ export const organizationJsonLd = {
   description: SITE_DESCRIPTION,
   email: CONTACT_EMAIL,
   telephone: CONTACT_PHONE,
+  address: {
+    "@type": "PostalAddress",
+    streetAddress: "Nanpantan Rd",
+    addressLocality: "Loughborough",
+    addressRegion: "Leicestershire",
+    postalCode: "LE11 3YD",
+    addressCountry: "GB",
+  },
   slogan: "SEO, websites and growth, done properly.",
   founder: {
     "@type": "Person",
