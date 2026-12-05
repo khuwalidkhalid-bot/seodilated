@@ -98,8 +98,9 @@ export default function CookiePolicyPage() {
         <a href="mailto:contact@seodilated.com">
           contact@seodilated.com
         </a>{" "}
-        or +44 7832 367128. For how we handle personal data more generally,
-        see our Privacy Policy.
+        or +44 7832 367128. Our business address is Nanpantan Rd,
+        Loughborough, Leicestershire, LE11 3YD, United Kingdom. For how we
+        handle personal data more generally, see our Privacy Policy.
       </p>
     </LegalShell>
   );
