@@ -505,8 +505,8 @@ export const blogPosts: BlogPost[] = [
   },
   {
     "slug": "dofollow-vs-nofollow-links",
-    "image": "/blog/dofollow-vs-nofollow-link-comparison.webp",
-    "imageAlt": "Comparison of a dofollow link passing ranking signal and a nofollow link where the signal is blocked",
+    "image": "/blog/dofollow-vs-nofollow-rel-attributes.webp",
+    "imageAlt": "HTML page source showing four anchor tags: a plain followed link, and links marked rel nofollow, rel sponsored and rel ugc",
     "title": "Dofollow vs Nofollow Links: What the Difference Actually Means for Your Rankings",
     "seoTitle": "Dofollow vs Nofollow Links: What Actually Matters",
     "metaDescription": "Dofollow vs nofollow links explained in plain English: what each one tells Google, how they affect rankings, and when to use sponsored and ugc tags safely.",
@@ -514,9 +514,10 @@ export const blogPosts: BlogPost[] = [
     "category": "Link Building",
     "keyword": "dofollow vs nofollow links",
     "publishDate": "2026-11-19",
+    "updatedDate": "2026-12-06",
     "readingMinutes": 7,
     "intro": [
-      "The difference between dofollow and nofollow links is simple: a dofollow link is an ordinary link that can pass ranking signals, while a nofollow link carries a rel attribute telling Google not to treat it as a straightforward vote for the target page. Since September 2019, Google has treated nofollow as a hint rather than a strict instruction, so the old black and white view no longer holds.",
+      "The difference between dofollow and nofollow links is simple: a dofollow link is an ordinary link that can pass ranking signals, while a nofollow link carries a rel attribute telling Google not to treat it as a straightforward vote for the target page. Since September 2019, Google has [treated nofollow as a hint](https://developers.google.com/search/blog/2019/09/evolving-nofollow-new-ways-to-identify) rather than a strict instruction, so the old black and white view no longer holds.",
       "In [link building](/link-building) work, this distinction gets exaggerated. Clients sometimes ask for only dofollow links, as if nofollow links were worthless, or worry that a handful of nofollow links will harm a campaign. Neither view matches how real link profiles look. What matters is where the link sits, whether the page is relevant and trusted, and whether the link exists for readers or only for search engines."
     ],
     "keyTakeaways": [
@@ -530,7 +531,7 @@ export const blogPosts: BlogPost[] = [
       {
         "heading": "What a dofollow link actually is",
         "paragraphs": [
-          "There is no dofollow tag in HTML. A so-called dofollow link is just the default: an ordinary link with no rel attribute changing how it should be treated. Search engines can follow it, use its anchor text as context, and count it within the systems that assess which pages are authoritative on a topic. When SEOs say a guest post includes a dofollow link, they mean the publisher has not added nofollow or sponsored attributes to it.",
+          "There is no dofollow tag in HTML. A so-called dofollow link is just the default: an ordinary link with [no rel attribute](https://developers.google.com/search/docs/crawling-indexing/qualify-outbound-links) changing how it should be treated. Search engines can follow it, use its anchor text as context, and count it within the systems that assess which pages are authoritative on a topic. When SEOs say a guest post includes a dofollow link, they mean the publisher has not added nofollow or sponsored attributes to it.",
           "Not every followed link carries equal weight. A link inside a relevant article on a trusted site, read by the right audience, is very different from a followed link buried in a footer, a blogroll or a page built to hold hundreds of outbound links. The label is only the starting point. Editors and search engines both judge the setting around the link."
         ]
       },
@@ -543,7 +544,7 @@ export const blogPosts: BlogPost[] = [
         ],
         "heading": "What nofollow does, and what it does not do",
         "paragraphs": [
-          "A nofollow link includes rel=\"nofollow\" in the code. It was created so site owners could link to something without endorsing it for ranking purposes, for example in comments or to an untrusted source. For years it was treated as a firm instruction to ignore the link for rankings. Google changed that approach in 2019 and now treats nofollow, sponsored and ugc as hints, which means Google may choose to use the link as a signal in some cases.",
+          "A nofollow link includes rel=\"nofollow\" in the code. It was created so site owners could link to something without endorsing it for ranking purposes, for example in comments or to an untrusted source. For years it was treated as a firm instruction to ignore the link for rankings. Google changed that approach in 2019 and now [treats nofollow, sponsored and ugc as hints](https://developers.google.com/search/blog/2019/09/evolving-nofollow-new-ways-to-identify), which means Google may choose to use the link as a signal in some cases.",
           "Nofollow does not mean invisible or useless. People can still click the link, visit the site and become customers. Many large platforms apply nofollow to profile and user links, yet those pages can still support discovery, branded searches and referrals. A nofollow link from a respected publication may be commercially valuable even if its direct ranking effect is limited or uncertain."
         ]
       },
@@ -557,8 +558,8 @@ export const blogPosts: BlogPost[] = [
       {
         "heading": "When you should qualify your own outbound links",
         "paragraphs": [
-          "If you publish content on your own site, the rules matter in the other direction too. Links that exist because someone paid, sent a product, sponsored a post or otherwise gave something of value should be qualified with rel=\"sponsored\". Links in comments, forum posts and other user-generated areas should use rel=\"ugc\", often alongside nofollow. Ordinary editorial links to sources you genuinely recommend do not need an attribute.",
-          "This is not just tidiness. Google’s spam policies cover links created mainly to manipulate rankings, including paid links that pass ranking signals without proper qualification. Clear labelling protects readers, publishers and clients. In outreach work, I would rather place a properly disclosed sponsored link on a strong site than hide a paid placement and pretend it was purely editorial."
+          "If you publish content on your own site, the rules matter in the other direction too. Links that exist because someone paid, sent a product, sponsored a post or otherwise gave something of value should be [qualified with rel=\"sponsored\"](https://developers.google.com/search/docs/crawling-indexing/qualify-outbound-links). Links in comments, forum posts and other user-generated areas should use rel=\"ugc\", often alongside nofollow. Ordinary editorial links to sources you genuinely recommend do not need an attribute.",
+          "This is not just tidiness. [Google's spam policies](https://developers.google.com/search/docs/essentials/spam-policies) cover links created mainly to manipulate rankings, including paid links that pass ranking signals without proper qualification. Clear labelling protects readers, publishers and clients. In outreach work, I would rather place a properly disclosed sponsored link on a strong site than hide a paid placement and pretend it was purely editorial."
         ]
       },
       {
@@ -577,7 +578,7 @@ export const blogPosts: BlogPost[] = [
     ],
     "faqs": [
       {
-        "a": "No. Their direct ranking effect is limited and, since 2019, Google may treat the attribute as a hint rather than an instruction to ignore the link entirely. Nofollow links can also bring referral traffic, brand visibility and discovery, which are valuable even when they are not the strongest ranking asset.",
+        "a": "No. Their direct ranking effect is limited and, since 2019, Google may treat the attribute as a hint rather than an instruction to ignore the link entirely. Nofollow links can also bring [referral traffic, brand visibility and discovery](https://ahrefs.com/blog/nofollow-links/), which are valuable even when they are not the strongest ranking asset.",
         "q": "Are nofollow links completely useless for SEO?"
       },
       {
@@ -599,12 +600,20 @@ export const blogPosts: BlogPost[] = [
         "url": "https://developers.google.com/search/docs/crawling-indexing/qualify-outbound-links"
       },
       {
+        "label": "Google Search Central Blog: Evolving nofollow, new ways to identify the nature of links",
+        "url": "https://developers.google.com/search/blog/2019/09/evolving-nofollow-new-ways-to-identify"
+      },
+      {
         "label": "Google Search Central: Spam policies for Google web search",
         "url": "https://developers.google.com/search/docs/essentials/spam-policies"
       },
       {
         "label": "Google Search Central: How to make your links crawlable",
         "url": "https://developers.google.com/search/docs/crawling-indexing/links-crawlable"
+      },
+      {
+        "label": "Ahrefs: What Is a Nofollow Link? Everything You Need to Know",
+        "url": "https://ahrefs.com/blog/nofollow-links/"
       }
     ],
     "relatedService": {
