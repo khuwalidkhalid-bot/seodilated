@@ -182,7 +182,8 @@ export default function Home() {
               <span className="eyebrow">The Platform</span>
               <h2>Link building, consolidated.</h2>
               <p>
-                One service covers the whole job: finding the right websites,
+                One service covers the whole job:{" "}
+                <Link href="/websites">finding the right websites</Link>,
                 producing the content, placing the link and standing behind it
                 after it goes live.
               </p>
@@ -348,7 +349,12 @@ export default function Home() {
                 <h3>AEO</h3>
                 <p>
                   Answer engine optimisation so AI search tools quote your
-                  brand, with audits and structured answers.
+                  brand, with audits and structured answers. Start with our
+                  guide to{" "}
+                  <Link href="/blog/how-to-appear-in-chatgpt-answers">
+                    appearing in ChatGPT answers
+                  </Link>
+                  .
                 </p>
                 <Link href="/aeo" className="btn btn-outline">
                   AEO services
