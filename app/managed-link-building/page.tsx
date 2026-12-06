@@ -332,9 +332,10 @@ export default function ManagedPage() {
             <span className="eyebrow">Why Managed Exists</span>
             <h2>The five headaches this service takes off your plate.</h2>
             <p>
-              Link building is easy to start and hard to run well. These are
-              the operational problems that land on anyone doing it
-              themselves, and what a managed campaign absorbs.
+              <Link href="/link-building">Link building</Link> is easy to
+              start and hard to run well. These are the operational problems
+              that land on anyone doing it themselves, and what a managed
+              campaign absorbs.
             </p>
           </div>
           <div className="grid grid-3">
@@ -493,6 +494,14 @@ export default function ManagedPage() {
               Tell us about your site, your niche and where you want to be.
               You will leave the first chat with a clear sense of what a
               campaign would look like, whether you start with us or not.
+              Rather run placements yourself? Browse the{" "}
+              <Link href="/websites">websites marketplace</Link>, order{" "}
+              <Link href="/guest-posts">guest posts</Link> one at a time, or
+              check{" "}
+              <Link href="/blog/how-much-does-link-building-cost">
+                how much link building costs
+              </Link>{" "}
+              before you decide.
             </p>
             <Link href="/contact" className="btn btn-primary">
               Book a Discovery Chat
