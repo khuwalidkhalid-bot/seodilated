@@ -54,7 +54,14 @@ export default function WebsitesPage() {
             Search any domain or browse by niche. Every website below is an
             active publisher with its DR, real traffic and price shown up
             front, refreshed daily. Pick your sites, click Order, and we
-            handle the article, placement and live-link report.
+            handle the article, placement and live-link report. New to
+            buying placements? Start with our guides to{" "}
+            <Link href="/guest-posts">guest posts</Link> and{" "}
+            <Link href="/link-building">link building</Link>, including{" "}
+            <Link href="/blog/how-much-does-link-building-cost">
+              what link building costs
+            </Link>
+            .
           </p>
           <div className="chips">
             {[
