@@ -215,9 +215,13 @@ export default function AboutPage() {
           <div className="cta-band">
             <h2>See what we built.</h2>
             <p>
-              Browse the services, look at the managed option, or talk to us
-              about your campaign. Either way, it starts with a free and
-              honest review of your site.
+              Browse <Link href="/services">the services</Link>, look at the
+              managed option, or talk to us about your campaign. Either way,
+              it starts with a free and honest review of your site. You can
+              also browse the{" "}
+              <Link href="/websites">publisher websites marketplace</Link>{" "}
+              yourself, or read the thinking behind our work on{" "}
+              <Link href="/blog">the blog</Link>.
             </p>
             <Link href="/contact" className="btn btn-primary">
               Get in Touch
