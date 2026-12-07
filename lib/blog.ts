@@ -69,8 +69,8 @@ export function todayLondon(): string {
 export const blogPosts: BlogPost[] = [
   {
     "slug": "how-to-appear-in-chatgpt-answers",
-    "image": "/blog/ai-answer-brand-citations.webp",
-    "imageAlt": "AI chat answer panel citing a brand as a source, representing AI search visibility",
+    "image": "/blog/chatgpt-answer-citations-mock.webp",
+    "imageAlt": "Mock-up of a ChatGPT answer citing SEODilated as a source, showing how numbered citations appear in an AI answer",
     "title": "How to Appear in ChatGPT Answers: A Practical Guide for Businesses",
     "seoTitle": "How to Appear in ChatGPT Answers: Practical Guide",
     "metaDescription": "Learn how to appear in ChatGPT answers with crawlable pages, clear facts, consistent business details, trusted mentions and simple monthly checks over time.",
@@ -78,11 +78,11 @@ export const blogPosts: BlogPost[] = [
     "category": "AI Search",
     "keyword": "how to appear in chatgpt",
     "publishDate": "2026-11-15",
-    "updatedDate": "2026-11-16",
+    "updatedDate": "2026-12-07",
     "readingMinutes": 7,
     "intro": [
-      "To appear in ChatGPT answers, your business needs to be easy to find, easy to understand and worth citing. In practice, that means your key pages must be crawlable and indexed, your facts must be stated plainly, and other trusted websites should mention your brand in the right context. There is no submission form and no paid switch that places you inside an answer.",
-      "I treat this as an extension of [ordinary SEO](/services/seo) rather than a separate dark art. When a client asks why a competitor is named and they are not, the cause is usually mundane: the competitor has a clearer page, a more consistent business profile, or better coverage on third-party sites. Work through those basics first, because they are the parts you can control."
+      "To appear in ChatGPT answers, your business needs to be easy to find, easy to understand and worth citing. In practice, that means your key pages must be [crawlable and indexed](https://developers.google.com/search/docs/crawling-indexing/links-crawlable), your facts must be stated plainly, and other trusted websites should mention your brand in the right context. There is no submission form and no paid switch that places you inside an answer.",
+      "I treat this as an extension of [ordinary SEO](/services/seo) rather than a separate dark art. When a client asks why a competitor is named and they are not, the cause is usually mundane: the competitor has a clearer page, a more consistent business profile, or better coverage on third-party sites. Work through those basics first, because they are the parts you can control. The same work sits behind our [AEO](/services/aeo) and [GEO](/services/geo) services."
     ],
     "keyTakeaways": [
       "ChatGPT can only cite pages and sources its search system can reach, read and index.",
@@ -101,8 +101,8 @@ export const blogPosts: BlogPost[] = [
         ],
         "heading": "Start with pages ChatGPT can actually read",
         "paragraphs": [
-          "Before thinking about prompts or citations, check whether your important pages are visible to search systems at all. A page blocked by robots.txt, hidden behind a login, or published only inside an image or a script-heavy widget gives an AI system very little to work with. Your core service pages, location pages and contact page should load as normal web pages with the main information present in readable text.",
-          "Use Google Search Console and a simple site search to confirm the pages are indexed. Then read each page as a stranger would. Does it say what the business does, who it helps, where it operates and how to make contact, without forcing the reader to hunt through vague claims? If a human cannot summarise the page in one sentence, an AI system will struggle to cite it accurately."
+          "Before thinking about prompts or citations, check whether your important pages are visible to search systems at all. A page [blocked by robots.txt](https://platform.openai.com/docs/bots), hidden behind a login, or published only inside an image or a script-heavy widget gives an AI system very little to work with. Your core service pages, location pages and contact page should load as normal web pages with the main information present in readable text.",
+          "Use Google Search Console and a simple site search to confirm the pages are [indexed](https://developers.google.com/search/docs/appearance/ai-features). Then read each page as a stranger would. Does it say what the business does, who it helps, where it operates and how to make contact, without forcing the reader to hunt through vague claims? If a human cannot summarise the page in one sentence, an AI system will struggle to cite it accurately."
         ]
       },
       {
@@ -128,15 +128,15 @@ export const blogPosts: BlogPost[] = [
       {
         "heading": "Earn mentions beyond your own website",
         "paragraphs": [
-          "Many ChatGPT answers lean on third-party sources, because a business describing itself is only one side of the story. Mentions in relevant trade publications, local news, partner pages, professional directories, review profiles and well-matched [guest articles](/guest-posts) help establish that your business exists in a wider context. The mention does not always need to be a link to matter, although a natural link makes the source easier to follow and verify.",
-          "Quality and relevance matter more than volume. Ten mentions on unrelated sites with thin articles will not build the same confidence as two solid pieces on websites your customers already read. Avoid buying bulk placements or using networks built only to sell links. Apart from the risk under Google’s spam policies, weak sources are unlikely to be the ones an AI system chooses to cite."
+          "Many ChatGPT answers lean on third-party sources, because a business describing itself is only one side of the story. Mentions in relevant trade publications, local news, partner pages, professional directories, review profiles and well-matched [guest articles](/guest-posts) help establish that your business exists in a wider context. The mention does not always need to be a link to matter, although a natural link makes the source easier to follow and verify. [Ahrefs' study of 4,000 ChatGPT answers](https://ahrefs.com/blog/where-does-chatgpt-get-its-information/) found the split depends on the question: for brand questions, 59% of cited links went to company websites, while for best and comparison questions the largest group went to review and advice sites.",
+          "Quality and relevance matter more than volume. Ten mentions on unrelated sites with thin articles will not build the same confidence as two solid pieces on websites your customers already read. Avoid buying bulk placements or using networks built only to sell links. Apart from the risk under [Google's spam policies](https://developers.google.com/search/docs/essentials/spam-policies), weak sources are unlikely to be the ones an AI system chooses to cite."
         ]
       },
       {
         "heading": "Test real questions and keep a record",
         "paragraphs": [
           "Choose a short list of questions your buyers would actually ask, such as “best accountant for contractors in Bristol” or “who supplies office plants in Manchester”. Ask them in ChatGPT on a regular schedule, note which businesses are named, and record the sources cited. Patterns appear quickly: perhaps rivals are cited from a directory you have neglected, or from a guide your site does not yet cover properly.",
-          "Then improve one gap at a time. Update the thin page, correct the directory entry, [pitch the relevant publication](/blog/digital-pr-campaigns), or add a genuinely useful guide that answers the question better. Recheck after the changes have had time to be crawled. Answers vary by wording, location and timing, so judge progress over several checks rather than one screenshot. Anyone promising a guaranteed place in ChatGPT answers is selling certainty that the system itself does not offer."
+          "Then improve one gap at a time. Update the thin page, correct the directory entry, [pitch the relevant publication](/blog/digital-pr-campaigns), or add a genuinely useful guide that answers the question better. Recheck after the changes have had time to be crawled. [Answers vary by wording, location and timing](https://ahrefs.com/blog/where-does-chatgpt-get-its-information/), so judge progress over several checks rather than one screenshot. Anyone promising a guaranteed place in ChatGPT answers is selling certainty that the system itself does not offer."
         ]
       }
     ],
@@ -154,7 +154,7 @@ export const blogPosts: BlogPost[] = [
         "q": "How long does it take to appear in ChatGPT answers?"
       },
       {
-        "a": "They overlap but they are not identical. Good indexing, clear content and trusted references help in both places. The difference is that an AI answer may cite directories, articles and review sources alongside business websites, so your wider web presence matters as much as any single page. We compare the two approaches directly in our guide to answer engine optimisation versus SEO, which covers where the work overlaps and where it parts ways.",
+        "a": "They overlap but they are not identical. Good indexing, clear content and trusted references help in both places. The difference is that an AI answer may cite directories, articles and review sources alongside business websites, so your wider web presence matters as much as any single page. We compare the two approaches directly in our [guide to answer engine optimisation versus SEO](/blog/what-is-aeo-vs-seo), which covers where the work overlaps and where it parts ways.",
         "q": "Is this the same as ranking on Google?"
       }
     ],
@@ -170,6 +170,18 @@ export const blogPosts: BlogPost[] = [
       {
         "label": "Google Search Central: How to make your links crawlable",
         "url": "https://developers.google.com/search/docs/crawling-indexing/links-crawlable"
+      },
+      {
+        "label": "OpenAI: Overview of OpenAI crawlers (OAI-SearchBot)",
+        "url": "https://platform.openai.com/docs/bots"
+      },
+      {
+        "label": "Ahrefs: Where Does ChatGPT Get Its Information? 4 Sources, Explained",
+        "url": "https://ahrefs.com/blog/where-does-chatgpt-get-its-information/"
+      },
+      {
+        "label": "Google Search Central: Spam policies",
+        "url": "https://developers.google.com/search/docs/essentials/spam-policies"
       }
     ],
     "relatedService": {
