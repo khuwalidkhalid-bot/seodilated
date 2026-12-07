@@ -423,6 +423,7 @@ export const blogPosts: BlogPost[] = [
     "category": "Link Building",
     "keyword": "how many backlinks do i need to rank",
     "publishDate": "2026-11-18",
+    "updatedDate": "2026-12-07",
     "readingMinutes": 6,
     "intro": [
       "There is no set number of backlinks that makes a page rank. A page needs a link profile that is competitive for the exact search you want to win, and strong enough compared with the pages already ranking there. For an easy local or niche term that may mean a handful of good referring domains. For a national money term it may mean years of consistent work.",
@@ -484,7 +485,7 @@ export const blogPosts: BlogPost[] = [
         "q": "Can a page rank with no backlinks at all?"
       },
       {
-        "a": "No. More weak or irrelevant links can add cost without adding trust, and manipulative patterns can create risk. A smaller number of relevant links from real websites is usually the better investment. Growth should look like recognition, not like a bulk order.",
+        "a": "No. More weak or irrelevant links can add cost without adding trust, and manipulative patterns can create risk. A smaller number of relevant links from real websites is usually the better investment. A regular [link audit](/blog/link-audit-seo) will show which links are helping your profile and which ones are worth reviewing. Growth should look like recognition, not like a bulk order.",
         "q": "Is more always better with backlinks?"
       },
       {
@@ -2989,6 +2990,737 @@ export const blogPosts: BlogPost[] = [
     "relatedService": {
       "href": "/services/seo",
       "label": "See our SEO service"
+    }
+  },
+  {
+    "slug": "how-much-do-niche-edits-cost",
+    "image": "/blog/niche-edit-cost-comparison.webp",
+    "imageAlt": "A balance scale comparing two website pages, one with a green link icon.",
+    "title": "How Much Do Niche Edits Cost? What Really Decides the Price",
+    "seoTitle": "How Much Do Niche Edits Cost? Price Factors Explained",
+    "metaDescription": "Niche edit prices vary widely. Learn what really decides the cost, from site quality and relevance to placement, and how to judge value before you pay.",
+    "excerpt": "There is no standard price for a niche edit. Here is what decides what you pay, and how to spot a fair deal.",
+    "category": "Link Building",
+    "keyword": "how much do niche edits cost",
+    "publishDate": "2026-12-11",
+    "readingMinutes": 7,
+    "intro": [
+      "A niche edit has no fixed price. Two links that look similar on paper can cost very different amounts, because the price is set by the site, the page, the placement and the work behind it. Anyone who quotes one flat rate for every niche edit is selling a shortcut, not a service. Cost follows quality, and quality is something you can learn to judge before you pay.",
+      "In this guide I will walk through the factors that move the price up or down, the warning signs, and the questions to ask before you buy. If you are new to the idea, start with our guide to [what niche edits are and how they work](/blog/what-are-niche-edits), then come back to work out what a fair price looks like."
+    ],
+    "keyTakeaways": [
+      "There is no standard price for a niche edit; the site, page and placement set it.",
+      "Relevant, well trafficked sites cost more, and are usually worth it.",
+      "In-content links are worth far more than footer or sidebar links.",
+      "Harder niches and genuine outreach raise the price.",
+      "Judge every offer on relevance, traffic and placement first."
+    ],
+    "sections": [
+      {
+        "heading": "What a niche edit is",
+        "paragraphs": [
+          "A niche edit, also called a link insertion, is a link placed into an existing article. The article is already published and indexed, so the link starts working far sooner than a brand new guest post would. The page already has its own history, its own internal links and, in the best cases, its own traffic. You are buying into a page that already exists rather than waiting for a new one to earn its place.",
+          "Because the page already exists, the seller has to do real work: find a relevant page, read it properly, write a natural sentence that fits the article, and persuade the site owner to accept the edit. That effort is part of what you pay for, which is why the cheapest offers are usually the weakest. A link dropped into a random paragraph on an irrelevant page is easy to place, and easy to ignore."
+        ]
+      },
+      {
+        "heading": "The website sets most of the price",
+        "paragraphs": [
+          "The biggest factor is the site you are buying on. A well known publication with a strong link profile, real traffic and a careful editorial team charges more than a small blog, because its links carry more weight. Relevance matters just as much: a link from a site in your own niche is worth more than one from a general site.",
+          "Traffic is a useful second check. A page that real people actually visit is a better home for your link than a page that exists only to host links. Check whether the site publishes regularly, whether its articles get shared, and whether it ranks for real search terms in its niche. A site that fails those checks is rarely worth paying for. Our guide to [how much link building costs overall](/blog/how-much-does-link-building-cost) puts them in a wider context."
+        ]
+      },
+      {
+        "heading": "Where the link sits",
+        "paragraphs": [
+          "Placement is the next big price driver. A link in the main body of an article, surrounded by relevant text, is the most valuable kind: it reads naturally and passes the strongest signal. A link buried in a footer, a sidebar or an author bio is worth far less, and it should cost far less. The same is true of a page with dozens of other outgoing links, where your link is one of many and each one counts for less.",
+          "Ask exactly where your link will go before you pay. A good provider will tell you the page, paragraph and anchor text; if they will not, that is a warning sign. Contextual, in-content placement is the standard you should expect. A cheap link in a poor spot is not a bargain, it is money spent on something that will not move your rankings."
+        ]
+      },
+      {
+        "heading": "Your niche and the outreach",
+        "paragraphs": [
+          "Some niches are simply harder to buy links in. Finance, health and legal sites guard their editorial standards closely, and their owners get approached constantly. That means more outreach, follow ups and rejections before a link is placed, and the price reflects that work. A niche where site owners rarely reply will always cost more than one where editors welcome contributions.",
+          "The outreach method matters too. A link placed through a genuine relationship with a site owner, with a proper pitch and a useful edit, costs more than one bought from a reseller list, because the first kind is real and the second often is not. This is also where [guest posts and niche edits](/blog/guest-posts-vs-niche-edits) differ: a guest post needs a whole new article, while a niche edit needs a good edit on an existing one, but both still need real outreach. Pay for the work, not for a promise."
+        ]
+      },
+      {
+        "heading": "How to judge a niche edit",
+        "paragraphs": [
+          "Before you buy, check three things. First, is the site relevant to your niche and does it publish real content? Second, is the page indexed, with traffic, and ranking for anything? Third, will the link sit in the body of the article with natural anchor text? If the answer to all three is yes, the price is usually fair. If any answer is no, walk away, whatever the price.",
+          "One strong niche edit is worth more than five weak ones. It is better to buy fewer links on good sites than to spread the same budget across low quality placements that add nothing. If you want help choosing, our [link building service](/link-building) starts with a look at your site and your competitors before we suggest a placement. That is how you spend money on links that actually help."
+        ],
+        "bullets": [
+          "Relevance first: site and page should clearly match your topic.",
+          "Real traffic and rankings, not just a high authority score.",
+          "In-content placement with natural anchor text, never a footer.",
+          "A provider who shows the page and placement before you pay."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Is a niche edit cheaper than a guest post?",
+        "a": "Usually, yes, but not always. A guest post needs a whole new article written, pitched and published, while a niche edit only needs a good edit on an existing page, which usually makes it the cheaper option. The exception is a very strong page: a link inside a popular, high quality article can cost more than a guest post on a weaker site."
+      },
+      {
+        "q": "Why do some niche edits cost so little?",
+        "a": "Very cheap niche edits usually come from sites built to sell links, with thin content, little real traffic and pages full of outgoing links. The link may be indexed, but it carries little weight. If a price looks too good to be true, check the site first."
+      },
+      {
+        "q": "Should I pay per link or per month?",
+        "a": "Pay per link when you want control over each placement. A monthly retainer can work if you trust the provider, but ask for a list of every placement and check each one. Never pay for links you cannot see, and never accept a report that hides the actual pages."
+      },
+      {
+        "q": "How do I know if a niche edit is worth it?",
+        "a": "Check the site, the page and the placement. The site should be relevant and publish real content, the page should be indexed with some traffic, and the link should sit naturally in the article body. If all three check out, the price is usually fair. If you are unsure, ask the provider to show you the exact page first."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Google Search Central: Spam policies",
+        "url": "https://developers.google.com/search/docs/essentials/spam-policies"
+      },
+      {
+        "label": "Google Search Central: Qualify your outbound links",
+        "url": "https://developers.google.com/search/docs/crawling-indexing/qualify-outbound-links"
+      },
+      {
+        "label": "Google Search Central: SEO starter guide",
+        "url": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide"
+      },
+      {
+        "label": "Google Search Central: Creating helpful content",
+        "url": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content"
+      }
+    ],
+    "relatedService": {
+      "label": "See our link building service",
+      "href": "/link-building"
+    }
+  },
+  {
+    "slug": "what-is-domain-authority",
+    "image": "/blog/domain-authority-score.webp",
+    "imageAlt": "A website homepage with a rising gauge and link icons.",
+    "title": "What Is Domain Authority? A Plain Explanation for Site Owners",
+    "seoTitle": "What Is Domain Authority? A Plain Explanation",
+    "metaDescription": "Domain Authority is a 1 to 100 score from Moz, not a Google ranking factor. Learn what it measures, why it rises and falls, and how to use it well in practice.",
+    "excerpt": "Domain Authority is a 1 to 100 score predicting ranking strength, not a Google ranking factor. Here is what it measures and how to use it.",
+    "category": "SEO",
+    "keyword": "what is domain authority",
+    "publishDate": "2026-12-12",
+    "readingMinutes": 7,
+    "intro": [
+      "Domain Authority, usually shortened to DA, is a score from 1 to 100 that predicts how likely a website is to rank. Moz, an SEO software company, created it, and it is based mainly on the quality and quantity of links pointing to a site. A higher score suggests a stronger site, but it is a third party estimate, not a Google ranking factor, and that distinction matters more than the number itself.",
+      "Many site owners treat DA as a grade for their website, and that causes confusion. A new site with a low score is not broken, and a high score guarantees nothing. In this guide I will explain what the score actually measures, how it is calculated in broad terms, and how to use it without being misled. For a related measure, see our guide to [what a good Domain Rating looks like](/blog/what-is-a-good-domain-rating)."
+    ],
+    "keyTakeaways": [
+      "Domain Authority is Moz's 1 to 100 estimate, not a Google factor.",
+      "Built from link quality and linking domains; it is logarithmic.",
+      "Compare similar sites, never judge one alone.",
+      "High DA, no traffic: a warning sign.",
+      "Watch traffic and rankings alongside DA."
+    ],
+    "sections": [
+      {
+        "heading": "What Domain Authority measures",
+        "paragraphs": [
+          "Domain Authority is Moz's best guess at a site's ranking strength, built from data about its link profile. It counts the websites linking to it, the quality of those sites, and the total number of links. Links from many trusted, relevant websites count for more than links from a few weak ones. The score is logarithmic, which means it gets harder to climb as you go higher: moving from 20 to 30 is far easier than moving from 70 to 80.",
+          "Because it is a prediction, DA is best used to compare sites, not to judge one site in isolation. If your competitors score between 35 and 45, reaching the top of that range is a realistic goal. The number only means something next to sites targeting the same keywords, not next to huge news sites you never compete with."
+        ]
+      },
+      {
+        "heading": "Not a Google ranking factor",
+        "paragraphs": [
+          "This is the point most people miss. Google does not use Moz's Domain Authority, or any similar third party score, in its ranking systems. Google uses its own signals, not these scores. It is a useful shorthand, but Google ranks pages, not DA scores, and a page on a low DA site can outrank a page on a high DA site when it answers the query better.",
+          "Chasing the number itself is a mistake. Buying links to raise your DA, or paying for a service that promises a DA increase, usually produces the kind of links Google ignores or penalises. The score should follow genuine link building, not lead it. Focus on earning links from relevant sites, and read our guide on [how many backlinks you actually need to rank](/blog/how-many-backlinks-do-i-need-to-rank) before you set a target."
+        ]
+      },
+      {
+        "heading": "What moves DA up or down",
+        "paragraphs": [
+          "A DA score rises when a site earns links from strong, relevant websites, especially from more domains. It falls when a site loses links, when linking sites lose strength themselves, or when Moz updates its index and recalculates scores. Because the score is relative, your DA can drop when other sites get stronger, even if you did nothing wrong.",
+          "Spammy links can also drag a score down, or worse, inflate it before a correction. A sudden jump in DA after a batch of low quality links is not a win, it is a warning sign. The healthiest way to raise DA is the slowest one: publish useful content, earn links naturally, and clean up toxic links. A regular [SEO audit](/blog/seo-audit-checklist) shows which links help and which need attention."
+        ]
+      },
+      {
+        "heading": "How to use Domain Authority",
+        "paragraphs": [
+          "Use DA as a filter, not a verdict. When you are choosing sites for outreach, a DA in the same range as your competitors, or a little above, is a sensible target. When comparing two similar sites, the higher DA is usually the stronger choice. But always check the site itself: real traffic, real content, real rankings. A site with a high DA and no traffic is often one built to sell links.",
+          "The same rule applies when someone tries to sell you a link based on DA alone. Ask for the traffic, ask for the page, and ask where the link will sit. A good placement on a modest site beats a poor one on a high DA site every time. Our [SEO service](/services/seo) includes link profile reviews as part of a proper audit."
+        ],
+        "bullets": [
+          "Compare DA only with direct competitors in your niche.",
+          "Check traffic and rankings alongside the score, never instead.",
+          "Treat a sudden DA jump after cheap links as a warning.",
+          "Use DA to shortlist sites, then judge each one on its merits."
+        ]
+      },
+      {
+        "heading": "Better measures to watch",
+        "paragraphs": [
+          "DA is one signal among many, and it works best next to others. Organic traffic tells you whether real people find the site through search. The number of keywords it ranks for tells you whether its content actually competes. Referring domains tell you how broad its link profile is. Together they paint a clearer picture than any single score.",
+          "For your own site, watch the measures tied to your business: rankings for the keywords that bring customers, traffic to your important pages, and enquiries or sales that follow. A rising DA is pleasant to see, but it is not the goal. The goal is a site that ranks, earns trust and brings in work. Keep DA in its place and let real results do the talking."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "What is a good DA score?",
+        "a": "It depends entirely on your niche and your competitors. A score of 30 can be strong in a small niche and weak in a competitive one. Check the DA of sites already ranking for your keywords, then aim for the middle of that range or above. The comparison matters more than the number."
+      },
+      {
+        "q": "How long until DA increases?",
+        "a": "DA moves with your link profile, so there is no fixed timeline. A site earning good links steadily may see its score climb over several months, while one buying links may see a quick jump followed by a drop. Slow, genuine link building is the only reliable way to raise it."
+      },
+      {
+        "q": "Can DA go down?",
+        "a": "Yes. Losing links, or an update to Moz's index, can lower your score. A small drop is usually nothing to worry about if traffic and rankings are stable. Investigate only if the drop is large or comes with falling traffic."
+      },
+      {
+        "q": "Should I pay for higher DA?",
+        "a": "Be very careful. Services that promise a DA increase usually buy low quality links, and those links can hurt your rankings even if the score rises. Spend your budget on earning links and better content instead. If an offer focuses on the score rather than the links behind it, walk away."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Google Search Central: Starter guide",
+        "url": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide"
+      },
+      {
+        "label": "Google Search Central: Crawling",
+        "url": "https://developers.google.com/search/docs/crawling-indexing/links-crawlable"
+      },
+      {
+        "label": "Google Search Central: Spam policies",
+        "url": "https://developers.google.com/search/docs/essentials/spam-policies"
+      },
+      {
+        "label": "Google Search Central: Helpful content",
+        "url": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content"
+      }
+    ],
+    "relatedService": {
+      "label": "See our SEO service",
+      "href": "/services/seo"
+    }
+  },
+  {
+    "slug": "how-to-disavow-toxic-backlinks",
+    "image": "/blog/disavow-toxic-backlinks.webp",
+    "imageAlt": "A shield blocking broken chain links while clean green links pass safely.",
+    "title": "How to Disavow Toxic Backlinks: A Careful, Practical Guide",
+    "seoTitle": "How to Disavow Toxic Backlinks: A Careful Guide",
+    "metaDescription": "Learn how to disavow toxic backlinks safely: confirm the links are harmful, try removal first, build the file correctly, and know when not to disavow at all.",
+    "excerpt": "The disavow tool tells Google to ignore toxic links you cannot remove. It is a last resort, not routine cleanup. Here is how to use it carefully.",
+    "category": "Link Building",
+    "keyword": "how to disavow toxic backlinks",
+    "publishDate": "2026-12-13",
+    "readingMinutes": 7,
+    "intro": [
+      "The disavow tool lets you tell Google to ignore certain links pointing to your site. It exists for one situation: toxic backlinks you cannot remove, harming your rankings or earning you a manual action. It is a last resort, not a routine cleanup tool, and careless use can hurt you by removing links that were actually helping.",
+      "Most sites never need to disavow anything. Google is good at ignoring spammy links on its own, and a disavowed link stops counting until you undo it. Before you touch the tool, be sure the links are genuinely toxic, that you have tried to remove them, and that the problem is real. This guide walks through each step, so you only disavow when it is genuinely the right call. Start by learning [what a toxic backlink actually is](/blog/what-is-a-toxic-backlink) if you are not sure."
+    ],
+    "keyTakeaways": [
+      "Disavow only toxic links you cannot remove, and only when they harm you.",
+      "Google ignores most spammy links, so most sites never need the tool.",
+      "Try removal first and record every attempt.",
+      "Disavow whole domains for spammy sites, single pages otherwise.",
+      "After uploading, wait weeks, and never disavow good links."
+    ],
+    "sections": [
+      {
+        "heading": "Confirm the links are really toxic",
+        "paragraphs": [
+          "A toxic backlink comes from a low quality, irrelevant or manipulative site: a link farm, a hacked site, a spun content network, or a site that exists only to sell links. But not every strange link is toxic. The links that matter form a clear pattern of manipulation, especially when they appeared suddenly or in large numbers.",
+          "Use a proper backlink audit to see the full picture: the linking domains, their relevance, their traffic and their own link profiles. A handful of odd links is normal, not a reason to disavow. What you are looking for is a pattern: dozens or hundreds of links from sites with no real content, no traffic and no connection to your topic. Our [link audit guide](/blog/link-audit-seo) explains how to run that check step by step."
+        ]
+      },
+      {
+        "heading": "Try removal first",
+        "paragraphs": [
+          "Google expects you to try removal before disavowal: contact the site owner, ask for the link to be taken down, and keep a record of every request. Many owners will remove a link if you ask politely. Even when removal fails, the attempt matters, because it shows Google you did the work before using the tool.",
+          "Keep a simple log: the linking page, the date you contacted the owner, and the reply, if any. If the site has no contact details, or the owner never replies after a reasonable wait, note that down too. Give owners two or three weeks, then treat unanswered links as unremovable."
+        ]
+      },
+      {
+        "heading": "Build the disavow file",
+        "paragraphs": [
+          "A disavow file is a plain text file, one entry per line, listing pages or domains you want Google to ignore. You can disavow a single page with its full URL, or a whole domain by writing domain: followed by the domain name. Disavowing a whole domain is safer for an entirely spammy site, catching every link from it, including ones you have not found.",
+          "Be precise. Disavowing a domain removes every link from it, including any good ones, so never disavow a domain that also sends you useful links. Add a comment line to note why each entry is there, and keep a copy of the file. Double check every line before you upload, because a typo can disavow the wrong site. The format is simple, but the decision behind each line is what matters, so review the file with fresh eyes before you upload it."
+        ]
+      },
+      {
+        "heading": "Upload and wait",
+        "paragraphs": [
+          "Upload your file through Google's disavow tool in Search Console, choosing the correct property first. Google will warn you that incorrect use can harm your site; take that warning seriously. Once uploaded, the file replaces any previous file for that property, so include every entry you still want disavowed, not just the new ones.",
+          "Then wait. Disavowed links are not ignored overnight; it can take weeks for Google to recrawl the linking pages and apply the change. Do not expect an instant recovery or keep re-uploading the same file. If you received a manual action, you will need to submit a reconsideration request after the disavow, explaining what you found, removed and disavowed. For most sites the wait is the hardest part."
+        ]
+      },
+      {
+        "heading": "When not to disavow",
+        "paragraphs": [
+          "Do not disavow links just because a tool flagged them. Automated tools label many harmless links as toxic, and disavowing good links lowers rankings. Do not disavow after a small traffic dip without evidence. Google already ignores most spammy links on its own, and a disavow file adds risk without benefit when there is no real problem.",
+          "The better fix is building a stronger link profile. Every good link you earn dilutes the effect of the bad ones, and a site with a healthy mix of links is far more resilient than one that depends on disavow files. If you need help, read our guide on [how to build backlinks the right way](/blog/how-to-build-backlinks) and focus on earning links worth keeping."
+        ],
+        "bullets": [
+          "No manual action and no clear pattern: leave the links alone.",
+          "A few odd links from small sites: normal, not worth disavowing.",
+          "A sudden flood of spammy links you did not build: document, try removal, then disavow.",
+          "Links you paid for that now look risky: remove what you can, disavow the rest."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "What is a toxic backlink?",
+        "a": "A toxic backlink is a link from a low quality or manipulative site, such as a link farm, a hacked site or a spun content network. These links exist to manipulate rankings, not to help readers. A link from a small or unfamiliar site is not automatically toxic; what matters is the pattern and the quality of the linking site."
+      },
+      {
+        "q": "Will disavowing improve my rankings?",
+        "a": "Only if toxic links were holding you back, and only after Google has recrawled the linking pages, which takes weeks. If your rankings fell for another reason, such as a content issue, a disavow will not help. Fix the real problem first."
+      },
+      {
+        "q": "Can I undo a disavow?",
+        "a": "Yes, by uploading a new disavow file without the entries you want to restore. The change is not instant, and Google may take weeks to count those links again. That is why care matters before you disavow anything: a mistake can cost you good links for a long time."
+      },
+      {
+        "q": "How do I know if I have a manual action?",
+        "a": "Check the Manual Actions report in Google Search Console. Any manual action for unnatural links will be listed there, with details. Without a manual action, and without a clear pattern of toxic links, a disavow is usually unnecessary, and a [full SEO audit](/blog/seo-audit-checklist) is the better first step."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Google Search: Disavow links to your site",
+        "url": "https://support.google.com/webmasters/answer/9044175"
+      },
+      {
+        "label": "Google Search Central: Spam policies",
+        "url": "https://developers.google.com/search/docs/essentials/spam-policies"
+      },
+      {
+        "label": "Google Search Central: Qualify your outbound links",
+        "url": "https://developers.google.com/search/docs/crawling-indexing/qualify-outbound-links"
+      },
+      {
+        "label": "Google Search Central: Starter guide",
+        "url": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide"
+      }
+    ],
+    "relatedService": {
+      "label": "See our link building service",
+      "href": "/link-building"
+    }
+  },
+  {
+    "slug": "what-is-white-hat-link-building",
+    "image": "/blog/white-hat-link-building.webp",
+    "imageAlt": "A flat vector illustration of a white shield and connected website nodes on a dark background with green accents.",
+    "title": "What Is White Hat Link Building? The Honest, Long-Term Way",
+    "seoTitle": "What Is White Hat Link Building? A Practical Guide",
+    "metaDescription": "White hat link building earns links through real content, outreach and relationships. Learn what it is, how it works, and why it protects your rankings.",
+    "excerpt": "White hat link building means earning links the honest way: useful content, real outreach and genuine relationships. Slower than the shortcuts, but it lasts.",
+    "category": "Link Building",
+    "keyword": "what is white hat link building",
+    "publishDate": "2026-12-14",
+    "readingMinutes": 7,
+    "intro": [
+      "White hat link building means earning backlinks by following Google's guidelines. You create content worth linking to, you reach out to real site owners, and you build links that genuinely help readers. There is no buying links, no hidden link networks, and no trick designed to fool a search engine.",
+      "I have spent seven years building links for clients, and the honest truth is that white hat work is slower than the shortcuts. It also lasts. Links earned the right way keep working for years, while links bought in bulk tend to disappear once Google spots the pattern. In this guide I explain what white hat link building really is, how it works in practice, and how you can tell a safe tactic from a risky one. If you want help with the outreach side, our [link building service](/link-building) handles the full process for you."
+    ],
+    "keyTakeaways": [
+      "White hat link building earns links that follow Google's guidelines and help real readers.",
+      "Buying links, link farms and hidden networks are black hat tactics that put your site at risk.",
+      "Guest posting, digital PR and broken link building are proven white hat methods when done honestly.",
+      "A good white hat campaign starts with useful content, then targeted outreach to relevant sites.",
+      "White hat links take longer to earn, but they protect your rankings for the long term."
+    ],
+    "sections": [
+      {
+        "heading": "What White Hat Link Building Actually Means",
+        "paragraphs": [
+          "The name comes from the old idea of the good guys wearing white hats. In SEO, it means building links in a way Google accepts. Every link you earn should come from a real website, sit in content a human would actually read, and make sense for the reader who clicks it. If a link only exists to move rankings and offers nothing to the reader, it is not white hat, even if nobody has caught it yet.",
+          "Google publishes clear guidance on this in its spam policies, and the core idea is simple: links should be earned, not manufactured. That is why white hat work starts with something worth linking to. A useful guide, an original piece of research, a helpful tool or a genuinely good article gives a site owner a reason to link. Outreach is the second half of the job. You find the right people, show them the content, and ask for a link when it fits their audience. Our [guide to building backlinks](/blog/how-to-build-backlinks) walks through that outreach process in more detail."
+        ]
+      },
+      {
+        "heading": "White Hat vs Black Hat: The Difference That Matters",
+        "paragraphs": [
+          "Black hat link building tries to game the system. The usual signs are paid links, private blog networks, automated link blasts and links hidden in footers or widgets where readers never see them. These tactics can move rankings fast, and that is exactly why people keep using them. The problem is that the gains rarely last. Google has spent years getting better at spotting manufactured link patterns, and a penalty can wipe out months of progress in a single update.",
+          "White hat work is the opposite. You earn each link one at a time, from sites that chose to link because your content deserved it. The pace is slower and the cost per link is higher, but every link adds real authority that survives algorithm updates. When I audit a site that lost rankings overnight, the cause is usually a backlink profile full of shortcuts. A clean profile built the honest way almost never has that problem, which is why I recommend a proper [link audit](/blog/link-audit-seo) before any new campaign."
+        ]
+      },
+      {
+        "heading": "Tactics That Count as White Hat",
+        "paragraphs": [
+          "Guest posting is the best known white hat tactic, and it works when the post is genuinely useful to the host site's readers. You write a strong article, the site publishes it, and a relevant link back to your site sits naturally in the content. Digital PR works the same way at a bigger scale: you create something newsworthy, like original data or a useful study, and journalists link to it because it helps their story.",
+          "Broken link building is another honest method. You find a dead link on a relevant site, tell the owner about it, and offer your working page as a replacement. Resource page outreach follows the same idea: your content is suggested for a list that already exists. All of these tactics share one thing: the link is earned because it helps the linking site and its readers, not because money changed hands."
+        ]
+      },
+      {
+        "heading": "How White Hat Link Building Works Step by Step",
+        "paragraphs": [
+          "Start with the content. Before any outreach, you need a page that deserves a link. That could be a detailed guide, a comparison, a free template or a piece of original research. If the page is thin or generic, no amount of outreach will save it, because good site owners will simply say no. Fix the content first, then start the campaign.",
+          "Next, build a list of relevant sites and find the right contact at each one. Send a short, personal email that explains why your content fits their audience. Expect most people to ignore you or say no; that is normal, and a low reply rate does not mean the tactic is broken. Follow up once, politely, and move on. The links you do win are the ones that matter, and you can track their value as your authority grows."
+        ]
+      },
+      {
+        "heading": "Why White Hat Links Protect Your Rankings",
+        "paragraphs": [
+          "Search engines reward sites that other trusted sites vouch for. A white hat link is a real vote of confidence from a real website, and those votes compound over time. Each earned link makes the next one easier to win, because your site looks more credible to the next editor you contact. That snowball effect is the real payoff, and it is something bought links can never give you.",
+          "There is also a practical benefit: white hat links are safe to report to a client. You can show exactly where each link lives, why it was earned, and what it is worth. Nothing needs hiding. If you are weighing the cost of doing this properly, our [guide to link building costs](/blog/how-much-does-link-building-cost) explains what a fair budget looks like and where the money actually goes."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "a": "Yes, and that is the honest trade-off. Buying links can show movement in weeks, while white hat work often takes months to build real momentum. The difference is that white hat links keep their value. A bought link can vanish or turn toxic the moment Google identifies the pattern, while an earned link usually stays live for years.",
+        "q": "Is white hat link building slower than buying links?"
+      },
+      {
+        "a": "Yes, when it is done properly. A guest post should be written for the host site's readers, published on a real site with a real audience, and linked naturally from the content. It stops being white hat when posts are mass-produced, placed on low quality sites, or published only to pass links. Quality and relevance are what separate the two.",
+        "q": "Is guest posting a white hat tactic?"
+      },
+      {
+        "a": "Yes, but expect a slower start. A new site has little authority, so early links matter most when they come from relevant, trusted sites in the same niche. Start with your best content, pitch sites that genuinely fit your topic, and be patient. A handful of strong earned links will do more for a new site than dozens of weak ones.",
+        "q": "Can white hat link building help a brand new website rank?"
+      },
+      {
+        "a": "Ask to see real examples of links they have earned and check the sites yourself. A white hat agency will show you the linking pages, explain how each link was won, and never hide its methods. Be cautious of anyone who promises a fixed number of links per month, refuses to name the sites, or talks about private networks. Transparency is the clearest sign.",
+        "q": "How do I know if a link building service is really white hat?"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Google Search Central: Link spam policies",
+        "url": "https://developers.google.com/search/docs/essentials/spam-policies"
+      },
+      {
+        "label": "Google Search Central: SEO starter guide",
+        "url": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide"
+      },
+      {
+        "label": "Google Search Central: Creating helpful, reliable, people-first content",
+        "url": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content"
+      },
+      {
+        "label": "Google Search Central: Qualify your outbound links to Google",
+        "url": "https://developers.google.com/search/docs/crawling-indexing/qualify-outbound-links"
+      }
+    ],
+    "relatedService": {
+      "href": "/link-building",
+      "label": "See our link building service"
+    }
+  },
+  {
+    "slug": "how-to-find-guest-post-opportunities",
+    "image": "/blog/guest-post-opportunities-search.webp",
+    "imageAlt": "A flat vector illustration of a magnifying glass over website pages and a pencil on a dark background with green accents.",
+    "title": "How to Find Guest Post Opportunities That Are Worth Your Time",
+    "seoTitle": "How to Find Guest Post Opportunities That Work",
+    "metaDescription": "Learn how to find guest post opportunities on real sites in your niche, check their quality, and pitch the ones worth your time, with a step-by-step process.",
+    "excerpt": "Not every guest post site is worth your effort. Here is how to find real opportunities, check them properly, and pitch the ones that move the needle.",
+    "category": "Guest Posting",
+    "keyword": "how to find guest post opportunities",
+    "publishDate": "2026-12-15",
+    "readingMinutes": 7,
+    "intro": [
+      "The fastest way to find guest post opportunities is to search for sites in your niche that already publish guest authors, then check each one for real traffic, a real audience and relevant content. A site is worth pitching only when it meets all three. Everything else is a distraction, and most of the sites you find will fail at least one of those checks.",
+      "I have spent seven years pitching guest posts, and the biggest lesson is that finding opportunities is easy while finding good ones is not. Lists of thousands of sites look impressive, but most of them are low quality, irrelevant or simply not worth your time. In this guide I show you the exact process I use: where to look, how to check a site in a few minutes, and how to build a shortlist of targets worth pitching. If you would rather skip the search, our [guest posting service](/guest-posts) handles outreach and placement for you."
+    ],
+    "keyTakeaways": [
+      "The best guest post opportunities are on real sites in your niche with a genuine audience.",
+      "Search operators like 'write for us' plus your topic surface sites that accept guest authors.",
+      "Check traffic, relevance and content quality before you pitch any site.",
+      "A short list of strong targets beats a huge list of weak ones every time.",
+      "Personal, specific pitches get replies; generic mass emails get ignored."
+    ],
+    "sections": [
+      {
+        "heading": "Start With Sites That Match Your Niche",
+        "paragraphs": [
+          "Relevance comes first. A guest post on a site in your niche passes more value than a post on a bigger site in an unrelated topic, and it also brings readers who might actually care about your work. Start by listing the topics you can write about with real authority, then look for sites that cover those same topics. Blogs, magazines, industry sites and business publications in your field are all fair game.",
+          "Your own competitors are a useful starting point. Look at where they have published guest posts and you will find sites that already accept outside authors in your niche. You can also check the sites that link to your competitors, since many of them run blogs that welcome contributors. Keep a simple spreadsheet of every site you find, with the site name, topic fit and contact details, so nothing gets lost."
+        ]
+      },
+      {
+        "heading": "Use Search Operators to Find Real Opportunities",
+        "paragraphs": [
+          "Google search operators are the quickest way to find sites that accept guest posts. Try searches like your topic plus 'write for us', 'contribute', 'guest post guidelines' or 'become a contributor'. Swap in different topics and phrases to widen the net. You can also add words like 'submit a guest post' or 'guest author' to find pages that explain exactly what a site wants from contributors.",
+          "Do not stop at the first page of results. The best opportunities are often a few pages deep, on sites that do not actively advertise for writers. Social media can help too: search for guest post calls in your niche, and follow editors and bloggers who regularly share contributor openings. Save every promising site to your list, then move on to checking them before you pitch anyone."
+        ]
+      },
+      {
+        "heading": "Check the Site Before You Pitch",
+        "paragraphs": [
+          "A quick quality check saves hours of wasted pitching. Read a few recent articles and ask whether real people would actually read them. Check that the site publishes regularly, that posts get comments or shares, and that the writing is original rather than spun or copied. If the site is full of thin posts, stuffed with links, or covers every topic under the sun, it is probably a link farm, and a post there will do you no good.",
+          "Also check the basics: does the site show real author names, an about page and contact details? Does it link out to other quality sites? A genuine site looks like it is run by real people who care about their readers. If you want a fuller checklist for judging a site, our [guide to toxic backlinks](/blog/what-is-a-toxic-backlink) explains the warning signs that mean a link could hurt you rather than help."
+        ]
+      },
+      {
+        "heading": "Build a Shortlist and Pitch in Order",
+        "paragraphs": [
+          "Once you have checked your list, rank the sites by fit and quality, then pitch the best ones first. A shortlist of twenty strong targets will beat a list of two hundred weak ones every time, because your time goes into pitches that might actually land. For each site, note the editor's name, the topics they cover, and one specific idea you could write for them. A tailored idea shows you read the site, and that alone puts you ahead of most pitchers.",
+          "Keep your pitch short and specific. Say who you are, suggest two or three article ideas that fit the site, and link to one or two of your best published pieces. If you have no published work yet, offer to write on spec or point to your own blog. For a full walkthrough of the pitch itself, see our [guest post outreach email template](/blog/guest-post-outreach-email-template), which you can adapt to your own voice."
+        ]
+      },
+      {
+        "heading": "Where Most People Waste Their Time",
+        "paragraphs": [
+          "The most common mistake is chasing volume. Sending a hundred generic emails feels productive, but it burns your time and your reputation. Editors can spot a mass email in seconds, and a bad first impression closes a door that a good pitch would have opened. The second mistake is pitching sites that have nothing to do with your niche just because they accept guest posts. An irrelevant link is a weak link.",
+          "The third mistake is giving up after one email. Editors are busy, and a polite follow up a week later often gets the reply the first email missed. One follow up is enough; after that, move on gracefully. If you stay consistent with this process, a few strong placements each month will build more authority than a flood of weak ones ever could."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "a": "Quality matters far more than volume. Ten well researched, personalised pitches a week will outperform fifty generic ones. Spend most of your time finding the right sites and writing pitches that fit them, and let the replies come from the fit rather than the count.",
+        "q": "How many guest post opportunities should I pitch each week?"
+      },
+      {
+        "a": "Some genuine sites charge a publishing fee, and that can be legitimate when the site has a real audience and clear editorial standards. Be careful, though: paying a site that exists only to sell links is a different thing entirely. Check the site the same way you would for a free placement, and walk away if the quality is poor.",
+        "q": "Should I pay for a guest post placement?"
+      },
+      {
+        "a": "Three things: relevance to your niche, a real audience that reads the content, and editorial standards that keep quality high. A site that ticks all three is worth your time even if it is small. A large site that fails on relevance or quality is not, no matter how impressive its numbers look.",
+        "q": "What makes a guest post site worth pitching?"
+      },
+      {
+        "a": "It helps, but it is not essential. If you have published work, link to your two best pieces in the pitch. If you have not, point editors to strong articles on your own blog, or offer to write the piece on spec so they can judge it first. A good idea and a clean pitch can open doors without a long portfolio.",
+        "q": "Do I need a portfolio before pitching guest posts?"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Google Search Central: SEO starter guide",
+        "url": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide"
+      },
+      {
+        "label": "Google Search Central: Creating helpful, reliable, people-first content",
+        "url": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content"
+      },
+      {
+        "label": "Google Search Central: Link spam policies",
+        "url": "https://developers.google.com/search/docs/essentials/spam-policies"
+      },
+      {
+        "label": "Google Search Central: Qualify your outbound links to Google",
+        "url": "https://developers.google.com/search/docs/crawling-indexing/qualify-outbound-links"
+      }
+    ],
+    "relatedService": {
+      "href": "/guest-posts",
+      "label": "See our guest posting service"
+    }
+  },
+  {
+    "slug": "how-to-appear-in-google-ai-overviews",
+    "image": "/blog/google-ai-overviews-answer.webp",
+    "imageAlt": "A flat vector illustration of a search results page with a glowing AI summary panel above the organic listings",
+    "title": "How to Appear in Google AI Overviews: What Actually Helps",
+    "seoTitle": "How to Appear in Google AI Overviews: What Helps",
+    "metaDescription": "Google AI Overviews are AI summaries shown for some searches. Learn the on-page and authority work that gives your pages the best chance of being cited.",
+    "excerpt": "AI Overviews draw on pages Google already trusts. This guide covers the practical on-page, structure and authority work that improves your chances, without tricks or guarantees.",
+    "category": "AI Search",
+    "keyword": "how to appear in google ai overviews",
+    "publishDate": "2026-12-16",
+    "readingMinutes": 7,
+    "intro": [
+      "Google AI Overviews are AI-generated summaries that appear above the usual results for some searches. Google has said they are built on its core ranking systems and the Search index, which means the pages they draw on are pages Google already trusts enough to rank. There is no form to submit and no setting that guarantees a citation, so the honest goal is to make your pages the clearest and most trustworthy answer for the query.",
+      "I have spent seven years doing SEO for clients, and the work that helps here is familiar: clear answers on crawlable pages, honest expertise, and links from relevant sites. This guide explains what to check and what to fix, and where our [AEO service](/services/aeo) fits if you would rather have a specialist handle it. For the wider AI search picture, my guide on [how to appear in ChatGPT answers](/blog/how-to-appear-in-chatgpt-answers) covers similar ground for a different system."
+    ],
+    "keyTakeaways": [
+      "AI Overviews are built on Google's core ranking systems and the Search index, so strong ordinary SEO is the foundation.",
+      "Pages need to be crawlable, indexed and clearly relevant before they can be cited.",
+      "Direct answers near the top of the page are easier for an AI summary to use accurately.",
+      "Real expertise, specific detail and honest sourcing make a page worth citing.",
+      "Nobody can guarantee a citation, so test real searches and improve the gaps you find."
+    ],
+    "sections": [
+      {
+        "bullets": [
+          "Confirm the page is indexed in Google Search Console.",
+          "Remove robots.txt blocks, noindex tags and login walls from key pages.",
+          "Link to the page from relevant pages on your own site.",
+          "Keep the URL in your sitemap and fix any crawl errors."
+        ],
+        "heading": "Make sure Google can find and rank the page",
+        "paragraphs": [
+          "An AI Overview can only cite pages that Google can crawl, understand and rank. That sounds basic, but it is where most failed attempts start. Check in Search Console that the page is indexed and not blocked by robots.txt, a noindex tag or a login wall. If the page does not appear in ordinary search results for its target query, it will not appear in an AI Overview either, because both draw on the same index.",
+          "Internal links matter here too. A page buried three clicks from anywhere, with no links pointing to it, sends a weak signal about its importance. Link to it from relevant pages using descriptive anchor text, and keep the page in your sitemap so crawlers find it quickly. Our guide to [internal linking strategy](/blog/internal-linking-strategy) explains how to structure these links so both users and search engines can follow them."
+        ]
+      },
+      {
+        "heading": "Answer the question directly, near the top",
+        "paragraphs": [
+          "AI summaries are built from short, extractable statements, so the direct answer should sit near the top of the page. Start with a plain sentence that answers the question, then support it with detail: how it works, what it costs where you publish prices, the conditions that apply, and the questions customers ask before buying. Pages that bury the answer under broad marketing language are harder to quote than pages that state it plainly.",
+          "Use headings that match real questions, short paragraphs that each make one point, and specific wording instead of filler. For example, a page that says we fit composite doors across Manchester, with surveys booked within five working days gives a summary something concrete to use. A page that says we deliver excellence in home improvement solutions gives it almost nothing, because it contains no usable fact."
+        ]
+      },
+      {
+        "heading": "Show real expertise, not generic claims",
+        "paragraphs": [
+          "Google has been clear for years that helpful content comes from people with real experience of the topic. After seven years in SEO, I can tell you that generic pages rewritten from other generic pages rarely rank well, and they are rarely cited either. Write from what you actually know: the process you follow, the mistakes you see clients make, the trade-offs between options, and the cases where your service is not the right fit.",
+          "Small details prove expertise. Name the tools you use, the steps in order, the time a job normally takes, and the questions a buyer should ask. Add an author note that says who wrote the page and what they do, and keep the facts on the page current. A page that reads like it was written by someone who has done the work is far more likely to be trusted than one that could have been written by anyone."
+        ]
+      },
+      {
+        "heading": "Build authority with links and mentions",
+        "paragraphs": [
+          "A page with no links or mentions from other sites is a lonely claim. Google uses links as one signal among many that a page is trusted, and AI systems lean on the same signals when choosing sources. Earn links by publishing genuinely useful content, contributing guest posts on relevant sites, and getting mentioned in round-ups and resource lists. One relevant link from a real site in your niche is worth more than a dozen links from unrelated directories.",
+          "Mentions without links help too, especially when they use your brand name and describe what you do. Digital PR, expert quotes in articles, and podcast appearances all build the kind of footprint that makes a brand recognisable. If you want to compare the two routes, my post on [digital PR vs link building](/blog/digital-pr-vs-link-building) explains when each one makes sense and how they work together."
+        ]
+      },
+      {
+        "heading": "Keep the page current and test real searches",
+        "paragraphs": [
+          "Facts go stale. Prices change, features change, and Google updates its guidance, so a page that was accurate a year ago may now mislead readers. Review your important pages every few months, update the details that changed, and add a visible update date so readers and search systems can see the page is maintained. A small honest refresh is worth more than a full rewrite that adds nothing new.",
+          "Finally, test the searches yourself. Type the questions your customers ask into Google and see which pages are cited in the AI Overview, if one appears. Note what those pages do differently: a clearer answer, a better structure, a stronger source. Then improve your own page to match, and test again after a few weeks. There is no shortcut here, only steady improvement measured against real results."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "a": "No. Google does not sell placements inside AI Overviews, and there is no paid option that puts your page into a summary. The pages cited are chosen by Google's systems from the Search index, so the only route is to publish a page that is crawlable, relevant and trusted enough to rank.",
+        "q": "Can I pay to appear in a Google AI Overview?"
+      },
+      {
+        "a": "No. AI Overviews draw on core ranking systems, but ranking well and being cited are not the same thing. A page can rank first and still not be cited, while a page lower down may be quoted because it states the answer more clearly. Relevance and clarity matter as much as position.",
+        "q": "Does ranking first guarantee a citation in an AI Overview?"
+      },
+      {
+        "a": "There is no fixed timeline, and anyone promising one is guessing. After you publish or improve a page, Google needs to crawl and index it, then its systems need to judge it relevant for a query that triggers an overview. In practice, allow weeks rather than days, and keep improving the page in the meantime.",
+        "q": "How long does it take to appear in an AI Overview?"
+      },
+      {
+        "a": "No. Google has said AI Overviews are built on its core ranking systems, so the same work still matters: crawlable pages, helpful content, good structure and trusted links. If anything, AI search raises the bar, because a page now needs to be clear enough to be quoted, not just ranked. Our AEO service covers this work if you want help with it.",
+        "q": "Do AI Overviews replace normal SEO?"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Google Search Central: AI features in Search",
+        "url": "https://developers.google.com/search/docs/appearance/ai-features"
+      },
+      {
+        "label": "Google Search Central: Creating helpful, reliable, people-first content",
+        "url": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content"
+      },
+      {
+        "label": "Google Search Central: SEO starter guide",
+        "url": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide"
+      },
+      {
+        "label": "Google Search Central: Spam policies",
+        "url": "https://developers.google.com/search/docs/essentials/spam-policies"
+      }
+    ],
+    "relatedService": {
+      "href": "/services/aeo",
+      "label": "See our AEO service"
+    }
+  },
+  {
+    "slug": "ecommerce-category-page-seo",
+    "image": "/blog/ecommerce-category-page-seo.webp",
+    "imageAlt": "A flat vector illustration of an ecommerce category page with product tiles arranged in a grid under a category heading",
+    "title": "Ecommerce Category Page SEO: Turn Browse Pages into Rankings",
+    "seoTitle": "Ecommerce Category Page SEO: Rank Browse Pages",
+    "metaDescription": "Category pages are often an ecommerce store's best ranking asset. Learn how to structure, write and link them so browse pages rank, convert and earn links.",
+    "excerpt": "Category pages sit between your homepage and your products, and they can rank for the broad terms shoppers actually search. This guide covers structure, copy, filters and links.",
+    "category": "Ecommerce SEO",
+    "keyword": "ecommerce category page seo",
+    "publishDate": "2026-12-17",
+    "readingMinutes": 7,
+    "intro": [
+      "An ecommerce category page is the page a shopper lands on when they browse a group of products, such as running shoes, garden furniture or office chairs. These pages can rank for the broad, high-volume terms that product pages rarely win, because they match what a shopper actually searches for when they are still comparing options. Yet most stores treat them as an afterthought, with thin copy, messy filters and no links pointing at them.",
+      "I have worked on ecommerce SEO for seven years, and category pages are often the quickest win on a store: the structure already exists, the products are already there, and the page usually needs focus rather than a rebuild. This guide walks through structure, copy, filters and internal links, and shows where our [ecommerce SEO service](/services/complete-ecommerce-management) fits if you want a specialist to run it. For the wider picture, my [ecommerce SEO tips](/blog/ecommerce-seo-tips) post covers the rest of the store."
+    ],
+    "keyTakeaways": [
+      "Category pages can rank for broad, high-volume terms that product pages rarely win.",
+      "One category should target one clear keyword theme, with a URL and heading to match.",
+      "Helpful copy above or below the products gives Google text to rank and shoppers a reason to stay.",
+      "Filters and sorting must not create hundreds of thin, duplicate URLs.",
+      "Internal links from the homepage, blog and related categories tell Google the page matters."
+    ],
+    "sections": [
+      {
+        "heading": "Give each category one clear keyword theme",
+        "paragraphs": [
+          "A category page ranks best when it has one clear job. Pick a single keyword theme for each category, such as men's running shoes rather than a mix of shoes, socks and accessories, and make the URL, page title and main heading match it. When a category tries to cover three topics at once, Google struggles to decide what it should rank for, and shoppers struggle to find what they came for.",
+          "Check the search results for your target term before you write anything. If the top pages are all category pages from other stores, that tells you Google expects a browse page for the query. If the results are mostly guides or product pages, your category may need stronger supporting content or a different target term. Let the results tell you what kind of page to build, not the other way round."
+        ]
+      },
+      {
+        "heading": "Write copy that helps shoppers and search engines",
+        "paragraphs": [
+          "Many category pages have almost no text, which leaves Google with little to rank and shoppers with no reason to trust the store. Add a short introduction that says who the products are for and what makes the range worth browsing, then a longer section below the product grid with buying advice: how to choose, what sizes or materials mean, and the questions shoppers ask before ordering. Keep it honest and specific, not a wall of keyword-stuffed filler.",
+          "Place the main copy where it helps without getting in the way. A short paragraph above the products sets the scene, while the detailed buying guide sits below the grid so shoppers see products first. If you publish a buying guide on your blog, link it to the category page, and link back from the category to the guide. My post on [link building strategies for ecommerce](/blog/link-building-strategies-for-ecommerce) explains how these supporting pages earn the links that lift the category too."
+        ]
+      },
+      {
+        "heading": "Keep filters and sorting under control",
+        "paragraphs": [
+          "Filters are useful for shoppers and dangerous for SEO when every combination creates a new URL. A store with five filter groups can generate thousands of near-identical pages that waste crawl budget and split ranking signals. Use faceted navigation that updates the page without creating a new indexable URL for every combination, and only let Google index the filter pages that target a real search term, such as a popular brand or material.",
+          "Add a canonical tag that points filtered and sorted versions back to the main category URL, and check in Search Console that only the pages you want indexed are actually indexed. If you already have hundreds of thin filter URLs in the index, fix the structure first and let Google drop the rest over time. Sorting options such as price or newest first should never create separate indexable pages."
+        ]
+      },
+      {
+        "heading": "Link to category pages from everywhere that matters",
+        "paragraphs": [
+          "A category page with no internal links pointing at it looks unimportant, however good its copy is. Link to your main categories from the homepage navigation, from the footer, and from relevant blog posts and buying guides. Use descriptive anchor text that matches the category, such as women's waterproof jackets rather than click here, so both shoppers and search engines understand what the page is about.",
+          "Related categories deserve links too. A shopper browsing running shoes may also want running socks or trail shoes, and those links help both navigation and ranking. Keep the number of links sensible: a short row of related categories near the bottom of the page is enough. For a deeper look at how links lift commercial pages, see my guide to [link building for ecommerce](/blog/link-building-for-ecommerce), which covers earning links to category and product pages."
+        ]
+      },
+      {
+        "heading": "Measure, refresh and fix what is not working",
+        "paragraphs": [
+          "Once the structure is right, watch the numbers. In Search Console, check which queries the category ranks for, how many clicks it earns, and whether the right pages are indexed. In your analytics, check the bounce rate and how often shoppers move from the category to a product page. A category that ranks but never converts may need better products at the top, clearer prices, or a shorter path to checkout.",
+          "Refresh the page when the range changes. Add new products near the top, remove lines you no longer stock, and update the copy when the buying advice changes. Small, regular updates keep the page accurate and give Google a reason to crawl it again. Category SEO is not a one-off job: the stores that win are the ones that treat these pages as living parts of the shop, not set-and-forget templates."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "a": "There is no fixed number, and chasing one misses the point. A short introduction of a few sentences above the products, plus a buying guide of a few hundred words below the grid, is enough for most stores. What matters is that the copy answers real shopper questions and covers the topic properly, not that it hits a word count.",
+        "q": "How many words should a category page have?"
+      },
+      {
+        "a": "Yes. Every category should have its own copy, written for its own products and shoppers. Copying the same introduction across categories, or using the supplier's description word for word, leaves Google with little reason to rank one page over another. Write each category as if it were the only page a shopper sees.",
+        "q": "Should category pages have unique content?"
+      },
+      {
+        "a": "Filters themselves are fine; the problem is the URLs they create. When every filter combination produces a new indexable page, you end up with hundreds of thin duplicates that split ranking signals. Keep filtered pages out of the index with canonical tags or crawl controls, and only index the combinations that target a real search term.",
+        "q": "Do filters hurt category page SEO?"
+      },
+      {
+        "a": "There is no fixed timeline. After you improve a category page, Google needs to crawl it again and reassess it against competing pages, which usually takes weeks rather than days. Strong internal links and a few relevant external links speed the process up, but steady improvement beats waiting for a single big change.",
+        "q": "How long does category page SEO take to work?"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Google Search Central: SEO starter guide",
+        "url": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide"
+      },
+      {
+        "label": "Google Search Central: Creating helpful, reliable, people-first content",
+        "url": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content"
+      },
+      {
+        "label": "Google Search Central: Links crawlable",
+        "url": "https://developers.google.com/search/docs/crawling-indexing/links-crawlable"
+      },
+      {
+        "label": "Google Search Central: Build and submit a sitemap",
+        "url": "https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap"
+      }
+    ],
+    "relatedService": {
+      "href": "/services/complete-ecommerce-management",
+      "label": "See our ecommerce SEO service"
     }
   }
 ];
