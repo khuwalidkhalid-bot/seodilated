@@ -1661,10 +1661,11 @@ export const blogPosts: BlogPost[] = [
     "category": "SEO",
     "keyword": "seo audit checklist",
     "publishDate": "2026-11-29",
+    "updatedDate": "2026-12-08",
     "readingMinutes": 7,
     "intro": [
       "An SEO audit checklist is a structured pass through your website that finds the issues holding back your search visibility, then ranks them so you fix the important ones first. In short, learning how to perform an SEO audit means checking crawlability, indexation, technical foundations, content quality and links, in that order, and writing down what you find before you change anything.",
-      "I have run this process for clients across many industries over the past seven years, and the pattern rarely changes: most sites lose traffic to a handful of basic problems, not one exotic bug. A slow template, pages Google cannot reach, thin content or a broken [internal link structure](/blog/internal-linking-strategy) will cost you more than any single missing keyword. This checklist walks through the audit I run myself, step by step, so you can do the same on your own site."
+      "I have run this process for clients across many industries over the past seven years, and the pattern rarely changes: most sites lose traffic to a handful of basic problems, not one exotic bug. A slow template, pages Google cannot reach, thin content or a broken [internal link structure](/blog/internal-linking-strategy) will cost you more than any single missing keyword. This checklist walks through the audit I run myself, step by step, so you can do the same on your own site. It is also the starting point for our [SEO service](/services/seo): every engagement begins with an honest review of the site before any plan is agreed."
     ],
     "keyTakeaways": [
       "Start with crawlability and indexation, because pages Google cannot reach cannot rank.",
@@ -1678,13 +1679,13 @@ export const blogPosts: BlogPost[] = [
         "heading": "Set up before you touch anything",
         "paragraphs": [
           "A good audit starts with access and a baseline, not with fixes. Make sure you can open Google Search Console and your analytics, and run a crawl with a tool such as Screaming Frog or Sitebulb so you have a full list of URLs. Note your current traffic, your top landing pages and your main keywords, because you need that baseline to judge whether a later change helped or hurt.",
-          "Keep a simple spreadsheet for findings, with one row per issue, the affected URLs, the likely cause and the fix. This sounds slow, but it stops the classic audit mistake: changing ten things at once and never knowing which one moved the needle. A checklist is only useful if the findings are written down somewhere you can act on."
+          "Keep a simple spreadsheet for findings, with one row per issue, the affected URLs, the likely cause and the fix. This sounds slow, but it stops the classic audit mistake: changing ten things at once and never knowing which one moved the needle. A checklist is only useful if the findings are written down somewhere you can act on. If you would rather start from a ready-made sheet, our [SEO audit template](/blog/seo-audit-template) turns these same checks into a reusable worksheet, with a simple pass, fix or investigate score for each one. This guide walks through every check in detail; the template is the blank sheet for recording your results."
         ]
       },
       {
         "heading": "Check crawlability and indexation first",
         "paragraphs": [
-          "Search engines can only rank pages they can crawl and index, so this is where every SEO technical audit checklist should begin. Open your robots.txt file and confirm you are not blocking important sections by accident, then check your XML sitemap to see that it lists live, indexable pages and nothing else. In Search Console, compare the number of indexed pages against the number you expect, and look at the pages reported as crawled but not indexed.",
+          "Search engines can only rank pages they can [crawl and index](https://developers.google.com/search/docs/fundamentals/seo-starter-guide), so this is where every SEO technical audit checklist should begin. Open your robots.txt file and confirm you are not blocking important sections by accident, then check your XML sitemap to see that it lists live, indexable pages and nothing else. In Search Console, compare the number of indexed pages against the number you expect, and look at the pages reported as crawled but not indexed.",
           "Common culprits here are staging URLs left live, parameter pages multiplying into thousands of near duplicates, and important pages buried so deep in the site structure that crawlers rarely reach them. Fix blocking rules first, clean the sitemap, then use internal links to bring orphaned or deep pages closer to the homepage. Re-check indexation a few days after each fix rather than assuming it worked."
         ],
         "bullets": [
@@ -1697,7 +1698,7 @@ export const blogPosts: BlogPost[] = [
       {
         "heading": "Audit speed, mobile and site structure",
         "paragraphs": [
-          "Once pages can be crawled, check whether they load well for real visitors. Test your main templates on both mobile and desktop, looking at load time and layout shifts as well as the Core Web Vitals report in Search Console. Compress oversized images, remove unused scripts, and check that your hosting responds quickly, because [a slow site frustrates visitors](/services/performance-optimization) long before it affects rankings.",
+          "Once pages can be crawled, check whether they load well for real visitors. Test your main templates on both mobile and desktop, looking at load time and layout shifts as well as the [Core Web Vitals report in Search Console](https://developers.google.com/search/docs/appearance/core-web-vitals). Compress oversized images, remove unused scripts, and check that your hosting responds quickly, because [a slow site frustrates visitors](/services/performance-optimization) long before it affects rankings.",
           "Then check the structure. Every page should sit within a few clicks of the homepage, URLs should be short and readable, and your HTTPS setup should be consistent, with no mixed content warnings. Confirm your canonical tags point to the right version of each page, and that your navigation and breadcrumbs reflect the way customers actually browse your services."
         ],
         "bullets": [
@@ -1711,7 +1712,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Review content and on-page basics",
         "paragraphs": [
           "Now look at the pages themselves. Each important page should target one clear topic, answer the search intent behind it, and say something a visitor cannot get from ten other sites. Read the titles and meta descriptions across your top pages and check they describe the page honestly. Thin pages, pages targeting the same keyword as each other, and pages copied from elsewhere all weaken the site, so decide for each one whether to improve it, merge it or remove it.",
-          "Check the basics on every key page: one clear H1, headings that follow a sensible order, images with descriptive alt text, and internal links to related pages where they genuinely help the reader. Also confirm your structured data is valid where you use it, because errors there can waste the effort you put into the visible content. Content work is the slowest part of an audit, but it is usually where the largest gains sit."
+          "Check the basics on every key page: one clear H1, headings that follow a sensible order, images with descriptive alt text, and internal links to related pages where they genuinely help the reader. Also confirm your [structured data is valid](https://developers.google.com/search/docs/fundamentals/seo-starter-guide) where you use it, because errors there can waste the effort you put into the visible content. Content work is the slowest part of an audit, but it is usually where the largest gains sit."
         ]
       },
       {
@@ -1733,7 +1734,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         "q": "Can I do an SEO audit myself, or do I need an agency?",
-        "a": "You can run a useful audit yourself if you are comfortable with Search Console and a crawling tool, and this checklist covers the main steps. An agency adds value when the site is large, the problems are tangled, or you need someone to prioritise fixes and carry them out, but the audit itself is a learnable process, not a mystery."
+        "a": "You can run a useful audit yourself if you are comfortable with Search Console and a crawling tool, and this checklist covers the main steps. An agency adds value when the site is large, the problems are tangled, or you need someone to prioritise fixes and carry them out, but the audit itself is a learnable process, not a mystery. If that sounds like your site, [get in touch](/contact) and we can talk through running the audit for you."
       },
       {
         "q": "What is the most common issue found in an SEO audit?",
