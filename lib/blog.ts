@@ -2105,8 +2105,8 @@ export const blogPosts: BlogPost[] = [
   },
   {
     "slug": "what-is-a-guest-post",
-    "image": "/blog/what-is-a-guest-post-explained.webp",
-    "imageAlt": "Author writing an article that is then published on another website as a guest post",
+    "image": "/blog/what-is-a-guest-post-published-example.webp",
+    "imageAlt": "Mock-up of a published guest post article page showing the headline, author byline for Khuwalid Khalid and a highlighted in-article link",
     "title": "What Is a Guest Post? A Beginner's Guide to Guest Posting",
     "seoTitle": "What Is a Guest Post? Beginner's Guide to Guest Posting",
     "metaDescription": "Learn what a guest post is, how guest posting works, and how to do it safely. A beginner's guide from an SEO specialist with 7 years of hands-on experience.",
@@ -2114,9 +2114,10 @@ export const blogPosts: BlogPost[] = [
     "category": "Guest Posting",
     "keyword": "what is a guest post",
     "publishDate": "2026-12-03",
+    "updatedDate": "2026-12-09",
     "readingMinutes": 7,
     "intro": [
-      "A guest post is an article you write and publish on someone else's website, usually in your niche, with your name on it as the author. The host site gets fresh, useful content for its readers, and you get exposure to a new audience, a chance to show your expertise, and often a link back to your own website. That simple exchange is the whole idea, and it has been part of SEO and content marketing for years.",
+      "A guest post is an article you write and publish on someone else's website, usually in your niche, with your name on it as the author. The host site gets fresh, useful content for its readers, and you get [exposure to a new audience](https://ahrefs.com/blog/guest-blogging/), a chance to show your expertise, and often a link back to your own website. That simple exchange is the whole idea, and it has been part of SEO and content marketing for years.",
       "I have spent seven years working in SEO, and guest posting is one of the first tactics most beginners ask me about. It still works when it is done honestly, on real sites, with content that genuinely helps the reader. It stops working, and can cause real harm, when it becomes a shortcut for buying links at scale. This guide explains what a guest post is, how the process works, and how to approach it in a way that respects both the host site and Google's rules."
     ],
     "keyTakeaways": [
@@ -2137,7 +2138,7 @@ export const blogPosts: BlogPost[] = [
       {
         "heading": "How guest posting works in practice",
         "paragraphs": [
-          "The process usually starts with finding a site that accepts guest contributions and covers topics close to your own work. Read several of its recent articles first, so you understand its tone, its audience and what it has already covered. Then [send a short pitch, normally by email](/blog/guest-post-outreach-email-template), suggesting one or two specific article ideas and explaining briefly why each one would interest their readers.",
+          "The process usually starts with finding a site that accepts guest contributions and covers topics close to your own work. Read several of its recent articles first, so you understand its tone, its audience and what it has already covered. Then [send a short pitch, normally by email](/blog/guest-post-outreach-email-template), suggesting one or two specific article ideas and explaining briefly why each one would interest their readers. If you would rather start from a vetted list than a cold search, our [publisher marketplace](/websites) lists 15,000+ sites that accept guest posts.",
           "If the editor likes your idea, they will confirm the topic, the expected length and any guidelines on links and formatting. You then write the article, send it back for review, and revise it if asked. That is normal. Once it is published, share it, reply to comments and thank the editor. A good first experience often leads to a second invitation."
         ]
       },
@@ -2157,15 +2158,15 @@ export const blogPosts: BlogPost[] = [
       {
         "heading": "Guest posting and links: what Google expects",
         "paragraphs": [
-          "Links are often the reason people start guest posting, so this part deserves honesty. Google's spam policies treat links intended to manipulate rankings as spam, including large scale article campaigns built mainly to pass ranking credit. A guest post written purely to place a keyword rich link, published across many sites with little regard for quality, falls squarely into that category.",
-          "The safe approach is to treat the link as secondary and to qualify links where appropriate. If a link exists mainly to pass ranking credit, it should carry a rel attribute such as sponsored or nofollow, following Google's guidance. Focus instead on earning links naturally by writing content that editors and readers genuinely value. Over time, that approach builds the kind of profile that holds up, while link schemes built at scale tend to unravel."
+          "Links are often the reason people start guest posting, so this part deserves honesty. [Google's spam policies](https://developers.google.com/search/docs/essentials/spam-policies) treat links intended to manipulate rankings as spam, including large scale article campaigns built mainly to pass ranking credit. A guest post written purely to place a keyword rich link, published across many sites with little regard for quality, falls squarely into that category.",
+          "The safe approach is to treat the link as secondary and to qualify links where appropriate. If a link exists mainly to pass ranking credit, it should carry a [rel attribute such as sponsored or nofollow](https://developers.google.com/search/docs/crawling-indexing/qualify-outbound-links), following Google's guidance. Focus instead on earning links naturally by writing content that editors and readers genuinely value. Over time, that approach builds the kind of profile that holds up, while link schemes built at scale tend to unravel."
         ]
       },
       {
         "heading": "How to start guest posting as a beginner",
         "paragraphs": [
           "Start small, with sites that are realistic for a first pitch. A smaller niche blog with an engaged audience is often a better first step than a large publication with a long queue. Read its guidelines page if it has one, and follow it exactly. Editors notice when a writer has actually read the guidelines, and they notice just as quickly when one has not.",
-          "[Write your best work](/blog/how-to-write-a-guest-post) for the first few posts, even if the site is small. Those published articles become your portfolio, and your next pitch is much stronger when you can point to real examples. Keep a simple record of where you pitched, what you proposed and what happened, so you can follow up politely and learn which ideas editors respond to. Guest posting is a slow skill, and it improves with every honest attempt."
+          "[Write your best work](/blog/how-to-write-a-guest-post) for the first few posts, even if the site is small. Those published articles become your portfolio, and your next pitch is much stronger when you can point to real examples. Keep a simple record of where you pitched, what you proposed and what happened, so you can follow up politely and learn which ideas editors respond to. Guest posting is a slow skill, and it improves with every honest attempt. If you would rather have the outreach handled for you, our [guest posting service](/guest-posts) covers pitching and placement."
         ],
         "bullets": [
           "Pitch one specific idea, not a vague offer to write anything.",
@@ -2190,7 +2191,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         "q": "What should I avoid when guest posting?",
-        "a": "Avoid sites that exist mainly to sell links, accept almost any article, or publish low quality content across unrelated topics. Avoid reusing the same article on many sites, stuffing keywords into anchor text, and hiding paid links. If an offer sounds too easy, with guaranteed placement on dozens of sites for a flat fee, treat it with caution and check it against Google's spam policies first."
+        "a": "Avoid sites that exist mainly to sell links, accept almost any article, or publish low quality content across unrelated topics. Avoid reusing the same article on many sites, stuffing keywords into anchor text, and hiding paid links. If an offer sounds too easy, with guaranteed placement on dozens of sites for a flat fee, treat it with caution and check it against [Google's spam policies](https://developers.google.com/search/docs/essentials/spam-policies) first."
       }
     ],
     "sources": [
@@ -2209,6 +2210,14 @@ export const blogPosts: BlogPost[] = [
       {
         "label": "Google Search Central: SEO starter guide",
         "url": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide"
+      },
+      {
+        "label": "Ahrefs: Guest Blogging for SEO",
+        "url": "https://ahrefs.com/blog/guest-blogging/"
+      },
+      {
+        "label": "Google Search Central: qualify your outbound links",
+        "url": "https://developers.google.com/search/docs/crawling-indexing/qualify-outbound-links"
       }
     ],
     "relatedService": {
