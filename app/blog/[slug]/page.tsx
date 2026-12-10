@@ -202,6 +202,30 @@ export default async function BlogPostPage({
                   ))}
                 </ul>
               ) : null}
+              {sec.image ? (
+                <figure style={{ margin: "26px 0 6px" }}>
+                  <img
+                    src={sec.image}
+                    alt={sec.imageAlt ?? ""}
+                    className="blog-hero-img"
+                    width={1200}
+                    height={675}
+                    loading="lazy"
+                  />
+                  {sec.imageCaption ? (
+                    <figcaption
+                      style={{
+                        color: "var(--muted)",
+                        fontSize: "0.9rem",
+                        lineHeight: 1.6,
+                        marginTop: 10,
+                      }}
+                    >
+                      {sec.imageCaption}
+                    </figcaption>
+                  ) : null}
+                </figure>
+              ) : null}
             </div>
           </div>
         </section>
