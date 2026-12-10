@@ -28,6 +28,11 @@ export interface BlogSection {
   heading: string;
   paragraphs: string[];
   bullets?: string[];
+  // Optional in-body image (Day 8 onwards): rendered after the section's
+  // paragraphs/bullets. Only set for posts whose backlog item asks for one.
+  image?: string;
+  imageAlt?: string;
+  imageCaption?: string;
 }
 
 export interface BlogSource {
@@ -200,10 +205,10 @@ export const blogPosts: BlogPost[] = [
     "category": "Link Building",
     "keyword": "what is a toxic backlink",
     "publishDate": "2026-11-16",
-    "updatedDate": "2026-11-23",
+    "updatedDate": "2026-12-10",
     "readingMinutes": 7,
     "intro": [
-      "A toxic backlink is a link from another website that looks manipulative, spammy or so irrelevant that it could damage trust in your site. The word toxic is not a Google category, though. It is a label used by SEO tools to flag links they think deserve a closer look.",
+      "A toxic backlink is a link from another website that looks manipulative, spammy or so irrelevant that it could damage trust in your site. The word toxic is not a Google category, though. It is a [label used by SEO tools](https://ahrefs.com/blog/toxic-backlinks/) to flag links they think deserve a closer look.",
       "In client work, I see the same pattern again and again. A site owner runs a report, sees a frightening score, and wants to disavow hundreds of links by Friday. Sometimes action is needed. More often, the links are the normal mess that collects around any website that has been online for a few years: scrapers, weak directories, old blog comments and pages nobody would ever visit. The skill is telling the difference."
     ],
     "keyTakeaways": [
@@ -233,7 +238,10 @@ export const blogPosts: BlogPost[] = [
         "paragraphs": [
           "Start with the page, not the metric. Would a real reader ever land on it? Does the article read like it was written for a person, or was it assembled around your anchor text? Is your link placed naturally inside useful content, or dropped into a footer, sidebar or author box that appears across the whole site? Those human checks reveal more than a single toxicity score.",
           "Then look for patterns across the whole profile. One odd link is rarely a problem. Fifty odd links with the same commercial anchor text, created in the same month, from sites with no clear audience, tells a different story. Patterns are what turn weak links into a risk."
-        ]
+        ],
+        "image": "/blog/toxic-backlink-pattern-check.webp",
+        "imageAlt": "Comparison of one odd backlink on its own against fifty links with the same commercial anchor text created in the same month",
+        "imageCaption": "Illustration: one odd link is rarely a problem, but fifty links with the same anchor text, created in the same month, is a pattern worth investigating. Rendered from the examples in this guide, not a screenshot."
       },
       {
         "heading": "Why most spam links do not hurt your site",
@@ -245,15 +253,15 @@ export const blogPosts: BlogPost[] = [
       {
         "heading": "When you genuinely should worry",
         "paragraphs": [
-          "Worry when the links are yours, or bought for you, and they were clearly created to manipulate rankings. Google's spam policies cover link schemes, paid links that pass ranking credit without proper qualification, large scale guest posting built for links rather than readers, and similar behaviour. If a previous agency bought hundreds of placements and the anchor text reads like a keyword list, that is a real exposure, not background noise.",
-          "Also take it seriously if Google sends a manual action about unnatural links. That message changes everything, because a human reviewer has already decided the profile breaks the rules. At that point you need a proper clean up: document the links, try to remove the worst ones at source, and only then consider a disavow file for what cannot be removed."
+          "Worry when the links are yours, or bought for you, and they were clearly created to manipulate rankings. [Google's spam policies](https://developers.google.com/search/docs/essentials/spam-policies) cover link schemes, paid links that pass ranking credit without proper qualification, large scale guest posting built for links rather than readers, and similar behaviour. If a previous agency bought hundreds of placements and the anchor text reads like a keyword list, that is a real exposure, not background noise.",
+          "Also take it seriously if Google sends a [manual action about unnatural links](https://support.google.com/webmasters/answer/2604824). That message changes everything, because a human reviewer has already decided the profile breaks the rules. At that point you need a proper clean up: document the links, try to remove the worst ones at source, and only then consider a disavow file for what cannot be removed."
         ]
       },
       {
         "heading": "What to do, step by step",
         "paragraphs": [
           "Export your links from Search Console and from one backlink tool, then [work through them in groups](/blog/link-audit-seo) rather than one by one. Group by domain, look at the anchor text, the type of page and how the link was likely obtained. Keep links from real sites with real readers, even if a tool scores them poorly. Flag links that are sitewide, paid looking, hacked, or part of an obvious network.",
-          "For the worst group, contact site owners and ask for removal where that is realistic. Keep a simple record of what you asked and when. If there is a manual action, or a clear scheme that cannot be undone by outreach, prepare a careful disavow file at domain level for the clear offenders and submit it through Google's tool. Then stop. Endless disavowing becomes its own superstition, and it does not replace building links your competitors would be pleased to have. If you are also working out how many links a page actually needs before you build more, read our guide [How Many Backlinks Do I Need to Rank](/blog/how-many-backlinks-do-i-need-to-rank) first, so the clean up and the new building pull in the same direction."
+          "For the worst group, contact site owners and ask for removal where that is realistic. Keep a simple record of what you asked and when. If there is a manual action, or a clear scheme that cannot be undone by outreach, prepare a careful disavow file at domain level for the clear offenders and submit it through [Google's disavow tool](https://support.google.com/webmasters/answer/9044175). Then stop. Endless disavowing becomes its own superstition, and it does not replace building links your competitors would be pleased to have. If you are also working out how many links a page actually needs before you build more, read our guide [How Many Backlinks Do I Need to Rank](/blog/how-many-backlinks-do-i-need-to-rank) first, so the clean up and the new building pull in the same direction. When you are ready to build again, our guide to [how to build backlinks](/blog/how-to-build-backlinks) covers the methods that earn links worth keeping."
         ]
       }
     ],
@@ -263,7 +271,7 @@ export const blogPosts: BlogPost[] = [
         "q": "Does Google use a toxic link score?"
       },
       {
-        "a": "No. Disavowing everything a tool dislikes is risky and usually unnecessary. Google already ignores most obvious spam. Reserve disavow for a manual action, or for a clear link scheme you cannot remove, and be precise about which domains you include.",
+        "a": "No. Disavowing everything a tool dislikes is risky and usually unnecessary. Google already ignores most obvious spam. Reserve disavow for a manual action, or for a clear link scheme you cannot remove, and be precise about which domains you include. If you are unsure, get a professional review before submitting anything: our [SEO service](/services/seo) starts with an honest review of your site and your link profile.",
         "q": "Should I disavow every low quality backlink?"
       },
       {
@@ -283,6 +291,14 @@ export const blogPosts: BlogPost[] = [
       {
         "label": "Google Search: Disavow links to your site",
         "url": "https://support.google.com/webmasters/answer/9044175"
+      },
+      {
+        "label": "Google Search Console Help: Manual actions report",
+        "url": "https://support.google.com/webmasters/answer/2604824"
+      },
+      {
+        "label": "Ahrefs: Toxic Backlinks: SEO Woe or a Load of Baloney?",
+        "url": "https://ahrefs.com/blog/toxic-backlinks/"
       },
       {
         "label": "Google Search Central: Creating helpful, reliable, people-first content",
