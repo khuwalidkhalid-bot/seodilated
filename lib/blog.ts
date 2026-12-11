@@ -430,8 +430,8 @@ export const blogPosts: BlogPost[] = [
   },
   {
     "slug": "how-many-backlinks-do-i-need-to-rank",
-    "image": "/blog/backlinks-needed-to-rank-chart.webp",
-    "imageAlt": "Rising steps of backlinks lifting a page towards the top ranking position",
+    "image": "/blog/backlinks-ranking-correlation-chart.webp",
+    "imageAlt": "Bar chart of Ahrefs correlation study across 1,000,000 SERPs: referring domains 0.255, followed referring domains 0.250, backlinks 0.248, followed backlinks 0.242, Domain Rating 0.131 and internal inlinks 0.117",
     "title": "How Many Backlinks Do You Need to Rank? An Honest Answer",
     "seoTitle": "How Many Backlinks Do I Need to Rank?",
     "metaDescription": "There is no fixed number of backlinks that guarantees a ranking. Learn how to judge the real target from competing pages, link quality and search intent.",
@@ -439,7 +439,7 @@ export const blogPosts: BlogPost[] = [
     "category": "Link Building",
     "keyword": "how many backlinks do i need to rank",
     "publishDate": "2026-11-18",
-    "updatedDate": "2026-12-07",
+    "updatedDate": "2026-12-11",
     "readingMinutes": 6,
     "intro": [
       "There is no set number of backlinks that makes a page rank. A page needs a link profile that is competitive for the exact search you want to win, and strong enough compared with the pages already ranking there. For an easy local or niche term that may mean a handful of good referring domains. For a national money term it may mean years of consistent work.",
@@ -457,7 +457,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Why the answer is always it depends",
         "paragraphs": [
           "Two searches can look similar and behave completely differently. A new page targeting a narrow question in a small niche may rank with almost no links because few sites have answered it well. A page targeting a competitive service term in London or New York faces companies with established brands, press coverage and a decade of links. The keyword did not change the rules. The competition did.",
-          "Intent matters just as much. Informational pages can sometimes win on clarity and depth because the results are mixed and Google is testing new answers. Commercial pages are usually harder, because every rival has invested in content, links and conversion. Before counting links, ask what kind of page Google wants to show and whether yours deserves to be there on merit."
+          "Intent matters just as much. Informational pages can sometimes win on clarity and depth because the results are mixed and Google is testing new answers. Commercial pages are usually harder, because every rival has invested in content, links and conversion. Before counting links, ask what kind of page Google wants to show and whether yours deserves to be there on merit as [helpful, people-first content](https://developers.google.com/search/docs/fundamentals/creating-helpful-content)."
         ]
       },
       {
@@ -477,13 +477,13 @@ export const blogPosts: BlogPost[] = [
         "heading": "Quality changes the maths completely",
         "paragraphs": [
           "Backlinks are not identical units. A link from a relevant publication that your customers read, placed inside an article that makes sense, carries a different weight from a link on a page built to hold fifty outbound links. This is why one campaign can move a page with a small number of placements while another adds a long list and changes nothing.",
-          "Relevance is the part buyers often miss. A local trades firm gains more from links connected to its town, trade and suppliers than from generic sites with impressive scores and no relationship to the subject. A software company needs links that support its expertise. When we plan work at SEODilated, we would rather secure fewer links that a competitor would genuinely envy than chase a round number for a report."
+          "Relevance is the part buyers often miss. A local trades firm gains more from links connected to its town, trade and suppliers than from generic sites with impressive scores and no relationship to the subject. A software company needs links that support its expertise. When we plan [link building](/link-building) work at SEODilated, we would rather secure fewer links that a competitor would genuinely envy than chase a round number for a report."
         ]
       },
       {
         "heading": "Referring domains versus total backlinks",
         "paragraphs": [
-          "A site can have thousands of backlinks and very little strength if most of them come from a small set of domains. Sitewide links, partner badges and repeated directory entries inflate the total without adding much trust. [Referring domains](/blog/what-is-a-good-domain-rating), meaning the number of separate websites linking to you, gives a cleaner picture of how widely your site is recognised.",
+          "A site can have thousands of backlinks and very little strength if most of them come from a small set of domains. Sitewide links, partner badges and repeated directory entries inflate the total without adding much trust. [Referring domains](/blog/what-is-a-good-domain-rating), meaning the number of separate websites linking to you, gives a cleaner picture of how widely your site is recognised. That matches the data: [Ahrefs' study of 1,000,000 SERPs](https://ahrefs.com/blog/links-matter-less-but-still-matter/) found referring domains had the strongest link correlation with rankings at 0.255, ahead of total backlinks at 0.248 and Domain Rating at 0.131, though Ahrefs notes these are weak correlations and correlation is not causation.",
           "Even that number needs context. Ten referring domains earned through useful content, partnerships and coverage usually beat ten bought in a hurry from unrelated sites. Watch the trend as well. A profile that grows steadily, with varied anchor text and relevant sources, looks natural because it is natural. Sudden spikes followed by silence look like a campaign, because they usually are one."
         ]
       },
@@ -501,11 +501,11 @@ export const blogPosts: BlogPost[] = [
         "q": "Can a page rank with no backlinks at all?"
       },
       {
-        "a": "No. More weak or irrelevant links can add cost without adding trust, and manipulative patterns can create risk. A smaller number of relevant links from real websites is usually the better investment. A regular [link audit](/blog/link-audit-seo) will show which links are helping your profile and which ones are worth reviewing. Growth should look like recognition, not like a bulk order.",
+        "a": "No. More weak or irrelevant links can add cost without adding trust, and [manipulative patterns](https://developers.google.com/search/docs/essentials/spam-policies) can create risk. A smaller number of relevant links from real websites is usually the better investment. A regular [link audit](/blog/link-audit-seo) will show which links are helping your profile and which ones are worth reviewing. Growth should look like recognition, not like a bulk order.",
         "q": "Is more always better with backlinks?"
       },
       {
-        "a": "There is no fixed timetable. Google has to find the link, understand the page and re-evaluate the result, and the effect may appear gradually or alongside other changes. Judge a campaign over months, using impressions, positions and traffic together, rather than expecting movement from each individual link.",
+        "a": "There is no fixed timetable. [Google has to find the link](https://developers.google.com/search/docs/crawling-indexing/links-crawlable), understand the page and re-evaluate the result, and the effect may appear gradually or alongside other changes. Judge a campaign over months, using impressions, positions and traffic together, rather than expecting movement from each individual link.",
         "q": "How long does it take for new backlinks to affect rankings?"
       },
       {
@@ -525,6 +525,10 @@ export const blogPosts: BlogPost[] = [
       {
         "label": "Google Search Central: How to make your links crawlable",
         "url": "https://developers.google.com/search/docs/crawling-indexing/links-crawlable"
+      },
+      {
+        "label": "Ahrefs: Google Says Links Matter Less, We Looked at 1,000,000 SERPs",
+        "url": "https://ahrefs.com/blog/links-matter-less-but-still-matter/"
       }
     ],
     "relatedService": {
