@@ -1325,9 +1325,10 @@ export const blogPosts: BlogPost[] = [
     "category": "Guest Posting",
     "keyword": "guest post outreach email template",
     "publishDate": "2026-11-26",
+    "updatedDate": "2026-12-12",
     "readingMinutes": 7,
     "intro": [
-      "A guest post outreach email that gets replies is short, specific and written for one editor. It names the site, names a topic their readers would actually want, shows you have read the site, and asks for one clear next step. Most outreach fails because it does the opposite: a generic subject line, a template body, and a pitch that could have been sent to a thousand sites.",
+      "A guest post outreach email that gets replies is short, specific and written for one editor. It names the site, names a topic their readers would actually want, shows you have read the site, and asks for one clear next step. Most outreach fails because it does the opposite: a generic subject line, a template body, and a pitch that could have been sent to a thousand sites. That pattern matches [Backlinko and Pitchbox's analysis of 12 million outreach emails](https://backlinko.com/email-outreach-study), where only 8.5% received a response and personalised message bodies got 32.7% more replies than non-personalised ones.",
       "I have sent and received outreach for seven years, and the emails I answer share the same shape. They respect the editor's time, they prove the sender knows the site, and they make the next step easy. This guide gives you that shape as a template you can copy, plus the mistakes that send most pitches straight to the bin."
     ],
     "keyTakeaways": [
@@ -1349,8 +1350,12 @@ export const blogPosts: BlogPost[] = [
         "heading": "The template",
         "paragraphs": [
           "Copy this shape and fill in the brackets for each site. Do not send it unchanged to a list. The personalisation is the point, and an editor can tell within two lines whether you have read their site or only their contact page.",
-          "That is the whole email. It names the site, proves you read it, pitches one clear topic, shows a little credibility without boasting, and asks for one small next step. An editor can answer it in a minute, which is exactly why it gets answered."
+          "That is the whole email. It names the site, proves you read it, pitches one clear topic, shows a little credibility without boasting, and asks for one small next step. An editor can answer it in a minute, which is exactly why it gets answered. If you would rather not run outreach yourself, our [guest post service](/guest-posts) pitches editors for you, and you can browse 15,000+ [publisher sites that accept guest posts](/websites) before you choose where to pitch."
         ]
+        ,
+        "image": "/blog/guest-post-outreach-email-example.webp",
+        "imageAlt": "Mock-up of a short guest post outreach email naming the site, a recent article, one topic and a request to send an outline",
+        "imageCaption": "Illustration: the template from this guide as a filled-in email. Rendered mock-up, not a screenshot of a real email, so no editor or publisher is shown."
       },
       {
         "heading": "Why each part works",
@@ -1369,7 +1374,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Subject lines that get opened",
         "paragraphs": [
           "Good subject lines are specific, honest and short. They name the site or the topic, and they say what the email is. Avoid anything that hides the purpose, such as a vague question or a subject line that pretends to be a reply to an earlier thread. Editors deal with enough misleading email already, and a trick subject line is a fast way to lose trust before the email is even read.",
-          "Test subject lines in small batches and keep a note of what earns replies. A change of a few words can make a real difference, but the subject line cannot rescue a generic body. The two work together: the subject earns the open, and the first two lines earn the reply."
+          "Test subject lines in small batches and keep a note of what earns replies. A change of a few words can make a real difference, but the subject line cannot rescue a generic body. The two work together: the subject earns the open, and the first two lines earn the reply. In the same [Backlinko and Pitchbox study](https://backlinko.com/email-outreach-study), personalised subject lines boosted response rates by 30.5%."
         ]
       },
       {
@@ -1389,7 +1394,7 @@ export const blogPosts: BlogPost[] = [
       {
         "heading": "Follow up once, and track everything",
         "paragraphs": [
-          "If there is no reply after a week, send one short follow up. Add something new: a different angle, a recent article of theirs you liked, or a note that the outline is ready. Keep it to three or four lines and make it easy to answer. Then stop. Repeated follow ups do not wear an editor down. They teach the editor to ignore you.",
+          "If there is no reply after a week, send one short follow up. Add something new: a different angle, a recent article of theirs you liked, or a note that the outline is ready. Keep it to three or four lines and make it easy to answer. Then stop. Repeated follow ups do not wear an editor down. They teach the editor to ignore you. One follow up is still worth sending: the [Backlinko and Pitchbox data](https://backlinko.com/email-outreach-study) found a single additional follow up boosted replies by 65.8%.",
           "Track every email in a simple sheet: the site, the editor, the topic pitched, the date sent, the reply, and the outcome. That record stops you pitching the same editor twice with the same idea, which is one of the fastest ways to burn a relationship. It also shows you, over time, which topics and subject lines actually earn replies, so each batch gets a little better than the last."
         ]
       }
@@ -1408,7 +1413,7 @@ export const blogPosts: BlogPost[] = [
         "q": "How many sites should I email at once?"
       },
       {
-        "a": "Check the pitch before blaming the inbox. Read the sites again: does your topic genuinely fit their readers? Is the subject line specific? Does the first line prove you read the site? A low reply rate usually means the pitch, the targeting or both. Fix those first, then test a new subject line on the next batch.",
+        "a": "Check the pitch before blaming the inbox. Read the sites again: does your topic genuinely fit their readers? Is the subject line specific? Does the first line prove you read the site? A low reply rate usually means the pitch, the targeting or both. Fix those first, then test a new subject line on the next batch. Also check deliverability: [Google's email sender guidelines](https://support.google.com/mail/answer/81126) say senders to Gmail should set up SPF or DKIM authentication and keep spam rates reported in Postmaster Tools below 0.3%.",
         "q": "What if nobody replies?"
       }
     ],
@@ -1428,6 +1433,14 @@ export const blogPosts: BlogPost[] = [
       {
         "label": "Google Search Central: How to make your links crawlable",
         "url": "https://developers.google.com/search/docs/crawling-indexing/links-crawlable"
+      },
+      {
+        "label": "Backlinko and Pitchbox: We Analyzed 12 Million Outreach Emails",
+        "url": "https://backlinko.com/email-outreach-study"
+      },
+      {
+        "label": "Google: Email sender guidelines (Gmail Help)",
+        "url": "https://support.google.com/mail/answer/81126"
       }
     ],
     "relatedService": {
