@@ -1219,6 +1219,7 @@ export const blogPosts: BlogPost[] = [
     "category": "Ecommerce SEO",
     "keyword": "link building for ecommerce",
     "publishDate": "2026-11-25",
+    "updatedDate": "2026-12-12",
     "readingMinutes": 7,
     "intro": [
       "Link building for ecommerce works best as a sequence: first claim the free links from suppliers, brands and partners, then place [niche edits](/blog/what-are-niche-edits) inside the buying guides your customers already read, then add [guest posts on niche blogs](/blog/link-building-strategies-for-ecommerce), and finally publish content on your own store that earns links by itself. Done in that order, a modest budget reaches the pages that make the money. Done out of order, the same budget disappears.",
@@ -1269,7 +1270,8 @@ export const blogPosts: BlogPost[] = [
         "heading": "Step 5: publish content worth citing",
         "paragraphs": [
           "Links become far easier to earn when your store contains something linkable beyond product pages. Buying guides built on the questions your customers genuinely ask, sizing and care resources, comparison pages and original observations drawn from your own sales and returns all give bloggers, journalists and guide writers a reason to cite you instead of a bigger competitor.",
-          "This route is slower than buying placements, so it should run alongside them rather than instead of them. The payoff compounds: the same content that earns links also answers pre-purchase questions, which helps conversion when the traffic arrives. Keep those pages clear and well structured, with sensible structured data, so search engines can understand them and surface them properly. Then measure quarterly, and let the results decide where the next links go."
+          "This route is slower than buying placements, so it should run alongside them rather than instead of them. The payoff compounds: the same content that earns links also answers pre-purchase questions, which helps conversion when the traffic arrives. Keep those pages clear and well structured, with sensible structured data, so search engines can understand them and surface them properly. Then measure quarterly, and let the results decide where the next links go.",
+          "Put together, this is what good [ecommerce link building](/link-building) actually looks like in practice: free supplier links first, then carefully chosen niche edits and guest posts on sites your customers read, supported by content on your own store that other sites want to cite. Each step feeds the next, so the authority you build lands on the category and product pages that drive sales."
         ]
       }
     ],
