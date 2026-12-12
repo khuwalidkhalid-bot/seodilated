@@ -1,4 +1,4 @@
-import { supabase } from "@/lib/supabase";
+import { getSupabase } from "@/lib/supabase";
 import type {
   Project,
   SiteContent,
@@ -22,6 +22,7 @@ export const FALLBACK_SITE_CONTENT: SiteContent = {
 };
 
 export async function fetchSiteContent(): Promise<SiteContent> {
+  const supabase = await getSupabase();
   const { data, error } = await supabase
     .from("site_content")
     .select("*")
@@ -43,6 +44,7 @@ export async function fetchSiteContent(): Promise<SiteContent> {
 }
 
 export async function fetchTeamMembers(): Promise<TeamMember[]> {
+  const supabase = await getSupabase();
   const { data, error } = await supabase
     .from("team_members")
     .select("*")
@@ -66,6 +68,7 @@ export const FALLBACK_SOCIAL_LINKS: SocialLink[] = [
 ];
 
 export async function fetchSocialLinks(): Promise<SocialLink[]> {
+  const supabase = await getSupabase();
   const { data, error } = await supabase
     .from("social_links")
     .select("*")
@@ -77,6 +80,7 @@ export async function fetchSocialLinks(): Promise<SocialLink[]> {
 }
 
 export async function fetchProjects(): Promise<Project[]> {
+  const supabase = await getSupabase();
   const { data, error } = await supabase
     .from("projects")
     .select("*")
