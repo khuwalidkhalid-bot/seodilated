@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import { useSearchParams } from "next/navigation";
-import { supabase } from "@/lib/supabase";
+import { getSupabase } from "@/lib/supabase";
 import type { Service } from "@/lib/types";
 
 export default function ContactForm() {
@@ -22,6 +22,7 @@ export default function ContactForm() {
 
   useEffect(() => {
     (async () => {
+      const supabase = await getSupabase();
       const { data } = await supabase
         .from("services")
         .select("*")
@@ -58,6 +59,7 @@ export default function ContactForm() {
     setSending(true);
     setResult(null);
 
+    const supabase = await getSupabase();
     const { error } = await supabase.from("leads").insert({
       name: name.trim(),
       email: email.trim(),

@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 import Link from "next/link";
-import { supabase } from "@/lib/supabase";
+import { getSupabase } from "@/lib/supabase";
 import type { Service } from "@/lib/types";
 import {
   hasServiceDetail,
@@ -17,6 +17,7 @@ export default function ServicesGrid({ limit }: { limit?: number }) {
   useEffect(() => {
     let cancelled = false;
     (async () => {
+      const supabase = await getSupabase();
       const { data, error } = await supabase
         .from("services")
         .select("*")
