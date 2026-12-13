@@ -1102,8 +1102,8 @@ export const blogPosts: BlogPost[] = [
   },
   {
     "slug": "what-are-niche-edits",
-    "image": "/blog/niche-edit-link-insertion.webp",
-    "imageAlt": "Published article with a contextual hyperlink being inserted into an existing paragraph",
+    "image": "/blog/niche-edit-before-after-insertion.webp",
+    "imageAlt": "Before and after mock-up of a published article showing a niche edit link inserted into an existing paragraph",
     "title": "What Are Niche Edits? How Link Insertions Work in Practice",
     "seoTitle": "What Are Niche Edits? Link Insertions Explained",
     "metaDescription": "A niche edit places your link inside an article already published and ranking. Learn how link insertions work, what makes a good one, and the risks to avoid.",
@@ -1111,6 +1111,7 @@ export const blogPosts: BlogPost[] = [
     "category": "Link Building",
     "keyword": "what are niche edits",
     "publishDate": "2026-11-24",
+    "updatedDate": "2026-12-13",
     "readingMinutes": 7,
     "intro": [
       "A niche edit, also called a link insertion, is a link placed inside an article that is already published, already indexed and often already ranking. Instead of commissioning a new article, the site owner edits an existing page, usually by adjusting a sentence or adding one, so your link joins content that search engines have already assessed.",
@@ -1127,7 +1128,7 @@ export const blogPosts: BlogPost[] = [
       {
         "heading": "How a niche edit is arranged",
         "paragraphs": [
-          "The process starts with finding pages, not sites. The outreach targets articles that already cover your topic: a guide, a comparison, a roundup or a resource page that is already indexed and, ideally, already ranking for searches your customers make. The pitch is simple: your page adds something genuinely useful to their article, and a link would help their readers.",
+          "The process starts with finding pages, not sites. The outreach targets articles that already cover your topic: a guide, a comparison, a roundup or a resource page that is already indexed and, ideally, already ranking for searches your customers make. The pitch is simple: your page adds something genuinely useful to their article, and a link would help their readers. You can browse [publisher sites that accept placements](/websites) to see the kind of hosts involved, with 15,000+ vetted sites listed.",
           "If the owner agrees, they adjust a relevant sentence or add one, and your link goes live inside the existing content. You then check the live page yourself: the link works, the anchor text is natural, and the sentence reads properly in context. Record the URL, the anchor text and the date, because every placement you buy should be traceable later."
         ]
       },
@@ -1155,7 +1156,7 @@ export const blogPosts: BlogPost[] = [
       {
         "heading": "The risks, stated plainly",
         "paragraphs": [
-          "Niche edits are paid links, and Google's spam policies are clear that buying links to manipulate rankings counts as link spam. Anyone who tells you the format is completely safe is selling you something. The practical question is whether the placement would still make editorial sense if rankings did not exist: a relevant link, on a genuine page, that helps the reader.",
+          "Niche edits are paid links, and [Google's spam policies](https://developers.google.com/search/docs/essentials/spam-policies) are clear that buying links to manipulate rankings counts as link spam. Anyone who tells you the format is completely safe is selling you something. The practical question is whether the placement would still make editorial sense if rankings did not exist: a relevant link, on a genuine page, that helps the reader.",
           "The worst placements share the same signs. Insertions into hacked sites, irrelevant articles, or pages already stuffed with unrelated outbound links are the ones that cause trouble. So are sudden bursts of identical anchor text across many pages. Keep [anchor text](/blog/what-is-anchor-text) mostly branded or natural, link to pages that genuinely help the reader of the host article, and build at a pace that matches the growth of your site."
         ]
       },
@@ -1163,7 +1164,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Niche edits vs guest posts",
         "paragraphs": [
           "Neither format wins outright. A guest post gives you a new article, control over the context, and a fresh referring domain, but it costs more and takes weeks. A niche edit is faster and usually cheaper, and it places your link inside a page with history, but you control far less of the text around it. The choice depends on what your site needs next.",
-          "If your site is new, or the page you want to rank has thin content and no links yet, [guest posts build the base](/blog/guest-posts-vs-niche-edits). If you already have solid pages sitting just outside the positions you want, niche edits are often the smarter spend. Most mature campaigns end up using both: guest posts to widen the base, niche edits to push the specific pages that are close."
+          "If your site is new, or the page you want to rank has thin content and no links yet, [guest posts build the base](/blog/guest-posts-vs-niche-edits). If you already have solid pages sitting just outside the positions you want, niche edits are often the smarter spend. Most mature campaigns end up using both: guest posts to widen the base, niche edits to push the specific pages that are close. That mix is how our [link building service](/link-building) plans placements."
         ]
       }
     ],
@@ -1173,7 +1174,7 @@ export const blogPosts: BlogPost[] = [
         "q": "Do niche edits pass less value because the page is older?"
       },
       {
-        "a": "There is no standard price. It depends on the authority of the site, whether it has genuine traffic, how commercial your niche is, and how selective the editor is. Judge each placement on the page itself, and be cautious of bulk offers that promise many insertions for very little money.",
+        "a": "There is no standard price. It depends on the authority of the site, whether it has genuine traffic, how commercial your niche is, and how selective the editor is. Judge each placement on the page itself, and be cautious of bulk offers that promise many insertions for very little money. For a benchmark, [Ahrefs\u2019 outreach study](https://ahrefs.com/blog/buy-backlinks/) found paid niche edits averaged $361.44 across 450 sites in nine competitive niches.",
         "q": "How much should a niche edit cost?"
       },
       {
@@ -1181,7 +1182,7 @@ export const blogPosts: BlogPost[] = [
         "q": "Can a niche edit link be removed later?"
       },
       {
-        "a": "Google's spam policies cover paid links bought to manipulate rankings, whatever the format. A relevant link on a genuine page, placed where it helps the reader, is a very different proposition from a bulk insertion into unrelated pages. Relevance, editorial quality and honest disclosure are what separate the two.",
+        "a": "[Google's spam policies](https://developers.google.com/search/docs/essentials/spam-policies) cover paid links bought to manipulate rankings, whatever the format. A relevant link on a genuine page, placed where it helps the reader, is a very different proposition from a bulk insertion into unrelated pages. Relevance, editorial quality and [honest disclosure](https://developers.google.com/search/docs/crawling-indexing/qualify-outbound-links) are what separate the two.",
         "q": "Are niche edits allowed by Google?"
       }
     ],
@@ -1201,6 +1202,10 @@ export const blogPosts: BlogPost[] = [
       {
         "label": "Google Search Central: Creating helpful, reliable, people-first content",
         "url": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content"
+      },
+      {
+        "label": "Ahrefs: Should you buy backlinks? Niche edit and guest post cost study",
+        "url": "https://ahrefs.com/blog/buy-backlinks/"
       }
     ],
     "relatedService": {
