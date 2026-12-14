@@ -665,6 +665,7 @@ export const blogPosts: BlogPost[] = [
     "category": "Ecommerce SEO",
     "keyword": "link building strategies for ecommerce",
     "publishDate": "2026-11-20",
+    "updatedDate": "2026-12-14",
     "readingMinutes": 7,
     "intro": [
       "The link building strategies for ecommerce that genuinely fit a real budget are the unglamorous ones: claim the supplier and partner links you have already earned, buy a small number of [niche edits](/blog/what-are-niche-edits) inside buying guides, place [guest posts on niche blogs](/guest-posts) your customers actually read, and publish product-led content that gives other sites a reason to link to you. None of that requires a big brand or a PR agency. What it does require is the right order, because a small budget spread thinly across everything achieves nothing.",
@@ -708,7 +709,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Publish product-led content worth linking to",
         "paragraphs": [
           "Links become far easier to earn when [your store contains something linkable beyond product pages](/blog/ecommerce-seo-tips). Buying guides built on the questions your customers genuinely ask, sizing and care resources, comparison pages and original observations drawn from your own sales and returns all give bloggers, journalists and guide writers a reason to cite you instead of a bigger competitor.",
-          "This route is slower than buying placements, so it should run alongside them rather than instead of them. The payoff compounds: the same content that earns links also answers pre-purchase questions, which helps conversion when the traffic arrives. Keep those pages clear and well structured, with sensible structured data, so search engines can understand them and surface them properly."
+          "This route is slower than buying placements, so it should run alongside them rather than instead of them. The payoff compounds: the same content that earns links also answers pre-purchase questions, which helps conversion when the traffic arrives. Keep those pages clear and well structured, with sensible structured data, so search engines can understand them and surface them properly. If you want the step by step version for a newer store, my guide to [link building for ecommerce](/blog/link-building-for-ecommerce) sequences the same work from launch."
         ]
       },
       {
@@ -3781,6 +3782,709 @@ export const blogPosts: BlogPost[] = [
       "href": "/services/complete-ecommerce-management",
       "label": "See our ecommerce SEO service"
     }
+  },
+  {
+    "category": "Link Building",
+    "excerpt": "There is no switch that flips the day a link goes live. This honest timeline explains what happens first, what takes months, and how to judge progress without guessing.",
+    "faqs": [
+      {
+        "a": "Early signs, such as more impressions and small position changes, often appear within the first few weeks once the linking pages are crawled. Clearer movement usually takes two to three months of steady work. Treat any promise of results in days with suspicion, because Google has to crawl, reassess and test your page first.",
+        "q": "How soon will I see results from link building?"
+      },
+      {
+        "a": "Usually, yes. One relevant link from a trusted page in your niche gives a clearer signal than many unrelated links from weak sites. Weak links are not just slower, they can muddy your profile and waste budget. Relevance and editorial quality beat raw count at every stage.",
+        "q": "Does one strong link work faster than many weak ones?"
+      },
+      {
+        "a": "A month is often too early to judge, especially for a new or weak site. Check that the linking pages are indexed, that your target page is crawlable and well linked internally, and that you are watching impressions rather than one keyword. If all of that is sound, give the campaign a full quarter before drawing conclusions.",
+        "q": "Why has nothing moved after a month?"
+      },
+      {
+        "a": "It can slow down once you hold the positions you need, but stopping completely lets competitors close the gap. Most businesses move to a lighter maintenance pace, adding a few relevant links each month and refreshing the pages those links point to, rather than switching the work off entirely.",
+        "q": "Should link building ever stop?"
+      }
+    ],
+    "image": "/blog/link-building-timeline-growth.webp",
+    "imageAlt": "Flat vector illustration of chain links added along a calendar timeline with a rising growth curve",
+    "intro": [
+      "Link building usually takes weeks to show early movement and a few months before you can judge it properly. A new link first has to be found when the linking page is crawled again, then Google has to reassess your page against everything else competing for the same searches. Anyone promising a ranking jump in a few days is guessing, and usually selling something.",
+      "I have built links for seven years, and the pattern is consistent: steady, relevant links move pages gradually, while sudden bursts rarely help for long. This guide sets out a realistic timeline, explains why [how many backlinks you need](/blog/how-many-backlinks-do-i-need-to-rank) matters as much as speed, and shows how our [manual link building service](/link-building) sequences work so progress is measurable rather than hoped for."
+    ],
+    "keyTakeaways": [
+      "Expect weeks for early movement and months for a fair judgement, not days.",
+      "A link only starts working once the linking page is crawled and your page is reassessed.",
+      "Relevant links to a strong page move faster than weak links to a thin page.",
+      "Steady monthly building beats a sudden burst followed by silence.",
+      "Judge progress with impressions, positions and enquiries together, not one keyword."
+    ],
+    "keyword": "how long does link building take",
+    "metaDescription": "Link building usually takes weeks to show early movement and months to judge properly. Here is an honest timeline, and what speeds it up or slows it down.",
+    "publishDate": "2026-12-18",
+    "readingMinutes": 6,
+    "relatedService": {
+      "href": "/link-building",
+      "label": "See our link building service"
+    },
+    "sections": [
+      {
+        "heading": "What happens in the first few weeks",
+        "paragraphs": [
+          "When a link is published, nothing visible happens straight away. Google needs to crawl the page carrying your link, notice the new connection, and then recrawl or reassess your page with that signal included. On a busy, well linked site that can happen quickly. On a quiet site that is crawled rarely, it can take much longer, through no fault of the link itself.",
+          "During this stage you may see small position wobbles in Search Console, up and down, as Google tests your page in slightly different places. Treat that as noise, not proof. The useful early signs are rising impressions for the terms the linked page targets, and the page appearing for a wider set of related searches than before."
+        ]
+      },
+      {
+        "heading": "What a realistic first three months looks like",
+        "paragraphs": [
+          "Over the first month of steady building, most small sites see groundwork rather than transformation: a few more impressions, some terms moving from nowhere into the lower pages, and the linked pages being crawled more often. That is normal. A new or weak site has to build a base of trust before competitive terms become realistic.",
+          "By the second and third months, a sensible campaign usually shows clearer direction. Pages that were stuck start holding better positions, related terms join them, and organic visits begin to follow the impressions. The pace still depends on the starting point. A site with good content and some existing authority moves sooner than a brand new site with thin pages, however good the links are."
+        ]
+      },
+      {
+        "heading": "Why some campaigns move faster than others",
+        "paragraphs": [
+          "Relevance is the biggest accelerator. A link from a page genuinely about your topic, on a site with real readers, gives Google a clear reason to trust your page for that subject. A pile of unrelated links gives a muddled signal and often no movement at all. This is also why cost and speed are linked, which I cover in my guide to [how much link building costs](/blog/how-much-does-link-building-cost).",
+          "The page receiving the links matters just as much. If it answers the search properly, loads quickly and is linked well from your own site, new external links have something solid to lift. If the page is thin, duplicated or hard to reach, links alone will struggle. Fix the page first, then build links to it, and the same budget works noticeably harder."
+        ]
+      },
+      {
+        "heading": "Why bursts and guarantees are warning signs",
+        "paragraphs": [
+          "A sudden flood of links followed by nothing looks unnatural and rarely produces lasting gains. Real sites earn links unevenly but continuously, as content is published, mentioned and shared. A steady monthly pace that matches the size and age of your site is both safer and easier to measure, because you can see what each month of work actually did.",
+          "Be equally wary of anyone guaranteeing a position by a date. Google's own spam policies treat links built to manipulate rankings as link spam, and no honest practitioner controls the algorithm, your competitors or your site's starting authority. A credible provider talks about process, relevance and reporting, and is clear that timelines are estimates based on your market."
+        ]
+      },
+      {
+        "heading": "How to measure whether it is working",
+        "paragraphs": [
+          "Use Search Console as your main evidence. Watch impressions and average position for the pages receiving links, compare equal periods rather than single days, and note whether the page is winning clicks for more terms over time. Add your enquiry or sales data on top, because rankings that never produce business are only half a result.",
+          "Review monthly, decide quarterly. If three months of relevant links to a sound page produce no movement at all, something else is wrong: the target terms may be too competitive for the site's current strength, the page may not match search intent, or the links may not be as relevant as they looked. That diagnosis is more useful than simply buying more links and hoping."
+        ]
+      }
+    ],
+    "seoTitle": "How Long Does Link Building Take to Work?",
+    "slug": "how-long-does-link-building-take",
+    "sources": [
+      {
+        "label": "Google Search Central: Spam policies for Google web search",
+        "url": "https://developers.google.com/search/docs/essentials/spam-policies"
+      },
+      {
+        "label": "Google Search Central: Creating helpful, reliable, people-first content",
+        "url": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content"
+      },
+      {
+        "label": "Google Search Central: SEO starter guide",
+        "url": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide"
+      },
+      {
+        "label": "Google Search Central: Qualify your outbound links to Google",
+        "url": "https://developers.google.com/search/docs/crawling-indexing/qualify-outbound-links"
+      }
+    ],
+    "title": "How Long Does Link Building Take to Work? An Honest Timeline"
+  },
+  {
+    "category": "Link Building",
+    "excerpt": "Private blog networks are built to sell links while looking like real websites. These are the checks I run before trusting any site with a client's money.",
+    "faqs": [
+      {
+        "a": "PBN stands for private blog network: a group of websites controlled by one owner, created mainly to place links for buyers or for the owner's own sites. The sites are dressed up to look like independent blogs, which is why checking content, ownership and outbound links matters more than headline metrics.",
+        "q": "What does PBN stand for?"
+      },
+      {
+        "a": "Yes. Network sites are often built on expired domains with old authority, so domain rating and similar scores can look strong while the site has no real readers. Always pair metrics with a content read, an ownership check and an outbound link review before paying.",
+        "q": "Can a site with good metrics still be a PBN?"
+      },
+      {
+        "a": "No. Plenty of real niche sites accept sponsored or guest content and label it properly. The difference is that a real site has readers, a clear topic and editorial standards, and would exist without link buyers. A network site exists because of them.",
+        "q": "Are all paid guest posts from PBNs?"
+      },
+      {
+        "a": "Stop buying more, list the links, and assess how much of your profile they make up. Removing the worst placements where possible, and building genuine relevant links to rebalance the profile, is usually the practical route. Take advice before disavowing anything, because careless disavowal can remove links that were helping.",
+        "q": "What should I do if I already bought PBN links?"
+      }
+    ],
+    "image": "/blog/pbn-network-detection.webp",
+    "imageAlt": "Flat vector illustration of identical website nodes in a network being inspected under a magnifying glass",
+    "intro": [
+      "To spot a PBN, look for a site that exists to sell links rather than to serve readers: thin articles on unrelated topics, no real audience signals, no genuine business behind it, and outbound links that read like a price list. A private blog network is a set of sites controlled by one owner, built mainly to pass ranking value to buyers.",
+      "After seven years of buying and building links, I check every site the same way before it goes anywhere near a client, because a network link can become a [toxic backlink](/blog/what-is-a-toxic-backlink) problem later. The checks below are the ones that matter, and they are the same standards behind the sites listed on our [guest post websites page](/websites)."
+    ],
+    "keyTakeaways": [
+      "A PBN site serves link buyers, not readers, and that shows in its content.",
+      "Unrelated topics, thin articles and keyword rich outbound links are classic signs.",
+      "Real sites have an owner, an audience and a reason to exist beyond selling links.",
+      "Metrics alone cannot clear a site: check traffic quality and link patterns too.",
+      "If several warning signs appear together, walk away, however cheap the link."
+    ],
+    "keyword": "how to spot a pbn",
+    "metaDescription": "A private blog network can look like a real site at first glance. These practical checks help you spot a PBN before you pay for a link that could hurt you.",
+    "publishDate": "2026-12-19",
+    "readingMinutes": 6,
+    "relatedService": {
+      "href": "/link-building",
+      "label": "See our link building service"
+    },
+    "sections": [
+      {
+        "heading": "Start with the content, not the metrics",
+        "paragraphs": [
+          "Open the homepage and read it as a visitor. A real niche site has a clear subject, recent articles that belong together, and writing that sounds like it was made for people in that niche. A network site often publishes a little of everything: finance one day, plumbing the next, travel after that, each article existing mainly to carry one or two outbound links.",
+          "Check the quality of those articles. Thin, generic posts with no author, no images worth mentioning and no sign of editing are a strong signal. So are articles where the commercial link sits awkwardly in a sentence that seems written around the anchor text. Real editors publish for readers first, and it shows."
+        ]
+      },
+      {
+        "heading": "Look for a real owner and a real audience",
+        "paragraphs": [
+          "Real websites usually say who is behind them. Look for an about page with a named person or business, contact details that make sense, and social profiles that are actually used. Network sites tend to hide all of this, or use vague filler text copied across many sites. One missing detail proves nothing, but a site with no owner, no audience and no identity deserves hard questions.",
+          "Then look for signs of readers. Are articles shared or commented on? Does the site appear in searches for its own topics, not just its brand name? A site with impressive looking authority scores but no visible readership is often a dressed up network property. Traffic estimates from tools help, but treat them as a clue, not a verdict."
+        ]
+      },
+      {
+        "heading": "Study the outbound links",
+        "paragraphs": [
+          "The outbound links tell the real story. On a genuine site, links point to sources, tools and related reading, with natural anchor text. On a network site, article after article links out to commercial pages with exact match, money keyword anchors, often to businesses in unrelated industries. That pattern is the product being sold, and it is hard to disguise once you look.",
+          "Also check how many commercial links each article carries and where they sit. If every post has the same structure, the same link placement and the same kind of target page, you are probably looking at inventory, not publishing. Our own [link building service](/link-building) rejects sites on exactly this evidence, even when their headline metrics look attractive."
+        ]
+      },
+      {
+        "heading": "Check the site's history and footprint",
+        "paragraphs": [
+          "A site that changed topic completely at some point, or sat dormant and then suddenly published commercial articles, is worth a closer look. Expired domains with old authority are commonly rebuilt as network sites, so a mismatch between the site's past subject and its current content is a classic tell. The history does not need to be perfect, but it should make sense.",
+          "Footprints matter too. The same template, the same stock images, the same about text or the same contact pattern across several sites suggests common ownership. One shared detail can be coincidence. A cluster of them, combined with thin content and commercial outbound links, is a network until proven otherwise."
+        ]
+      },
+      {
+        "heading": "What to do when you are not sure",
+        "paragraphs": [
+          "Ask the seller direct questions: who owns the site, who writes for it, how is traffic earned, and can you see examples of recent editorial posts that carry no paid link? Honest publishers answer these easily. Evasive answers, pressure to pay quickly, or a refusal to show the site before payment are answers in themselves.",
+          "Finally, remember the risk you are managing. Google's spam policies treat link schemes as spam, and links from a network that gets identified can stop helping or start hurting. A slightly more expensive link on a real site with real readers is cheaper in the long run than a bargain link you later have to clean up."
+        ]
+      }
+    ],
+    "seoTitle": "How to Spot a PBN Before You Buy a Link",
+    "slug": "how-to-spot-a-pbn",
+    "sources": [
+      {
+        "label": "Google Search Central: Spam policies for Google web search",
+        "url": "https://developers.google.com/search/docs/essentials/spam-policies"
+      },
+      {
+        "label": "Google Search Central: Qualify your outbound links to Google",
+        "url": "https://developers.google.com/search/docs/crawling-indexing/qualify-outbound-links"
+      },
+      {
+        "label": "Google Search Central: Creating helpful, reliable, people-first content",
+        "url": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content"
+      }
+    ],
+    "title": "How to Spot a PBN Before You Buy a Link: The Checks That Matter"
+  },
+  {
+    "category": "AI Search",
+    "excerpt": "llms.txt is often sold as a shortcut into AI answers. The honest picture is simpler: it is a proposed convention, not a requirement, and your pages still do the real work.",
+    "faqs": [
+      {
+        "a": "No. Google's AI features guidance does not require llms.txt or any special AI file. It points to the usual fundamentals: helpful content, crawlable and indexed pages, and clear site structure. Adding the file is optional, and it does not replace that underlying work.",
+        "q": "Is llms.txt required for Google AI features?"
+      },
+      {
+        "a": "Not by itself. Citations depend on whether your pages clearly answer the question and look trustworthy next to competing sources. An accurate llms.txt may help some tools find your key pages, but it cannot force a mention or compensate for weak content.",
+        "q": "Will llms.txt get my business cited by AI tools?"
+      },
+      {
+        "a": "At the root of your domain, so it loads at yourdomain.com/llms.txt as a plain text file. It should list your most important pages with short, accurate descriptions, and it needs updating whenever those key pages change or move.",
+        "q": "Where does the llms.txt file go?"
+      },
+      {
+        "a": "The risk is low if the file is accurate and maintained. The real risks are distraction and staleness: spending time on the file instead of your pages, or leaving outdated descriptions and dead links in place. Keep it short, correct and current, or do not add one at all.",
+        "q": "Is there any risk in adding llms.txt?"
+      }
+    ],
+    "image": "/blog/llms-txt-file-guide.webp",
+    "imageAlt": "Flat vector illustration of a plain text document beside a website globe, read by an abstract AI spark",
+    "intro": [
+      "llms.txt is a proposed plain text file, placed at the root of a website, that lists the pages a site owner most wants AI systems to read, usually with a short description of each. It is a convention suggested by parts of the AI community, not a standard that Google requires, and adding one does not place your business inside AI answers by itself.",
+      "I get asked about this file a lot, usually after someone has been sold it as a secret switch. The truth is more ordinary and more useful: clear, crawlable, well structured pages are what AI systems can actually use, which is the same ground covered by our [answer engine optimisation service](/services/aeo). This guide explains where llms.txt fits, and where it does not."
+    ],
+    "keyTakeaways": [
+      "llms.txt is a proposed convention, not a Google requirement or ranking factor.",
+      "It lists your key pages in plain text for AI systems that choose to read it.",
+      "It cannot fix thin content, blocked crawling or an unclear business offer.",
+      "Google's AI features guidance points back to normal, helpful, crawlable pages.",
+      "Adding one is low risk, but it should never replace real SEO and AEO work."
+    ],
+    "keyword": "what is llms.txt",
+    "metaDescription": "llms.txt is a proposed file for guiding AI systems to your best content. Here is what it does, what it cannot do, and whether your site needs one at all.",
+    "publishDate": "2026-12-20",
+    "readingMinutes": 6,
+    "relatedService": {
+      "href": "/services/aeo",
+      "label": "See our AEO service"
+    },
+    "sections": [
+      {
+        "heading": "What an llms.txt file actually contains",
+        "paragraphs": [
+          "In its proposed form, the file sits at yourdomain.com/llms.txt and is written in simple markdown style text. It typically opens with the site name and a one line summary, then lists important pages grouped by section, each with a link and a brief note on what the page covers. Some versions link to fuller text versions of key pages so a model can read clean content without page clutter.",
+          "The idea is reasonable on its face: AI tools have limited context, and a tidy map of your best material could help them choose the right page. Think of it as a contents page written for machines. The important caveat is adoption. A file only helps if the systems you care about actually fetch and use it, and that is neither universal nor guaranteed."
+        ]
+      },
+      {
+        "heading": "What llms.txt cannot do",
+        "paragraphs": [
+          "It cannot make weak content strong. If your service pages are vague, your facts are inconsistent, or your site blocks crawlers, a text file pointing at those pages changes nothing. AI systems still need pages they can fetch, understand and trust, exactly as covered in my guide to [how to appear in ChatGPT answers](/blog/how-to-appear-in-chatgpt-answers).",
+          "It also cannot force a citation. Whether an AI answer names your business depends on the question, the competing sources, and how clearly your pages answer it. No file format overrides that. Anyone selling llms.txt as a guaranteed route into AI answers is overselling a simple text file, and you should ask what evidence sits behind the claim."
+        ]
+      },
+      {
+        "heading": "What Google says about AI features",
+        "paragraphs": [
+          "Google's guidance on AI features in Search does not list llms.txt as a requirement. The consistent message is that the same fundamentals apply: helpful, reliable content, pages that can be crawled and indexed, and a site structure that makes your important material easy to find. That is reassuring, because it means the work you already know matters is the work that counts.",
+          "This is why I treat llms.txt as optional housekeeping rather than a strategy. If you add one, keep it accurate, keep it short, and update it when your key pages change. A stale file listing pages that no longer exist helps nobody, and an inaccurate summary of your services could actively mislead anything that does read it."
+        ]
+      },
+      {
+        "heading": "Should your site add one?",
+        "paragraphs": [
+          "For most small businesses, the honest answer is: only after the basics are done. If your key pages are clear, crawlable and well linked, adding a tidy llms.txt costs little and may help some tools understand your site structure. It is a reasonable finishing touch, in the same category as a clean sitemap.",
+          "If the basics are not done, spend the hour there instead. Write the clear service page, fix the blocked template, align your business details everywhere they appear, and earn a few genuine mentions. Those steps improve your chances in ordinary search and AI answers alike, which no single file can claim. Our [AEO landing page](/aeo) explains how we sequence that work."
+        ]
+      },
+      {
+        "heading": "If you add one, do it properly",
+        "paragraphs": [
+          "List only pages that genuinely matter: your main services, your best guides, your contact and about pages. Give each a plain, accurate one line description in the words a customer would use. Avoid stuffing the file with every URL on the site, because a map of everything is a map of nothing, and avoid marketing claims you cannot support.",
+          "Then check the file loads publicly, returns the right content, and stays in step with the site. Revisit it whenever you launch or retire an important page. Treated that way, llms.txt is a harmless, possibly helpful extra. Treated as a shortcut, it is a distraction from the pages that actually earn citations."
+        ]
+      }
+    ],
+    "seoTitle": "What Is llms.txt? Does Your Site Need One?",
+    "slug": "what-is-llms-txt",
+    "sources": [
+      {
+        "label": "Google Search Central: AI features and your website",
+        "url": "https://developers.google.com/search/docs/appearance/ai-features"
+      },
+      {
+        "label": "Google Search Central: Creating helpful, reliable, people-first content",
+        "url": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content"
+      },
+      {
+        "label": "Google Search Central: SEO starter guide",
+        "url": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide"
+      },
+      {
+        "label": "Google Search Central: Links crawlable",
+        "url": "https://developers.google.com/search/docs/crawling-indexing/links-crawlable"
+      }
+    ],
+    "title": "What Is llms.txt? What It Does, What It Cannot Do, and Whether Your Site Needs One"
+  },
+  {
+    "category": "AI Search",
+    "excerpt": "Perplexity answers come with sources attached, which makes citation the prize. This guide covers the practical work that earns it, without tricks or guarantees.",
+    "faqs": [
+      {
+        "a": "There is no submission switch that guarantees citation. The practical route is publishing clear, crawlable pages that answer real questions, keeping your business facts consistent, and earning genuine mentions. That makes your site findable and trustworthy when answers are assembled.",
+        "q": "Can I submit my site to Perplexity directly?"
+      },
+      {
+        "a": "Perplexity is built around web search with visible sources, so citations are central to how it answers. ChatGPT also cites sources in many answers, but the emphasis varies. In practice the preparation is the same: clear pages, consistent facts and trusted mentions.",
+        "q": "How is Perplexity different from ChatGPT for citations?"
+      },
+      {
+        "a": "No special markup guarantees citation. Sensible structured data can help systems understand your business and pages, and it is worth having, but the deciding factors are the clarity and trustworthiness of the content itself. Markup supports good pages, it does not replace them.",
+        "q": "Do I need special markup to be cited?"
+      },
+      {
+        "a": "Expect gradual progress over months, not days. New or improved pages need to be crawled and weighed against existing sources, and mentions take time to earn. Check monthly, improve the pages that nearly get cited, and judge the trend over a quarter.",
+        "q": "How long does citation work take to show results?"
+      }
+    ],
+    "image": "/blog/perplexity-answer-citations.webp",
+    "imageAlt": "Flat vector illustration of an AI answer card with source citation cards linked beneath it",
+    "intro": [
+      "To get cited in Perplexity answers, your pages need to be easy to find, easy to read and clearly worth trusting as a source. Perplexity builds answers from web sources and shows its citations, so the businesses that get named are usually the ones with a clear page on the exact question, consistent facts, and mentions on other trusted sites.",
+      "This is the same discipline behind [appearing in ChatGPT answers](/blog/how-to-appear-in-chatgpt-answers), applied to a search tool that shows its working. After seven years in SEO, I treat citation work as an extension of good publishing rather than a separate trick, and it sits inside both our [AEO service](/services/aeo) and our [GEO service](/services/geo)."
+    ],
+    "keyTakeaways": [
+      "Perplexity cites sources, so a clear page on the exact question is your entry ticket.",
+      "Answer first writing, with plain facts, is easier for AI systems to quote accurately.",
+      "Consistent business details across the web help systems trust what they find.",
+      "Mentions and links from relevant sites support your own pages.",
+      "Check your citations monthly and improve the pages that nearly get picked."
+    ],
+    "keyword": "how to get cited in perplexity",
+    "metaDescription": "Perplexity cites sources it can find, read and trust. This practical guide covers the pages, facts and mentions that improve your chances of being cited.",
+    "publishDate": "2026-12-21",
+    "readingMinutes": 6,
+    "relatedService": {
+      "href": "/services/aeo",
+      "label": "See our AEO service"
+    },
+    "sections": [
+      {
+        "heading": "Publish a page that answers the exact question",
+        "paragraphs": [
+          "Citations go to pages that match the question closely. If customers ask how much your service costs, how long it takes, or how it compares with the alternative, publish a page or section that answers that question directly, in plain language, near the top. Vague marketing copy gives an AI system nothing solid to quote, so it quotes someone else.",
+          "Structure helps the quoting. Use a clear heading that mirrors the question, a short direct answer underneath, then the supporting detail. Add the specifics a careful reader would want: who it is for, what is included, what it costs where you can say so, and what the limits are. Honest, complete answers are the ones worth citing."
+        ]
+      },
+      {
+        "heading": "Make your pages easy to fetch and understand",
+        "paragraphs": [
+          "None of this works if your pages cannot be crawled or are buried behind scripts and popups. Keep important content in ordinary HTML text, link to it from your navigation and related pages, and make sure your sitemap lists it. Fast, clean pages are easier for every system to process, human and machine alike.",
+          "Keep your facts consistent everywhere. Your business name, location, services and contact details should read the same on your site, your profiles and any directories that list you. When sources disagree, AI systems have to guess, and they usually guess in favour of the business whose details line up cleanly."
+        ]
+      },
+      {
+        "heading": "Earn mentions beyond your own website",
+        "paragraphs": [
+          "Your own pages are only part of the evidence. When relevant sites mention your business, review it, or link to your guides, that corroboration makes your pages easier to trust as a source. Guest articles on niche sites, genuine reviews, and coverage in trade or local publications all contribute, provided they are real and relevant.",
+          "Avoid the shortcuts. Fake reviews, bought mentions on irrelevant sites and copied content undermine the trust you are trying to build, and they sit against the spirit of Google's helpful content guidance as well. Citation is a reputation game played in public, so build the reputation properly.",
+          "Reviews deserve special care because they are both a trust signal and a source AI systems may quote. Ask real customers for honest reviews on the platforms your market actually uses, reply to them like a business that reads them, and fix the problems reviewers raise. A steady flow of genuine, recent reviews says more about your reliability than any claim you publish about yourself, and it gives citation systems independent evidence that real people choose you."
+        ]
+      },
+      {
+        "heading": "Write facts an AI can quote without distortion",
+        "paragraphs": [
+          "Short, self contained statements travel well. A sentence that says what you do, who for, and where, in one breath, can be lifted into an answer accurately. Long, tangled sentences full of conditions get paraphrased badly or skipped. Write the quotable version first, then add nuance underneath for human readers.",
+          "Date your guidance where freshness matters, and update pages when facts change. An out of date price, a retired service or last year's process still sitting on your site can be quoted back to customers long after it stopped being true. Accuracy is part of citation readiness, not an afterthought."
+        ]
+      },
+      {
+        "heading": "Check, learn and improve monthly",
+        "paragraphs": [
+          "Once a month, ask Perplexity the questions your customers ask and note who gets cited and for what. If a competitor's page is picked, read it and ask honestly why: is it clearer, more specific, better supported by mentions? That gap list is your content plan for the next month, in priority order.",
+          "Do not chase every query. Focus on the questions close to buying decisions in your niche, where being the cited source puts you in front of a customer at the right moment. Steady improvement on a short list of important questions beats frantic publishing across topics nobody asks about."
+        ]
+      }
+    ],
+    "seoTitle": "How to Get Cited in Perplexity Answers",
+    "slug": "how-to-get-cited-in-perplexity",
+    "sources": [
+      {
+        "label": "Google Search Central: Creating helpful, reliable, people-first content",
+        "url": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content"
+      },
+      {
+        "label": "Google Search Central: AI features and your website",
+        "url": "https://developers.google.com/search/docs/appearance/ai-features"
+      },
+      {
+        "label": "Google Search Central: SEO starter guide",
+        "url": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide"
+      },
+      {
+        "label": "Google Search Central: Introduction to structured data",
+        "url": "https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data"
+      }
+    ],
+    "title": "How to Get Cited in Perplexity Answers: A Practical Guide for Businesses"
+  },
+  {
+    "category": "SEO",
+    "excerpt": "A new website has no authority and no history, so sequence matters. This first 90 days plan covers foundations, content and links in the order that actually works.",
+    "faqs": [
+      {
+        "a": "Expect months, not weeks. Indexing and early impressions come first, then clicks on specific, lower competition terms, then gradual movement on bigger terms as content and links accumulate. Anyone guaranteeing page one for a new site in a month is not being honest with you.",
+        "q": "How long does SEO take for a brand new website?"
+      },
+      {
+        "a": "Start with service pages, then add a blog that supports them. A blog without strong service pages gives visitors nowhere valuable to land. Once the core pages are clear, steady helpful articles build topical depth and give other sites something worth linking to.",
+        "q": "Should a new website start with a blog?"
+      },
+      {
+        "a": "Enough to cover your core services properly, plus about and contact pages, is a sound launch. A small number of strong, complete pages is better than a large number of thin ones. You can add supporting content steadily once the foundations are indexed and working.",
+        "q": "How many pages should a new website launch with?"
+      },
+      {
+        "a": "Once the pages worth linking to exist and are indexed. Claim profiles and partner mentions early, then build relevant links steadily from the second month onwards. Links pointing at thin or unfinished pages waste their value, so sequence matters.",
+        "q": "When should a new site start link building?"
+      }
+    ],
+    "image": "/blog/new-website-seo-launch.webp",
+    "imageAlt": "Flat vector illustration of a new website window with a green sprout, checklist and magnifying glass",
+    "intro": [
+      "SEO for a new website works best in a strict order: get the technical foundations right so Google can crawl and index you, publish clear pages for the searches your customers make, then earn your first relevant links. Skipping to links or mass content before the foundations are sound wastes the little authority a new site has.",
+      "I have launched and grown small sites for seven years, including our own, so this plan is deliberately unglamorous. It mirrors how our [SEO service](/services/seo) starts a new site, and it sets honest expectations: a new website is building trust from zero, and that takes months of steady work, not a launch week miracle."
+    ],
+    "keyTakeaways": [
+      "Foundations first: crawlable pages, a sitemap, Search Console and clean structure.",
+      "Publish clear service pages before chasing blog volume.",
+      "Target specific, lower competition searches your customers actually make.",
+      "Earn a few relevant links steadily once the pages deserve them.",
+      "Judge the first 90 days on indexing and impressions, not revenue alone."
+    ],
+    "keyword": "seo for a new website",
+    "metaDescription": "SEO for a new website works best in the right order: foundations first, then content, then links. Here is a practical first 90 days plan with honest timings.",
+    "publishDate": "2026-12-22",
+    "readingMinutes": 6,
+    "relatedService": {
+      "href": "/services/seo",
+      "label": "See our SEO service"
+    },
+    "sections": [
+      {
+        "heading": "Days 1 to 30: foundations Google can trust",
+        "paragraphs": [
+          "Start by making the site easy to crawl and understand. Every important page should be reachable through ordinary links, with a clear title and heading, and your XML sitemap should list the pages you want indexed and nothing you do not. Connect Google Search Console straight away, because it is your evidence for everything that follows.",
+          "Run through the basics with a proper [SEO audit checklist](/blog/seo-audit-checklist): no accidental noindex tags, no blocked sections in robots.txt, fast loading pages, and a mobile layout that works without pinching and zooming. Fixing these now is cheap. Fixing them after you have published fifty pages is not."
+        ]
+      },
+      {
+        "heading": "Publish the pages that make money first",
+        "paragraphs": [
+          "New sites often launch with a blog and no proper service pages. Reverse that. Write one clear page for each core service, saying what it is, who it helps, where you work and how to contact you, in the words customers use when they search. These pages are the ones that will eventually rank and convert, so they deserve your best writing first.",
+          "Then add the supporting pages that build trust: an about page with real names and experience, a contact page that works, and honest answers to the questions customers ask before buying. A small site with ten strong pages beats a large site of thin ones, especially while authority is still being earned."
+        ]
+      },
+      {
+        "heading": "Choose searches a new site can realistically win",
+        "paragraphs": [
+          "A new website cannot outrank established brands for broad head terms, and pretending otherwise burns budget. Aim first at specific searches with clear intent: your service plus your town, your service for a particular type of customer, and the practical questions buyers ask. These terms bring fewer visits and far more enquiries per visit.",
+          "Check the results page before committing to a topic. If the ranking pages are small businesses and niche blogs like yours, the term is contestable. If the page is wall to wall household names, park it for later and pick a sharper angle. This discipline is what separates a plan from a wish list."
+        ]
+      },
+      {
+        "heading": "Days 31 to 90: content and first links",
+        "paragraphs": [
+          "With foundations and service pages in place, publish supporting content steadily: one genuinely useful guide at a time, each answering a real customer question and linking to the relevant service page. Quality and relevance matter more than volume. Ten helpful articles that support your services will outperform fifty generic posts written for search engines alone.",
+          "Then start earning links, gently. Claim your business profiles, ask partners and suppliers for mentions, and learn [how to build backlinks](/blog/how-to-build-backlinks) the relevant way before spending on placements. A few links from sites in your niche, pointing at your best pages, tell Google your new site belongs in its market.",
+          "Keep a simple publishing rhythm you can actually sustain. One solid guide a week, each tied to a service page and a real customer question, will build more depth in three months than a burst of daily posts followed by silence. Consistency also gives you clean evidence: you can see which topics earn impressions and write more of what your market responds to."
+        ]
+      },
+      {
+        "heading": "Honest expectations for the first 90 days",
+        "paragraphs": [
+          "By day 90, a well run new site should be fully indexed, appearing in Search Console for a growing set of relevant terms, and starting to win clicks on its most specific pages. Competitive terms will still be out of reach, and that is normal. Authority compounds: the links, content and trust signals from these months are what later rankings are built on.",
+          "Measure the right things. Watch indexed pages, impressions and the positions of your target terms, and record every enquiry and where it came from. If impressions are flat after 90 days of sound work, revisit the targeting and page quality before spending more. The plan works when each stage is done properly and in order."
+        ]
+      }
+    ],
+    "seoTitle": "SEO for a New Website: First 90 Days Plan",
+    "slug": "seo-for-new-website",
+    "sources": [
+      {
+        "label": "Google Search Central: SEO starter guide",
+        "url": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide"
+      },
+      {
+        "label": "Google Search Central: Creating helpful, reliable, people-first content",
+        "url": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content"
+      },
+      {
+        "label": "Google Search Central: Build and submit a sitemap",
+        "url": "https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap"
+      },
+      {
+        "label": "Google Search Central: Get started with Search Console",
+        "url": "https://developers.google.com/search/docs/monitoring-debug/search-console-start"
+      }
+    ],
+    "title": "SEO for a New Website: A First-90-Days Plan With Honest Expectations"
+  },
+  {
+    "category": "SEO",
+    "excerpt": "Most non-ranking websites fail for ordinary, findable reasons. This diagnostic checklist works through indexing, intent, content and links in the right order.",
+    "faqs": [
+      {
+        "a": "Being indexed and ranking well are different things. Your pages may be indexed but losing on intent, content depth or links against stronger competitors. Check Search Console for impressions: if you appear rarely and low, the page needs to match the search better and earn more relevant support.",
+        "q": "Why is my website on Google but not ranking?"
+      },
+      {
+        "a": "Usually not. Genuine manual actions are reported in Search Console, so check there first. Most non-ranking sites have ordinary causes: indexing problems, mismatched intent, thin content or weak links. Diagnose those before assuming a penalty, because the fixes are completely different.",
+        "q": "Has Google penalised my website?"
+      },
+      {
+        "a": "Allow weeks for Google to recrawl and reassess changed pages, and longer for competitive terms. Technical and indexing fixes can show effects sooner than content and link work. Judge trends over equal periods in Search Console rather than reacting to daily wobbles.",
+        "q": "How long after fixing problems will rankings improve?"
+      },
+      {
+        "a": "Only after indexing, intent and content are sound, and only relevant links from real sites. Links cannot rescue a page Google cannot index or that answers the wrong question. Fix the page first, then build steady, relevant support for it.",
+        "q": "Should I buy links if my site is not ranking?"
+      }
+    ],
+    "image": "/blog/website-not-ranking-diagnostic.webp",
+    "imageAlt": "Flat vector illustration of a website low in search results being checked with a magnifying glass",
+    "intro": [
+      "If your website is not ranking on Google, the cause is usually one of four ordinary things: your pages are not indexed, they do not match what searchers want, the content is too thin to compete, or the site lacks the links and trust signals its rivals have. Work through those in order before spending money on anything else.",
+      "I have diagnosed this problem for seven years, and the answer is rarely a penalty or a mystery. It is usually a fixable mismatch that nobody checked. This checklist follows the same order as our [SEO service](/services/seo) audit work, so you can find the real blocker instead of guessing at one."
+    ],
+    "keyTakeaways": [
+      "Check indexing first: a page Google has not indexed cannot rank at all.",
+      "Match search intent: the ranking pages show what Google expects for the term.",
+      "Thin, duplicated or vague content rarely beats complete competitor pages.",
+      "Links and mentions still separate otherwise similar sites.",
+      "Fix causes in order, then measure over weeks, not days."
+    ],
+    "keyword": "why is my website not ranking on google",
+    "metaDescription": "If your website is not ranking on Google, the cause is usually findable: indexing, intent, content or links. Work through this diagnostic checklist in order.",
+    "publishDate": "2026-12-23",
+    "readingMinutes": 6,
+    "relatedService": {
+      "href": "/services/seo",
+      "label": "See our SEO service"
+    },
+    "sections": [
+      {
+        "heading": "First, is the page even indexed?",
+        "paragraphs": [
+          "Open Search Console and check the page directly. If it is excluded, the report usually says why: blocked by robots.txt, marked noindex, treated as a duplicate of another page, or crawled but not indexed because Google judged it too thin or too similar to something else. Each cause has a different fix, so read the actual reason rather than applying generic advice.",
+          "Also check the basics a full [SEO audit checklist](/blog/seo-audit-checklist) covers: the page loads, it is linked from somewhere on your site, its canonical points to itself, and your sitemap lists the version you want ranked. Orphan pages with no internal links are a quiet and common reason good content never surfaces."
+        ]
+      },
+      {
+        "heading": "Does your page match what searchers want?",
+        "paragraphs": [
+          "Search your target term and study what ranks. If the results are product pages and yours is a blog post, or the results are local businesses and yours is a national guide, Google is telling you the intent it sees. A page that answers a different question from the one being asked will struggle however well it is written.",
+          "Then compare completeness honestly. Do the ranking pages cover prices, process, locations, comparisons and common questions that yours skips? Searchers reward the page that finishes the job. Rewrite around the real questions, answer them plainly near the top, and cut the filler that says nothing a competitor could not also claim."
+        ]
+      },
+      {
+        "heading": "Is the content strong enough to deserve ranking?",
+        "paragraphs": [
+          "Thin content is the most common quiet killer. A service page with three vague paragraphs cannot outrank a competitor page that explains the service, shows proof, answers objections and serves a defined area. Google's helpful content guidance rewards material written from real knowledge for real readers, and that standard is visible on the page.",
+          "Duplication hurts too. If five of your pages chase the same term with near identical text, they split signals and confuse the choice. Give each page one clear job, merge the overlaps, and link the survivors together sensibly. Fewer, stronger pages almost always outperform a sprawl of similar ones.",
+          "Read your page as a stranger would. Does it say plainly what you offer, who it is for, where you work and what happens next? Many non-ranking pages fail this simple test, hiding the actual offer under slogans while competitors state theirs in the first paragraph. Clarity is not a cosmetic extra. It is what lets a search engine match your page to a query with confidence, and what lets a visitor become an enquiry once they arrive."
+        ]
+      },
+      {
+        "heading": "Do you have the links and trust your rivals have?",
+        "paragraphs": [
+          "When content is comparable, links decide. Look at who ranks above you and ask where their authority comes from: relevant mentions, niche directories, partner pages, press coverage, guides other sites cite. A proper [link audit](/blog/link-audit-seo) of your own profile shows whether you are competing with a handful of weak links against a deep, relevant set.",
+          "Trust signals around the site matter as well. Consistent business details, genuine reviews, a real about page and clear contact information all help Google and customers believe the business is real. A site that hides who is behind it asks to be trusted on faith, and search engines rarely oblige."
+        ]
+      },
+      {
+        "heading": "Fix in order, then measure properly",
+        "paragraphs": [
+          "Sequence the repairs: indexing and technical blockers first, intent and content second, links and trust third. Doing them out of order wastes money, because links to a non-indexed page or traffic to a page that does not match intent achieve nothing. Each fix also needs time to be crawled and reassessed, so allow weeks between judging stages.",
+          "Measure with Search Console impressions and positions for the specific pages you fixed, compared over equal periods. If a sound page with relevant links still does not move after a fair interval, the target term may simply be too competitive for your current strength. Pick a sharper term, win it, and build upward from there."
+        ]
+      }
+    ],
+    "seoTitle": "Why Is My Website Not Ranking on Google?",
+    "slug": "why-is-my-website-not-ranking",
+    "sources": [
+      {
+        "label": "Google Search Central: SEO starter guide",
+        "url": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide"
+      },
+      {
+        "label": "Google Search Central: Creating helpful, reliable, people-first content",
+        "url": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content"
+      },
+      {
+        "label": "Google Search Central: Get started with Search Console",
+        "url": "https://developers.google.com/search/docs/monitoring-debug/search-console-start"
+      },
+      {
+        "label": "Google Search Central: How Google Search works",
+        "url": "https://developers.google.com/search/docs/fundamentals/how-search-works"
+      }
+    ],
+    "title": "Why Is My Website Not Ranking on Google? A Diagnostic Checklist"
+  },
+  {
+    "category": "Link Building",
+    "excerpt": "Link velocity advice is full of invented limits. The safe monthly pace depends on your site, your market and link quality, and this guide shows how to judge it.",
+    "faqs": [
+      {
+        "a": "No published maximum exists. Google judges patterns in context: a burst that fits a press mention on a large site differs from the same burst of unrelated commercial links to a new site. Set pace against your site's size, age, content output and niche activity.",
+        "q": "Is there a maximum number of backlinks per month Google allows?"
+      },
+      {
+        "a": "Start with a small number of relevant links each month, after claiming profiles and publishing pages worth linking to. Increase pace as content, traffic and enquiries grow. A new site building faster than its footprint justifies looks manufactured, however good the individual links claim to be.",
+        "q": "How many backlinks per month should a new site build?"
+      },
+      {
+        "a": "Indirectly, yes. If competitors earn relevant links monthly while you stand still, their authority pulls away and your positions can slip over time. Safe pacing means steady and sustainable, not zero. Match the rate to your market and keep it consistent.",
+        "q": "Can building links too slowly hurt rankings?"
+      },
+      {
+        "a": "Yes. Repetitive exact match commercial anchors across many new links is a classic bought package footprint. Vary anchors naturally between brand, page topic and plain descriptive phrases, the way real editors would link. Natural variation matters as much as the monthly count.",
+        "q": "Does anchor text matter for monthly pace?"
+      }
+    ],
+    "image": "/blog/backlinks-per-month-velocity.webp",
+    "imageAlt": "Flat vector illustration of a calendar with chain links arriving at a steady pace along a rising line",
+    "intro": [
+      "There is no universal safe number of backlinks per month. A pace that looks natural for an established site in a busy niche would look absurd for a brand new five page website, and the reverse is also true. What matters is whether the rate fits your site's size, age and market, and whether the links themselves are relevant and real.",
+      "This question is different from [how many backlinks you need to rank](/blog/how-many-backlinks-do-i-need-to-rank) in total, and confusing the two leads to bad buying. After seven years of building links, I set pace by context rather than a magic figure, which is how our [managed link building service](/managed-link-building) plans monthly work."
+    ],
+    "keyTakeaways": [
+      "No fixed monthly limit exists: safe pace depends on site size, age and niche.",
+      "Steady and relevant beats fast and random at every level.",
+      "New sites should build slowly while content and trust catch up.",
+      "Sudden bursts followed by silence look unnatural and rarely help.",
+      "Review pace quarterly against impressions, positions and competitor activity."
+    ],
+    "keyword": "how many backlinks per month",
+    "metaDescription": "There is no universal safe number of backlinks per month. What matters is pace against your site size, relevance and quality. Here is how to set the rate.",
+    "publishDate": "2026-12-24",
+    "readingMinutes": 6,
+    "relatedService": {
+      "href": "/managed-link-building",
+      "label": "See our managed link building"
+    },
+    "sections": [
+      {
+        "heading": "Why link velocity myths persist",
+        "paragraphs": [
+          "Sellers love simple numbers because they are easy to package. A fixed monthly count sounds scientific, but it ignores everything that actually decides risk: how big the site is, how much content it publishes, how active its niche is, and whether the links come from real relevant pages or a network built for selling.",
+          "Google does not publish a safe monthly allowance, because natural link growth has no single shape. A site mentioned in the press can gain many links in a week legitimately. A quiet local business gaining the same number from unrelated blogs looks manufactured. Context is the signal, which is why pace must be judged against your own footprint."
+        ]
+      },
+      {
+        "heading": "Setting a pace for a new or small site",
+        "paragraphs": [
+          "A new site should start gently. Claim profiles and partner mentions first, publish pages worth linking to, then add a small number of relevant links each month while the site's content and traffic grow. The aim is a profile that looks like a real business being discovered, because that is what it should be.",
+          "As pages, impressions and enquiries grow, the pace can grow with them. More content gives more natural link targets, and a busier site can absorb more links without the pattern looking forced. Growth in pace should follow growth in the business, not run ahead of it hoping to drag rankings behind.",
+          "Anchor text and target pages should vary just as naturally as the count. A new site whose first links all point to the homepage with the same commercial phrase looks engineered, whatever the monthly total. Spread early links across your strongest service pages and guides, with anchors that read the way a real editor would describe them. That variety is part of pace, because it is part of how natural the growth looks."
+        ]
+      },
+      {
+        "heading": "Setting a pace for an established site",
+        "paragraphs": [
+          "An established site with deep content, existing authority and competitors actively building links can sustain a faster monthly pace, provided quality holds. The constraint becomes relevance, not count: there are only so many genuinely suitable sites in a niche each month, and forcing volume beyond that means accepting weaker placements.",
+          "This is where a planned [link building service](/link-building) earns its keep. Sequencing targets across service pages and guides, varying anchor text naturally, and spacing placements through the month produces a profile that reads as publishing and outreach, not a bulk order dumped in one week."
+        ]
+      },
+      {
+        "heading": "Warning signs your pace is wrong",
+        "paragraphs": [
+          "Too fast usually shows as a spike: many links in a few days, from unrelated sites, with repetitive commercial anchor text, followed by nothing. That pattern matches bought packages, and Google's spam policies treat link schemes as spam regardless of how the package was marketed. If a seller cannot explain where links will come from, pace is the least of your problems.",
+          "Too slow has a cost too. If competitors in your niche earn relevant links every month and you add none, the gap widens quietly until positions slip. Safe does not mean static. It means a rate your site's size and activity can justify, maintained consistently, with quality checked on every placement."
+        ]
+      },
+      {
+        "heading": "Reviewing pace like a practitioner",
+        "paragraphs": [
+          "Each quarter, compare three things: your link growth, your Search Console impressions and positions, and what ranking competitors appear to be doing. If impressions rise with your current pace, hold it. If pages stall despite sound content, the issue may be relevance or targeting rather than volume, and more links of the same kind will not fix it.",
+          "Keep a simple record of every link built: date, source, target page and anchor. That log turns pace from a feeling into evidence, and it makes any future audit far easier. Link building done steadily, relevantly and on the record is the version that keeps working when algorithms change."
+        ]
+      }
+    ],
+    "seoTitle": "How Many Backlinks Per Month Is Safe?",
+    "slug": "how-many-backlinks-per-month",
+    "sources": [
+      {
+        "label": "Google Search Central: Spam policies for Google web search",
+        "url": "https://developers.google.com/search/docs/essentials/spam-policies"
+      },
+      {
+        "label": "Google Search Central: Qualify your outbound links to Google",
+        "url": "https://developers.google.com/search/docs/crawling-indexing/qualify-outbound-links"
+      },
+      {
+        "label": "Google Search Central: Creating helpful, reliable, people-first content",
+        "url": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content"
+      }
+    ],
+    "title": "How Many Backlinks Per Month Is Safe? Link Velocity Without the Myths"
   }
 ];
 
