@@ -547,7 +547,7 @@ export const blogPosts: BlogPost[] = [
     "category": "Link Building",
     "keyword": "dofollow vs nofollow links",
     "publishDate": "2026-11-19",
-    "updatedDate": "2026-12-06",
+    "updatedDate": "2026-12-14",
     "readingMinutes": 7,
     "intro": [
       "The difference between dofollow and nofollow links is simple: a dofollow link is an ordinary link that can pass ranking signals, while a nofollow link carries a rel attribute telling Google not to treat it as a straightforward vote for the target page. Since September 2019, Google has [treated nofollow as a hint](https://developers.google.com/search/blog/2019/09/evolving-nofollow-new-ways-to-identify) rather than a strict instruction, so the old black and white view no longer holds.",
@@ -565,7 +565,8 @@ export const blogPosts: BlogPost[] = [
         "heading": "What a dofollow link actually is",
         "paragraphs": [
           "There is no dofollow tag in HTML. A so-called dofollow link is just the default: an ordinary link with [no rel attribute](https://developers.google.com/search/docs/crawling-indexing/qualify-outbound-links) changing how it should be treated. Search engines can follow it, use its anchor text as context, and count it within the systems that assess which pages are authoritative on a topic. When SEOs say a guest post includes a dofollow link, they mean the publisher has not added nofollow or sponsored attributes to it.",
-          "Not every followed link carries equal weight. A link inside a relevant article on a trusted site, read by the right audience, is very different from a followed link buried in a footer, a blogroll or a page built to hold hundreds of outbound links. The label is only the starting point. Editors and search engines both judge the setting around the link."
+          "Not every followed link carries equal weight. A link inside a relevant article on a trusted site, read by the right audience, is very different from a followed link buried in a footer, a blogroll or a page built to hold hundreds of outbound links. The label is only the starting point. Editors and search engines both judge the setting around the link.",
+          "If you are still asking what are dofollow links, the short answer is that they are ordinary links with no rel attribute holding them back. And if you want to know what is dofollow and nofollow in practice, think of it this way: dofollow external links can pass ranking signals from one site to another, while nofollow links ask Google not to treat the link as a straightforward endorsement. That is why [link building](/link-building) campaigns usually aim for relevant dofollow external links inside real articles, rather than chasing the label on its own."
         ]
       },
       {
