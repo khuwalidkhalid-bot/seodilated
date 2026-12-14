@@ -1457,8 +1457,8 @@ export const blogPosts: BlogPost[] = [
   },
   {
     "slug": "what-is-a-good-domain-rating",
-    "image": "/blog/domain-rating-gauge.webp",
-    "imageAlt": "Gauge dial pointing into the strong zone, representing a good Domain Rating score",
+    "image": "/blog/domain-rating-bands-logarithmic-scale.webp",
+    "imageAlt": "Domain Rating bands from below 20 to above 60 on a logarithmic 0 to 100 scale, showing each step up gets harder",
     "title": "What Is a Good Domain Rating? How to Read DR Honestly",
     "seoTitle": "What Is a Good Domain Rating? How to Read DR",
     "metaDescription": "Domain Rating measures a site's backlink strength on a 0 to 100 scale. Learn what counts as a good score, what DR cannot tell you, and how to read it.",
@@ -1466,9 +1466,10 @@ export const blogPosts: BlogPost[] = [
     "category": "SEO",
     "keyword": "what is a good domain rating",
     "publishDate": "2026-11-27",
+    "updatedDate": "2026-12-14",
     "readingMinutes": 6,
     "intro": [
-      "A good Domain Rating is one that is strong compared with the sites you actually compete against, not a magic number on its own. Domain Rating, usually shortened to DR, is Ahrefs' score from 0 to 100 for the strength of a website's backlink profile. A site in the 50s or above has generally built a solid base of links. Most small sites sit far lower, and that is perfectly normal.",
+      "A good Domain Rating is one that is strong compared with the sites you actually compete against, not a magic number on its own. Domain Rating, usually shortened to DR, is [Ahrefs' score from 0 to 100](https://ahrefs.com/blog/domain-rating/) for the strength of a website's backlink profile. A site in the 50s or above has generally built a solid base of links. Most small sites sit far lower, and that is perfectly normal.",
       "I have worked in SEO for seven years, and the honest answer I give clients is that DR is a useful shorthand, not a verdict. Google does not use Domain Rating as a ranking factor, and a high score never buys a place at the top. What matters is the quality and relevance of the links behind the number, and whether your pages deserve to rank for the searches you care about. This guide explains how to read DR sensibly and how to improve it without cutting corners."
     ],
     "keyTakeaways": [
@@ -1482,14 +1483,14 @@ export const blogPosts: BlogPost[] = [
       {
         "heading": "What Domain Rating actually measures",
         "paragraphs": [
-          "Domain Rating looks at the links pointing to a website and scores the overall strength of that profile from 0 to 100. Ahrefs bases it on how many unique websites link to you, and on the strength of their own profiles. A link from a strong site counts for more than one from a site with almost no links of its own. The scale is logarithmic, which means each step upward gets harder as the score rises. Moving from 10 to 20 is far easier than moving from 70 to 80.",
-          "It helps to remember what DR leaves out. It does not measure content quality, page relevance, or how well your site performs technically. Two sites can share the same DR yet behave very differently in search, because the score describes only one part of the picture. I use it to compare the link strength of competing sites, then I look at the actual pages and links before drawing a conclusion."
+          "Domain Rating looks at the links pointing to a website and scores the overall strength of that profile from 0 to 100. Ahrefs bases it on how many unique websites link to you, and on the strength of their own profiles. A link from a strong site counts for more than one from a site with almost no links of its own. [The scale is logarithmic](https://ahrefs.com/blog/domain-rating/), which means each step upward gets harder as the score rises. Moving from 10 to 20 is far easier than moving from 70 to 80.",
+          "It helps to remember what DR leaves out. It does not measure content quality, page relevance, or how well your site performs technically. Two sites can share the same DR yet behave very differently in search, because the score describes only one part of the picture. I use it to compare the link strength of competing sites, then I look at the actual pages and links before drawing a conclusion. Moz's Domain Authority is a different score again: [Moz's Domain Authority guide](https://moz.com/learn/seo/domain-authority) describes DA as its own 1 to 100 prediction of how likely a site is to rank, so a DA and a DR with the same number are not interchangeable."
         ]
       },
       {
         "heading": "What counts as a good Domain Rating",
         "paragraphs": [
-          "The honest answer is that it depends on your niche and your competition. A small local business may do well with a modest score, because the sites it competes with are also small. A national publisher in a competitive market needs a much stronger profile to keep up. Before judging your own number, list the sites on page one for your five most important searches and compare their DR with yours. That gap, not a fixed target, is what matters.",
+          "The honest answer is that it depends on your niche and your competition. A small local business may do well with a modest score, because the sites it competes with are also small. A national publisher in a competitive market needs a much stronger profile to keep up. Before judging your own number, list the sites on page one for your five most important searches and compare their DR with yours. That gap, not a fixed target, is what matters. Our guide to [how many backlinks you need to rank](/blog/how-many-backlinks-do-i-need-to-rank) explains why referring domains matter more than a raw link count.",
           "As a rough guide, these are the bands I see most often in client work. They describe typical sites, not targets to hit, and a lower score never means your site cannot rank."
         ],
         "bullets": [
@@ -1510,7 +1511,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "How to improve your Domain Rating honestly",
         "paragraphs": [
           "DR rises when other websites link to you, so the work is about earning those links. Start by publishing content with a clear purpose: a useful guide, a comparison, a free tool, or original research from your own experience. Then tell the right people it exists. Outreach to sites that have linked to similar content before works far better than sending one email to thousands of strangers.",
-          "[Guest posting](/blog/what-is-a-guest-post) on relevant sites, [digital PR](/blog/digital-pr-campaigns) around genuine news or data, and offering your page as a [replacement for broken links](/blog/broken-link-building) elsewhere are all legitimate routes. Each one takes time, and results build gradually rather than overnight. Avoid any service that promises a fast DR increase, because that usually means links bought in bulk from sites built only to sell them."
+          "[Guest posting](/blog/what-is-a-guest-post) on relevant sites, [digital PR](/blog/digital-pr-campaigns) around genuine news or data, and offering your page as a [replacement for broken links](/blog/broken-link-building) elsewhere are all legitimate routes. Each one takes time, and results build gradually rather than overnight. Avoid any service that promises a fast DR increase, because that usually means links bought in bulk from sites built only to sell them. That honest, link-by-link approach is how our [SEO service](/services/seo) works."
         ],
         "bullets": [
           "Publish one genuinely useful resource other sites would want to reference.",
@@ -1538,7 +1539,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         "q": "Can I raise my Domain Rating quickly?",
-        "a": "Not honestly. DR grows as you earn links from strong websites, which takes time. Services that promise a fast rise usually buy links in bulk from networks built to sell them, which risks a manual action under Google's spam policies and rarely helps rankings. Steady, relevant link building is slower, but it lasts."
+        "a": "Not honestly. DR grows as you earn links from strong websites, which takes time. Services that promise a fast rise usually buy links in bulk from networks built to sell them, which risks a manual action under [Google's spam policies](https://developers.google.com/search/docs/essentials/spam-policies) and rarely helps rankings. Steady, relevant link building is slower, but it lasts."
       },
       {
         "q": "Should I check DR before accepting a guest post?",
@@ -1561,6 +1562,14 @@ export const blogPosts: BlogPost[] = [
       {
         "label": "Google Search Central: How to make your links crawlable",
         "url": "https://developers.google.com/search/docs/crawling-indexing/links-crawlable"
+      },
+      {
+        "label": "Ahrefs: Domain Rating: What It Is and What It Is Good For",
+        "url": "https://ahrefs.com/blog/domain-rating/"
+      },
+      {
+        "label": "Moz: Domain Authority",
+        "url": "https://moz.com/learn/seo/domain-authority"
       }
     ],
     "relatedService": {
