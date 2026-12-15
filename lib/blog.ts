@@ -2288,10 +2288,11 @@ export const blogPosts: BlogPost[] = [
     "category": "SEO",
     "keyword": "seo audit template",
     "publishDate": "2026-12-04",
+    "updatedDate": "2026-12-15",
     "readingMinutes": 7,
     "intro": [
-      "An SEO audit template is a structured list of checks you work through on a website, one section at a time, so nothing important is missed and the result is a clear list of fixes. Without one, audits drift. You look at a few pages, check a few scores, and finish with a vague feeling that something needs work. With one, you finish with a page by page record of what is fine, what is broken, and what to fix first.",
-      "I have audited sites for seven years, from small local businesses to ecommerce stores with thousands of pages, and the template below is the shape I return to every time. It is deliberately simple: five sections, each with a short list of checks, and a simple way to score what you find. You do not need expensive tools to start. Google Search Console and a careful read of your own pages will carry you through most of it."
+      "An SEO audit template is a reusable worksheet you copy for each audit: one row per check, with columns for the result, the affected page and the action to take. You work through it section by section, so nothing important is missed and the result is a clear list of fixes, not just a list of checks. Without one, audits drift. You look at a few pages, check a few scores, and finish with a vague feeling that something needs work. With one, you finish with a page by page record of what is fine, what is broken, and what to fix first.",
+      "I have audited sites for seven years, from small local businesses to ecommerce stores with thousands of pages, and the template below is the shape I return to every time. It is deliberately simple: five sections, each with a short list of checks, and a simple way to score what you find. You do not need expensive tools to start. Google Search Console and a careful read of your own pages will carry you through most of it, which matches how [Ahrefs' SEO audit guide](https://ahrefs.com/blog/seo-audit/) frames the basics: free tools first, starting with Search Console. If you would rather have the audit done for you, that is part of our [SEO service](/services/seo)."
     ],
     "keyTakeaways": [
       "A template keeps an audit structured, so checks are recorded instead of guessed at.",
@@ -2312,7 +2313,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Start with crawling and indexing",
         "paragraphs": [
           "Open Google Search Console and look at which of your pages are indexed and which are not. Pages that should rank but are not indexed are the first problem to fix, and the cause is usually ordinary: a noindex tag left behind after development, a page blocked in robots.txt, a [broken internal link](/blog/internal-linking-strategy), or a page that exists in your sitemap but returns an error. Work through the excluded pages report and sort the reasons before touching anything else.",
-          "Then check the sitemap itself. It should list the pages you want found, and only those pages. Old test pages, tag archives and retired products do not belong there. Also confirm that your important pages are reachable within a few clicks from the homepage, because a page buried deep in the site is crawled less often and passes less value to the pages around it."
+          "Then check the sitemap itself. [Google's sitemap guidance](https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap) is clear on this: include the URLs you want to see in Google's search results, and only those pages. Old test pages, tag archives and retired products do not belong there. Also confirm that your important pages are reachable within a few clicks from the homepage, because a page buried deep in the site is crawled less often and passes less value to the pages around it."
         ],
         "bullets": [
           "Indexed pages should match the pages you actually want to rank.",
@@ -2324,7 +2325,7 @@ export const blogPosts: BlogPost[] = [
       {
         "heading": "Check the content page by page",
         "paragraphs": [
-          "Read your most important pages as a customer would. Does each page answer one clear question or serve one clear purpose? Does the title and the first paragraph say what the page is about in plain language? Thin pages that repeat the same short paragraph under a different heading are a common find, and they are worth more attention than any score a tool gives you. While you read, note any missing or duplicated page titles too, and check that images carry descriptive alt text where they matter.",
+          "Read your most important pages as a customer would. Does each page answer one clear question or serve one clear purpose, the people-first test in [Google's helpful content guidance](https://developers.google.com/search/docs/fundamentals/creating-helpful-content)? Does the title and the first paragraph say what the page is about in plain language? Thin pages that repeat the same short paragraph under a different heading are a common find, and they are worth more attention than any score a tool gives you. While you read, note any missing or duplicated page titles too, and check that images carry descriptive alt text where they matter.",
           "Look for duplication and overlap too. Two pages targeting the same question will compete with each other, and neither will rank as well as one strong page would. Where you find overlap, merge the weaker page into the stronger one and redirect it. Also check for pages with no clear purpose at all, such as old blog posts that never earned a visit. Updating, merging or removing them is part of the audit, not an afterthought."
         ]
       },
@@ -2332,7 +2333,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Review links and authority honestly",
         "paragraphs": [
           "Export your backlinks from Search Console and look at the pattern, not the total. Which sites link to you, are they relevant to your subject, and do the links sit inside real content? A small set of relevant links from genuine sites is worth more than a long list of directory entries and footer links. Record the strongest links, because they show which pages already have support worth protecting.",
-          "Then look at your internal links. Important pages should receive links from related pages on your own site, with anchor text that describes what the reader will find. Orphan pages, pages with no internal links pointing at them, are easy to miss and easy to fix. If you also want a deeper method for judging the links pointing at your site, our guide to [link audit SEO](/blog/link-audit-seo) explains how to group and judge them properly."
+          "Then look at your internal links. Important pages should receive links from related pages on your own site, with anchor text that describes what the reader will find. Orphan pages, pages with no internal links pointing at them, are easy to miss and easy to fix, and reconnecting them helps Google find pages it may have missed, a point [Ahrefs' audit guide](https://ahrefs.com/blog/seo-audit/) makes in its internal links step. If you also want a deeper method for judging the links pointing at your site, our guide to [link audit SEO](/blog/link-audit-seo) explains how to group and judge them properly."
         ]
       },
       {
@@ -2364,7 +2365,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         "q": "What is the difference between an audit template and an audit checklist?",
-        "a": "They overlap. Think of the template as the document you record results in, with rows for checks and columns for findings and actions, and the checklist as the list of checks themselves. Our SEO audit checklist covers the same checks in a step by step format."
+        "a": "They overlap. Think of the template as the document you record results in, with rows for checks and columns for findings and actions, and the checklist as the list of checks themselves. Our [SEO audit checklist](/blog/seo-audit-checklist) covers the same checks in a step by step format."
       }
     ],
     "sources": [
@@ -2373,8 +2374,8 @@ export const blogPosts: BlogPost[] = [
         "url": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide"
       },
       {
-        "label": "Google Search Central: Search Console beginner's guide",
-        "url": "https://developers.google.com/search/docs/monitoring-debug/search-console-start"
+        "label": "Ahrefs: How to do an SEO audit in 13 easy steps",
+        "url": "https://ahrefs.com/blog/seo-audit/"
       },
       {
         "label": "Google Search Central: Creating helpful, reliable, people-first content",
