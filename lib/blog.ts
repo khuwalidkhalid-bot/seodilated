@@ -1827,10 +1827,11 @@ export const blogPosts: BlogPost[] = [
     "category": "Link Building",
     "keyword": "digital pr vs link building",
     "publishDate": "2026-11-30",
+    "updatedDate": "2026-12-16",
     "readingMinutes": 7,
     "intro": [
       "Digital PR earns links by creating stories journalists want to cover, while link building earns links by placing content on relevant websites, usually through outreach or guest posts. Neither is better in every situation: [digital PR](/blog/digital-pr-campaigns) tends to win on authority and brand exposure, link building tends to win on control, relevance and [predictable cost](/blog/how-much-does-link-building-cost), so the right choice depends on your budget, timeline and goals.",
-      "Over seven years in SEO I have used both approaches for clients, and most businesses benefit from a mix. A UK business launching a new product might get more from one strong data story in national press than from a dozen guest posts, while a niche ecommerce store often needs steady, relevant links that digital PR alone cannot supply. This guide compares both approaches on the points that actually decide results."
+      "Over seven years in SEO I have used both approaches for clients, and most businesses benefit from a mix. A UK business launching a new product might get more from one strong data story in national press than from a dozen guest posts, while a niche ecommerce store often needs steady, relevant links that digital PR alone cannot supply. This guide is the decision page, not a how-to: it compares both approaches on the points that actually decide results, while our [digital PR campaigns guide](/blog/digital-pr-campaigns) covers how to build and pitch a campaign once you have chosen that route."
     ],
     "keyTakeaways": [
       "Digital PR earns links through newsworthy stories and journalist coverage.",
@@ -1843,7 +1844,7 @@ export const blogPosts: BlogPost[] = [
       {
         "heading": "What digital PR actually is",
         "paragraphs": [
-          "Digital PR is the practice of earning coverage in online publications by giving journalists something worth writing about. That usually means original research, a survey, a data analysis, a strong opinion or a timely hook tied to the news. A PR specialist pitches the story to journalists and editors, and when it lands, the coverage often includes a link back to your site, alongside brand mentions and referral traffic.",
+          "Digital PR is the practice of earning coverage in online publications by giving journalists something worth writing about. That usually means original research, a survey, a data analysis, a strong opinion or a timely hook tied to the news. A PR specialist pitches the story to journalists and editors, and when it lands, the coverage often includes a link back to your site, alongside brand mentions and referral traffic. That data-first pattern is the norm: [BuzzStream's digital PR statistics](https://www.buzzstream.com/blog/digital-pr-statistics/) put pitching data-led content as the most common tactic, used by 95.9% of digital PRs surveyed.",
           "The work sits closer to journalism than to SEO. You need a story with a clear angle, data you can stand behind, and a pitch that respects the journalist's deadline and audience. In the UK, that often means targeting national newspapers, trade press and regional outlets, and understanding what each one considers newsworthy. A story that works for a business magazine may be ignored by a consumer tabloid, so targeting matters as much as the idea itself."
         ]
       },
@@ -1851,7 +1852,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "What link building actually is",
         "paragraphs": [
           "Link building covers the deliberate work of earning links from relevant websites, most often through outreach and guest posting. You identify sites your audience already reads, [propose a useful article or resource](/blog/what-is-a-guest-post), and place it with a link back to a page on your site. Done well, it builds a steady stream of relevant links to the pages that need them most: service pages, product pages and key guides.",
-          "The strength of link building is its precision. You choose the site, agree the topic, control the anchor text within sensible limits, and decide when the link goes live. That control is also its weakness: placements on sites nobody reads add little, and paying for links on low-quality sites can do real damage. The work only pays off when the sites are genuinely relevant and the content is genuinely useful."
+          "The strength of link building is its precision. You choose the site, agree the topic, control the anchor text within sensible limits, and decide when the link goes live. That control is also its weakness: placements on sites nobody reads add little, and paying for links on low-quality sites can do real damage. The work only pays off when the sites are genuinely relevant and the content is genuinely useful, which is the same test in [Google's helpful content guidance](https://developers.google.com/search/docs/fundamentals/creating-helpful-content): write for people first, not to manipulate rankings."
         ],
         "bullets": [
           "Guest posts on relevant blogs and industry publications.",
@@ -1864,7 +1865,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Where digital PR wins",
         "paragraphs": [
           "Digital PR wins when authority and exposure matter more than volume. A single link from a major UK national newspaper or a respected trade publication can carry more weight than many smaller links, and often brings brand searches, social shares and referral traffic too. For businesses launching something new, entering a competitive market or trying to build a reputation quickly, that kind of coverage is hard to buy any other way.",
-          "It also creates assets that keep working. A good survey or dataset can be pitched again with a fresh angle, quoted in later articles, and used on your own site as a resource other people link to. The downside is unpredictability: even a strong story can be ignored if the news cycle is crowded, and you cannot control the anchor text or guarantee the link appears at all. Budgets need room for campaigns that underperform."
+          "It also creates assets that keep working. A good survey or dataset can be pitched again with a fresh angle, quoted in later articles, and used on your own site as a resource other people link to. The downside is unpredictability: even a strong story can be ignored if the news cycle is crowded, and you cannot control the anchor text or guarantee the link appears at all. Budgets need room for campaigns that underperform. Practitioners feel that risk directly: in the same [BuzzStream research](https://www.buzzstream.com/blog/digital-pr-statistics/), getting media coverage was the biggest challenge, named by 26.4% of respondents."
         ]
       },
       {
@@ -1899,7 +1900,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         "q": "Which approach is safer for SEO?",
-        "a": "Both are safe when done honestly and risky when done badly. Digital PR is safer in one sense, because links come from editorial decisions rather than payment, but link building is equally safe when placements are relevant, content is useful and links are earned rather than bought. The danger in both cases is the same: low-quality, irrelevant or paid links at scale."
+        "a": "Both are safe when done honestly and risky when done badly. Digital PR is safer in one sense, because links come from editorial decisions rather than payment, but link building is equally safe when placements are relevant, content is useful and links are earned rather than bought. The danger in both cases is the same: low-quality, irrelevant or paid links at scale, which is exactly what [Google's spam policies](https://developers.google.com/search/docs/essentials/spam-policies) treat as link spam when the links are meant to manipulate rankings."
       },
       {
         "q": "How long does each approach take to show results?",
@@ -1922,6 +1923,10 @@ export const blogPosts: BlogPost[] = [
       {
         "label": "Google Search Central: SEO starter guide",
         "url": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide"
+      },
+      {
+        "label": "BuzzStream: Digital PR statistics and trends",
+        "url": "https://www.buzzstream.com/blog/digital-pr-statistics/"
       }
     ],
     "relatedService": {
