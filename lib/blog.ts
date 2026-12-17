@@ -2521,6 +2521,7 @@ export const blogPosts: BlogPost[] = [
     "category": "Link Building",
     "keyword": "digital pr campaigns",
     "publishDate": "2026-12-06",
+    "updatedDate": "2026-12-17",
     "readingMinutes": 7,
     "intro": [
       "A digital PR campaign is a planned effort to earn press coverage and links by giving journalists something worth writing about. That something is usually new data, a clear story, or a resource that helps their readers. The coverage brings links, brand mentions and referral traffic, and because a journalist chose to publish it, those links carry a weight that bought placements rarely match.",
@@ -2538,13 +2539,13 @@ export const blogPosts: BlogPost[] = [
         "heading": "What digital PR actually is",
         "paragraphs": [
           "Digital PR sits between traditional public relations and link building. Traditional PR chases brand mentions in print and broadcast. Link building chases links from websites. Digital PR does both at once: it earns coverage on news sites and blogs, and that coverage usually includes a link back to your site, because the journalist needs somewhere to send readers for the full story or the data.",
-          "The key difference from ordinary link building is who decides. In a guest post or a niche edit, you agree the placement with a site owner. In digital PR, a journalist decides your story is worth publishing. That independence is exactly why the links are valuable, and why the work is harder. You cannot buy the decision, so the story has to earn it."
+          "The key difference from ordinary [link building](/link-building) is who decides. In a guest post or a niche edit, you agree the placement with a site owner. In digital PR, a journalist decides your story is worth publishing. That independence is exactly why the links are valuable, and why the work is harder. You cannot buy the decision, so the story has to earn it."
         ]
       },
       {
         "heading": "Finding an angle worth covering",
         "paragraphs": [
-          "A good angle is new, specific, or surprising in a way that matters to a real audience. New data is the most reliable source: a survey of your customers, an analysis of your own sales or search data, or public data you have organised into a clear finding. A local angle works well too, because regional journalists need stories about their own area and national outlets need examples that make a trend concrete.",
+          "A good angle is new, specific, or surprising in a way that matters to a real audience. New data is the most reliable source, and the industry agrees: [BuzzStream's digital PR statistics](https://www.buzzstream.com/blog/digital-pr-statistics/) put pitching data-led content as the most common tactic, used by 95.9% of digital PRs surveyed. Typical sources include a survey of your customers, an analysis of your own sales or search data, or public data you have organised into a clear finding. A local angle works well too, because regional journalists need stories about their own area and national outlets need examples that make a trend concrete.",
           "Test the angle before you build anything. Would a journalist in your niche run this story, and would their readers care? If the answer depends on the reader already caring about your brand, it is not an angle, it is an advert. The strongest campaigns I have seen start from a question the audience already asks, then answer it with evidence nobody else has published."
         ]
       },
@@ -2552,7 +2553,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Building the asset properly",
         "paragraphs": [
           "Once the angle is set, build one strong asset around it. That might be a short report with clear charts, an interactive page that lets readers explore the data, or a well written guide that answers the question better than anything else available. The asset lives on your site, because that is where the links should point, and it should be complete enough that a journalist can write their story from it without chasing you for basics.",
-          "Keep the asset honest. Show your method, say how many people you surveyed or where the data came from, and do not hide the limits of what you found. Journalists check sources, and a campaign that falls apart under one question does more damage than no campaign at all. If you want the wider comparison first, our guide to [digital PR versus link building](/blog/digital-pr-vs-link-building) explains where the two approaches overlap and where they part ways."
+          "Keep the asset honest, in line with [Google's helpful content guidance](https://developers.google.com/search/docs/fundamentals/creating-helpful-content). Show your method, say how many people you surveyed or where the data came from, and do not hide the limits of what you found. Journalists check sources, and a campaign that falls apart under one question does more damage than no campaign at all. If you want the wider comparison first, our guide to [digital PR versus link building](/blog/digital-pr-vs-link-building) explains where the two approaches overlap and where they part ways."
         ],
         "bullets": [
           "Build one strong asset, not five thin ones.",
@@ -2564,16 +2565,19 @@ export const blogPosts: BlogPost[] = [
       {
         "heading": "Pitching journalists without becoming spam",
         "paragraphs": [
-          "Find the journalists who actually cover your topic, read their recent work, and pitch them individually. The email should be short: one line that says what is new, one line that says why their readers would care, and a link to the asset. No attachments, no long press release pasted into the body, and no follow up that just repeats the first email.",
-          "Timing matters more than volume. A story tied to a season, an event, or a news cycle has a window, and pitching after that window closes wastes the work. Send the pitch, wait a few days, send one polite follow up with something new added, such as a fresh quote or a local angle, and then move on. A list of five hundred journalists who never asked to hear from you is not outreach, it is spam, and it will earn your domain a reputation you do not want."
+          "Find the journalists who actually cover your topic, read their recent work, and pitch them individually. Relevance is not optional: [BuzzStream's roundup of journalist research](https://www.buzzstream.com/blog/digital-pr-statistics/) reports that 88% of journalists immediately disregard pitches that do not match their coverage area. The email should be short: one line that says what is new, one line that says why their readers would care, and a link to the asset. No attachments, no long press release pasted into the body, and no follow up that just repeats the first email.",
+          "Timing matters more than volume. A story tied to a season, an event, or a news cycle has a window, and pitching after that window closes wastes the work. Send the pitch, wait a few days, send one polite follow up with something new added, such as a fresh quote or a local angle, and then move on. [Cision research compiled by BuzzStream](https://www.buzzstream.com/blog/digital-pr-statistics/) found 64% of journalists believe you should only follow up once. A list of five hundred journalists who never asked to hear from you is not outreach, it is spam, and it will earn your domain a reputation you do not want."
         ]
       },
       {
         "heading": "Measuring what actually worked",
         "paragraphs": [
-          "Count three things: coverage, links, and referral traffic. Coverage is every article that mentioned the campaign, whether it linked or not, because mentions build the brand even without a link. Links are the placements that point back to your site, and you should check that they work and that they point at the right page. Referral traffic shows whether readers actually clicked through, which is the honest test of whether the story interested anyone.",
+          "Count three things: coverage, links, and referral traffic. That matches how practitioners judge campaigns: [BuzzStream's digital PR statistics](https://www.buzzstream.com/blog/digital-pr-statistics/) rank number of quality links as the top success metric at 85.1%, ahead of total mentions at 72.3%. Coverage is every article that mentioned the campaign, whether it linked or not, because mentions build the brand even without a link. Links are the placements that point back to your site, and you should check that they work and that they point at the right page. Referral traffic shows whether readers actually clicked through, which is the honest test of whether the story interested anyone.",
           "Then write down what you learned before the next campaign. Which angle got replies, which journalists responded, and which asset format was easiest to cover? Digital PR improves with each run, because you build a list of journalists who trust your data and a sense of which stories land. The campaigns that look effortless from the outside are usually the fifth or sixth attempt, not the first."
-        ]
+        ],
+        "image": "/blog/digital-pr-coverage-example-mock.webp",
+        "imageAlt": "Mock-up of earned press coverage: a regional news article about survey findings linking back to the full data published by SEODilated, beside coverage, link and referral traffic measures",
+        "imageCaption": "Illustration: a rendered mock-up of earned press coverage with a link back to the asset, not a screenshot."
       }
     ],
     "faqs": [
@@ -2591,7 +2595,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         "q": "Is digital PR better than link building?",
-        "a": "It is different, not simply better. Digital PR earns links through newsworthy stories, while link building earns them through outreach to relevant sites. Most mature campaigns use both: digital PR for high authority coverage and brand mentions, link building for steady, targeted placements. Our comparison of digital PR versus link building explains the trade offs in detail."
+        "a": "It is different, not simply better. Digital PR earns links through newsworthy stories, while link building earns them through outreach to relevant sites. Most mature campaigns use both: digital PR for high authority coverage and brand mentions, link building for steady, targeted placements. Our [comparison of digital PR versus link building](/blog/digital-pr-vs-link-building) explains the trade offs in detail."
       }
     ],
     "sources": [
@@ -2606,6 +2610,10 @@ export const blogPosts: BlogPost[] = [
       {
         "label": "Google Search Central: How to make your links crawlable",
         "url": "https://developers.google.com/search/docs/crawling-indexing/links-crawlable"
+      },
+      {
+        "label": "BuzzStream: Digital PR statistics and trends",
+        "url": "https://www.buzzstream.com/blog/digital-pr-statistics/"
       }
     ],
     "relatedService": {
