@@ -892,10 +892,11 @@ export const blogPosts: BlogPost[] = [
     "category": "AI Search",
     "keyword": "what is answer engine optimization aeo vs seo",
     "publishDate": "2026-11-22",
+    "updatedDate": "2026-12-18",
     "readingMinutes": 7,
     "intro": [
       "[Answer engine optimisation, or AEO](/aeo), is the work of making your content easy for AI systems and voice assistants to quote as a direct answer. SEO is the wider work of making your pages visible and credible in search results. The two overlap heavily: crawlable pages, clear facts and trusted mentions help both. The real difference is the result you are optimising for, a cited answer versus a ranked listing, and that difference changes how you structure a page.",
-      "I have spent seven years doing SEO for clients, and AEO is best understood as a layer on top of that work rather than a replacement for it. A page that ranks well but states nothing plainly is rarely quoted. A page that states everything plainly but is never crawled is never seen at all. This guide explains where AEO and SEO agree, where they part, and what to do first if you only have time for one of them."
+      "I have spent seven years doing SEO for clients, and AEO is best understood as a layer on top of that work rather than a replacement for it. A page that ranks well but states nothing plainly is rarely quoted. A page that states everything plainly but is never crawled is never seen at all. This guide explains where AEO and SEO agree, where they part, and what to do first if you only have time for one of them. That split is also how we run the work: our [AEO service](/services/aeo) structures your own content so answer engines can quote it, and our [GEO service](/services/geo) builds the wider web's picture of your brand so generative systems recognise and cite you."
     ],
     "keyTakeaways": [
       "AEO optimises content so AI systems can quote it as a direct answer; SEO optimises pages to rank in search results.",
@@ -908,7 +909,7 @@ export const blogPosts: BlogPost[] = [
       {
         "heading": "What AEO actually means",
         "paragraphs": [
-          "AEO means shaping content so that an AI system can lift a short, accurate statement from it and present it as the answer to a question. The systems that do this include chatbots such as [ChatGPT](/blog/how-to-appear-in-chatgpt-answers), Google AI Overviews, and voice assistants that read out a single answer rather than a list of links. None of them offers a submission form or a paid switch. They draw on the same indexed web that search engines use, which is why AEO starts with the same foundations as SEO.",
+          "AEO means shaping content so that an AI system can lift a short, accurate statement from it and present it as the answer to a question. The systems that do this include chatbots such as [ChatGPT](/blog/how-to-appear-in-chatgpt-answers), Google AI Overviews, and voice assistants that read out a single answer rather than a list of links. None of them offers a submission form or a paid switch. Google says its generative AI features are [rooted in its core Search ranking systems](https://developers.google.com/search/docs/appearance/ai-features) and retrieve pages from the Search index, which is why AEO starts with the same foundations as SEO. OpenAI runs its own crawler for the same job: sites that opt out of [OAI-SearchBot](https://platform.openai.com/docs/bots) will not be shown in ChatGPT search answers.",
           "The practical test is simple. Ask a question your customers actually ask, in the words they would use. If an AI system answers it and names your business, your content is doing the job. If it answers with a competitor, read the source it cites. Usually the competitor has a clearer page, a better structured answer, or a stronger mention on a third party site. That gap is the work."
         ]
       },
@@ -929,8 +930,8 @@ export const blogPosts: BlogPost[] = [
         ],
         "heading": "Where the two overlap",
         "paragraphs": [
-          "Most of what helps AEO is ordinary good SEO. A page that is easy to crawl, states its facts plainly, uses headings that match real questions, and is supported by mentions on trusted sites will perform better in both places. Google's own guidance on helpful content applies to both: write for people, answer the question properly, and show genuine experience where it matters.",
-          "Structured data sits in this shared ground too. Organisation or LocalBusiness schema, and FAQ schema where the questions are genuine, help systems interpret the facts on a page. Schema does not force a citation or a ranking, but it removes ambiguity about names, services and contact details, which helps any system that tries to summarise your business."
+          "Most of what helps AEO is ordinary good SEO. A page that is easy to crawl, states its facts plainly, uses headings that match real questions, and is supported by mentions on trusted sites will perform better in both places. [Google's own guidance on helpful content](https://developers.google.com/search/docs/fundamentals/creating-helpful-content) applies to both: write for people, answer the question properly, and show genuine experience where it matters.",
+          "[Structured data](https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data) sits in this shared ground too. Organisation or LocalBusiness schema, and FAQ schema where the questions are genuine, help systems interpret the facts on a page. Schema does not force a citation or a ranking, but it removes ambiguity about names, services and contact details, which helps any system that tries to summarise your business."
         ]
       },
       {
@@ -958,7 +959,7 @@ export const blogPosts: BlogPost[] = [
         "q": "Do I need separate pages for AEO?"
       },
       {
-        "a": "No. Structured data can make your business details easier to interpret, especially names, contact information and official profiles, but it does not force a citation. It works best as support for accurate visible content, not as a substitute for it.",
+        "a": "No. Structured data can make your business details easier to interpret, especially names, contact information and official profiles, but it does not force a citation. It works best as support for accurate visible content, not as a substitute for it. Google states plainly that [structured data is not required for generative AI search](https://developers.google.com/search/docs/appearance/ai-features), so treat it as housekeeping, not a shortcut.",
         "q": "Does structured data guarantee a citation?"
       },
       {
@@ -978,6 +979,10 @@ export const blogPosts: BlogPost[] = [
       {
         "label": "Google Search Central: Introduction to structured data",
         "url": "https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data"
+      },
+      {
+        "label": "OpenAI: Overview of OpenAI crawlers",
+        "url": "https://platform.openai.com/docs/bots"
       },
       {
         "label": "Google Search Central: SEO Starter Guide",
