@@ -1013,10 +1013,11 @@ export const blogPosts: BlogPost[] = [
     "category": "Ecommerce SEO",
     "keyword": "link building services for ecommerce website",
     "publishDate": "2026-11-23",
+    "updatedDate": "2026-12-20",
     "readingMinutes": 7,
     "intro": [
       "The right link building service for an ecommerce website is one that understands your products, your margins and which pages make the money, then buys few, relevant links to the category pages that matter, and reports every placement with a live URL you can check yourself. Price alone tells you almost nothing. The questions you ask before signing tell you far more.",
-      "I have placed links for stores for seven years, and the pattern is consistent. Stores that choose on price alone end up with links their customers would never see, on sites their market would never read. Stores that choose on process, site criteria, content quality and honest reporting get links that still work a year later. This guide is the checklist I would use if I were hiring for my own store."
+      "I have placed links for stores for seven years, and the pattern is consistent. Stores that choose on price alone end up with links their customers would never see, on sites their market would never read. Stores that choose on process, site criteria, content quality and honest reporting get links that still work a year later. This guide is the checklist I would use if I were hiring for my own store. It is only about choosing the service: the tactics themselves are covered in our [link building strategies for ecommerce](/blog/link-building-strategies-for-ecommerce) guide, and the step by step process in [link building for ecommerce](/blog/link-building-for-ecommerce)."
     ],
     "keyTakeaways": [
       "Choose a service by its process and site criteria, not by its price per link.",
@@ -1050,14 +1051,14 @@ export const blogPosts: BlogPost[] = [
         "heading": "How the content should work",
         "paragraphs": [
           "[Guest posts for a store](/guest-posts) should read like articles for the host site's readers, not adverts for your products. The best topics come from your own customers: care guides, buying advice, honest comparisons, and the mistakes people make before they buy. A writer who understands the niche can produce that. A writer handed a keyword and a link target cannot, and the result reads like filler around a sales link.",
-          "[Anchor text](/blog/what-is-anchor-text) deserves the same care. Branded and natural anchors, pointing at the most useful page for the reader, look like a genuine recommendation. Exact match commercial anchors repeated across many placements look like a campaign, because they are one. Agree the anchor approach before work starts, and insist on approving content before it goes live."
+          "[Anchor text](/blog/what-is-anchor-text) deserves the same care. Branded and natural anchors, pointing at the most useful page for the reader, look like a genuine recommendation. Exact match commercial anchors repeated across many placements look like a campaign, because they are one, and patterns built to manipulate rankings fall under [Google's spam policies](https://developers.google.com/search/docs/essentials/spam-policies). Agree the anchor approach before work starts, and insist on approving content before it goes live. Paid placements should also be disclosed honestly, which is what [Google's guidance on qualifying outbound links](https://developers.google.com/search/docs/crawling-indexing/qualify-outbound-links) covers for the host site."
         ]
       },
       {
         "heading": "Pricing models and what they hide",
         "paragraphs": [
           "Per placement pricing is easy to understand: you pay for each agreed link that goes live. It suits a defined test, but it can reward volume over judgement, so the agreement should cover site criteria, content standards and what happens if a link is removed. A [monthly retainer buys a programme](/managed-link-building): strategy, outreach, content and reporting over time. It suits competitive markets where steady growth matters more than a one off batch.",
-          "Very cheap per link pricing usually saves money in one of three places: site vetting, content quality, or outreach effort. Those savings show up later as weak results, lost placements, or a profile you would not want inspected closely. Expensive work should also explain itself. A higher price should buy visible things: stricter site selection, better writing, clearer reporting and replacements when something goes wrong."
+          "Very cheap per link pricing usually saves money in one of three places: site vetting, content quality, or outreach effort. Those savings show up later as weak results, lost placements, or a profile you would not want inspected closely. Expensive work should also explain itself. A higher price should buy visible things: stricter site selection, better writing, clearer reporting and replacements when something goes wrong. For a sense of scale, [Ahrefs' outreach study](https://ahrefs.com/blog/buy-backlinks/) found paid guest posts averaged $77.80 across 180 sites and paid niche edits $361.44 across 450 sites in nine competitive niches, so a quote far below that range should prompt hard questions about site quality."
         ]
       },
       {
@@ -1071,7 +1072,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "The checks before you sign",
         "paragraphs": [
           "Ask every provider the same questions and compare the answers side by side. Which sites will be targeted, and what checks are run before outreach? Who writes the content, and can you approve it? Will you see the live URLs in a report? What happens if a placement is lost? The answers reveal the real scope far better than a headline price.",
-          "Start small, whatever the sales pitch says. A sensible first order tests quality, communication and reporting before a larger commitment. If the first placements are relevant, well written and properly reported, scale up. If they are not, you have learned that cheaply, and your store has not been tied to a long contract built on weak links."
+          "Start small, whatever the sales pitch says. A sensible first order tests quality, communication and reporting before a larger commitment. If the first placements are relevant, well written and properly reported, scale up. If they are not, you have learned that cheaply, and your store has not been tied to a long contract built on weak links. And if the store needs wider handling beyond links, our [complete ecommerce management service](/services/complete-ecommerce-management) covers that side, so link building sits inside one plan rather than beside it."
         ]
       }
     ],
@@ -1109,6 +1110,10 @@ export const blogPosts: BlogPost[] = [
       {
         "label": "Google Search Central: Introduction to structured data",
         "url": "https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data"
+      },
+      {
+        "label": "Ahrefs: Should You Buy Backlinks? It Depends (outreach cost study)",
+        "url": "https://ahrefs.com/blog/buy-backlinks/"
       }
     ],
     "relatedService": {
