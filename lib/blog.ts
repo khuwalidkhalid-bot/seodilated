@@ -1245,11 +1245,11 @@ export const blogPosts: BlogPost[] = [
     "category": "Ecommerce SEO",
     "keyword": "link building for ecommerce",
     "publishDate": "2026-11-25",
-    "updatedDate": "2026-12-12",
+    "updatedDate": "2026-12-21",
     "readingMinutes": 7,
     "intro": [
       "Link building for ecommerce works best as a sequence: first claim the free links from suppliers, brands and partners, then place [niche edits](/blog/what-are-niche-edits) inside the buying guides your customers already read, then add [guest posts on niche blogs](/blog/link-building-strategies-for-ecommerce), and finally publish content on your own store that earns links by itself. Done in that order, a modest budget reaches the pages that make the money. Done out of order, the same budget disappears.",
-      "I have run this sequence for stores of every size over seven years, and the order matters more than the spend. A new store that buys guest posts before claiming its supplier links is paying for links it could have had for the price of a polite email. A store that skips content and buys only placements has nothing for other sites to cite. This is the plan I would follow for a new store, step by step."
+      "I have run this sequence for stores of every size over seven years, and the order matters more than the spend. A new store that buys guest posts before claiming its supplier links is paying for links it could have had for the price of a polite email. A store that skips content and buys only placements has nothing for other sites to cite. This is the plan I would follow for a new store, step by step. This page covers only that process, in order: the wider tactics menu sits in the strategies guide linked above, and choosing a provider is covered in our guide to [link building services for an ecommerce website](/blog/link-building-services-for-ecommerce-website)."
     ],
     "keyTakeaways": [
       "Claim free supplier, brand and partner links before spending anything.",
@@ -1268,14 +1268,14 @@ export const blogPosts: BlogPost[] = [
         "heading": "Step 1: claim the links you have already earned",
         "paragraphs": [
           "Before spending anything, list every business relationship your store already has. The brands and manufacturers whose products you stock usually maintain stockist or where-to-buy pages, and many will add your link if you simply ask and make it easy for them. Suppliers, distributors, fulfilment partners, local business groups and even the software your store runs on all belong on the same list.",
-          "These links are rarely glamorous, but they are relevant, they are free, and they come from real businesses with real websites. They also tend to be the links competitors forget to claim. One morning of polite emails here can produce more durable value than a month of cold outreach to strangers."
+          "These links are rarely glamorous, but they are relevant, they are free, and they come from real businesses with real websites. They also tend to be the links competitors forget to claim. One morning of polite emails here can produce more durable value than a month of cold outreach to strangers. [Ahrefs' ecommerce link building tactics guide](https://ahrefs.com/blog/ecommerce-link-building/) makes the same point about stockist and where-to-buy pages: if you stock third-party products, check whether those brands list stockists and pitch for inclusion."
         ]
       },
       {
         "heading": "Step 2: fix the pages your links will point to",
         "paragraphs": [
           "A link is only as useful as the page it lands on. Before buying placements, make sure your category pages deserve them: clear titles, useful introductory content, filters that work, genuine reviews, and [internal links](/blog/internal-linking-strategy) that connect categories to the products beneath them. A thin category page with no content gives Google little reason to rank it, however many links point at it.",
-          "Check the basics as well. Every category page should load quickly, work properly on a phone, and answer the questions shoppers ask before they buy. If a page would not convince a visitor, it will not convince a search engine either. Fixing the page first means every link you build afterwards lands on something worth ranking."
+          "Check the basics as well. Every category page should load quickly, work properly on a phone, and answer the questions shoppers ask before they buy. If a page would not convince a visitor, it will not convince a search engine either. Fixing the page first means every link you build afterwards lands on something worth ranking. [Google's ecommerce site structure guidance](https://developers.google.com/search/docs/specialty/ecommerce/help-google-understand-your-ecommerce-site-structure) recommends linking from menus to category pages, from categories to sub-categories, and from there to all product pages, so Google can follow the structure."
         ]
       },
       {
@@ -1296,8 +1296,8 @@ export const blogPosts: BlogPost[] = [
         "heading": "Step 5: publish content worth citing",
         "paragraphs": [
           "Links become far easier to earn when your store contains something linkable beyond product pages. Buying guides built on the questions your customers genuinely ask, sizing and care resources, comparison pages and original observations drawn from your own sales and returns all give bloggers, journalists and guide writers a reason to cite you instead of a bigger competitor.",
-          "This route is slower than buying placements, so it should run alongside them rather than instead of them. The payoff compounds: the same content that earns links also answers pre-purchase questions, which helps conversion when the traffic arrives. Keep those pages clear and well structured, with sensible structured data, so search engines can understand them and surface them properly. Then measure quarterly, and let the results decide where the next links go.",
-          "Put together, this is what good [ecommerce link building](/link-building) actually looks like in practice: free supplier links first, then carefully chosen niche edits and guest posts on sites your customers read, supported by content on your own store that other sites want to cite. Each step feeds the next, so the authority you build lands on the category and product pages that drive sales."
+          "This route is slower than buying placements, so it should run alongside them rather than instead of them. The payoff compounds: the same content that earns links also answers pre-purchase questions, which helps conversion when the traffic arrives. Keep those pages clear and well structured, with sensible [structured data](https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data), so search engines can understand them and surface them properly. Then measure quarterly, and let the results decide where the next links go.",
+          "Put together, this is what good [ecommerce link building](/link-building) actually looks like in practice: free supplier links first, then carefully chosen niche edits and guest posts on sites your customers read, supported by content on your own store that other sites want to cite. Each step feeds the next, so the authority you build lands on the category and product pages that drive sales. If you would rather hand the whole store to one team, our [complete ecommerce management service](/services/complete-ecommerce-management) covers SEO, content, links and day to day management together."
         ]
       }
     ],
@@ -1307,7 +1307,7 @@ export const blogPosts: BlogPost[] = [
         "q": "How long before link building affects sales?"
       },
       {
-        "a": "There is no fixed number, and anyone who gives you one is guessing. A steady, small number of relevant placements each month, matched to your content and traffic growth, looks natural because it is natural. Relevance and consistency matter far more than hitting a monthly quota.",
+        "a": "There is no fixed number, and anyone who gives you one is guessing. A steady, small number of relevant placements each month, matched to your content and traffic growth, looks natural because it is natural. Relevance and consistency matter far more than hitting a monthly quota. That pace also keeps you clear of [Google's spam policies](https://developers.google.com/search/docs/essentials/spam-policies), which treat links built mainly to manipulate rankings as spam.",
         "q": "How many links should a new store build each month?"
       },
       {
@@ -1335,6 +1335,14 @@ export const blogPosts: BlogPost[] = [
       {
         "label": "Google Search Central: How to make your links crawlable",
         "url": "https://developers.google.com/search/docs/crawling-indexing/links-crawlable"
+      },
+      {
+        "label": "Google Search Central: Help Google understand your ecommerce website structure",
+        "url": "https://developers.google.com/search/docs/specialty/ecommerce/help-google-understand-your-ecommerce-site-structure"
+      },
+      {
+        "label": "Ahrefs: 5 Simple E-commerce Link Building Tactics",
+        "url": "https://ahrefs.com/blog/ecommerce-link-building/"
       }
     ],
     "relatedService": {
