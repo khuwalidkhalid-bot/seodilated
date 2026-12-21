@@ -1195,7 +1195,7 @@ export const blogPosts: BlogPost[] = [
         "q": "Do niche edits pass less value because the page is older?"
       },
       {
-        "a": "There is no standard price. It depends on the authority of the site, whether it has genuine traffic, how commercial your niche is, and how selective the editor is. Judge each placement on the page itself, and be cautious of bulk offers that promise many insertions for very little money. For a benchmark, [Ahrefs\u2019 outreach study](https://ahrefs.com/blog/buy-backlinks/) found paid niche edits averaged $361.44 across 450 sites in nine competitive niches.",
+        "a": "There is no standard price. It depends on the authority of the site, whether it has genuine traffic, how commercial your niche is, and how selective the editor is. Judge each placement on the page itself, and be cautious of bulk offers that promise many insertions for very little money. For a benchmark, [Ahrefs’ outreach study](https://ahrefs.com/blog/buy-backlinks/) found paid niche edits averaged $361.44 across 450 sites in nine competitive niches.",
         "q": "How much should a niche edit cost?"
       },
       {
@@ -1387,8 +1387,7 @@ export const blogPosts: BlogPost[] = [
         "paragraphs": [
           "Copy this shape and fill in the brackets for each site. Do not send it unchanged to a list. The personalisation is the point, and an editor can tell within two lines whether you have read their site or only their contact page.",
           "That is the whole email. It names the site, proves you read it, pitches one clear topic, shows a little credibility without boasting, and asks for one small next step. An editor can answer it in a minute, which is exactly why it gets answered. If you would rather not run outreach yourself, our [guest post service](/guest-posts) pitches editors for you, and you can browse 15,000+ [publisher sites that accept guest posts](/websites) before you choose where to pitch."
-        ]
-        ,
+        ],
         "image": "/blog/guest-post-outreach-email-example.webp",
         "imageAlt": "Mock-up of a short guest post outreach email naming the site, a recent article, one topic and a request to send an outline",
         "imageCaption": "Illustration: the template from this guide as a filled-in email. Rendered mock-up, not a screenshot of a real email, so no editor or publisher is shown."
@@ -1617,7 +1616,7 @@ export const blogPosts: BlogPost[] = [
     "category": "Link Building",
     "keyword": "how to build backlinks",
     "publishDate": "2026-11-28",
-    "updatedDate": "2026-12-03",
+    "updatedDate": "2026-12-21",
     "readingMinutes": 7,
     "intro": [
       "To build backlinks in 2026, publish pages that are genuinely worth linking to, then earn links through outreach, guest posting and digital PR. That is the whole method in one sentence. The links that move a small site forward come from real websites that referenced your content because it helped their readers, not from directories, link farms or paid placements dressed up as editorial.",
@@ -1661,7 +1660,7 @@ export const blogPosts: BlogPost[] = [
       {
         "heading": "Use guest posting and digital PR carefully",
         "paragraphs": [
-          "Guest posting still works when the article is genuinely useful to the host site's readers. Choose sites your customers already read, pitch a topic that fits their audience, and write the best version of that article you can. The link should sit naturally inside content that earns its place. And not every link counts the same. Learn the difference between [dofollow and nofollow links](/blog/dofollow-vs-nofollow-links) before you judge a placement. A guest post written only to place a link, on a site that accepts anything, helps nobody and can look like a link scheme to Google.",
+          "Guest posting still works when the article is genuinely useful to the host site's readers. Choose sites your customers already read, pitch a topic that fits their audience, and write the best version of that article you can. The link should sit naturally inside content that earns its place. And not every link counts the same. Learn the difference between [dofollow and nofollow links](/blog/dofollow-vs-nofollow-links) before you judge a placement. A guest post written only to place a link, on a site that accepts anything, helps nobody and can look like a link scheme to Google. Before paying for any placement, run the checks in our guide to [spotting a PBN before you buy a link](/blog/how-to-spot-a-pbn), because a network site can look convincing at first glance.",
           "Digital PR follows the same rule. A survey, a small study, or a genuinely interesting opinion can earn coverage and links from journalists and bloggers, but only when the story is real. Do not invent data or exaggerate a finding to make it newsworthy. One honest piece of research picked up by three publications beats a dozen press releases nobody reads."
         ],
         "bullets": [
@@ -2534,8 +2533,7 @@ export const blogPosts: BlogPost[] = [
       "href": "/link-building",
       "label": "See our link building service"
     }
-  }
-,
+  },
   {
     "slug": "digital-pr-campaigns",
     "image": "/blog/digital-pr-campaign-coverage.webp",
@@ -2761,8 +2759,7 @@ export const blogPosts: BlogPost[] = [
       "href": "/link-building",
       "label": "See our link building service"
     }
-  }
-,
+  },
   {
     "slug": "broken-link-building",
     "image": "/blog/broken-link-building-fix.webp",
@@ -2980,8 +2977,7 @@ export const blogPosts: BlogPost[] = [
       "href": "/guest-posts",
       "label": "See our guest post service"
     }
-  }
-,
+  },
   {
     "slug": "internal-linking-strategy",
     "image": "/blog/internal-linking-structure.webp",
@@ -4529,6 +4525,767 @@ export const blogPosts: BlogPost[] = [
       }
     ],
     "title": "How Many Backlinks Per Month Is Safe? Link Velocity Without the Myths"
+  },
+  {
+    "slug": "unlinked-brand-mentions",
+    "image": "/blog/unlinked-brand-mention-reclamation.webp",
+    "imageAlt": "Illustration of a magnifying glass over an article panel with a highlighted mention connected by a glowing chain link to a website window.",
+    "title": "Unlinked Brand Mentions: How to Find Them and Turn Them Into Links",
+    "seoTitle": "Unlinked Brand Mentions: Turn Them Into Links",
+    "metaDescription": "Find unlinked brand mentions with simple searches and alerts, qualify the best ones first, and ask politely for a link without sounding pushy or spammy.",
+    "excerpt": "Someone already wrote about your brand but forgot the link. Here is how to find those mentions, qualify them quickly, and ask for the link in a way that actually gets a yes.",
+    "category": "Link Building",
+    "keyword": "unlinked brand mentions",
+    "publishDate": "2026-12-25",
+    "readingMinutes": 6,
+    "intro": [
+      "Unlinked brand mentions are pages that name your brand, product, or founder without linking to your site, and they are some of the easiest links you will ever earn. The author already knows you exist and already decided you were worth mentioning, so your outreach is a small favour request rather than a cold pitch. In my experience, that one difference makes the whole conversation far easier.",
+      "The work has three parts: find the mentions, filter out the ones that are not worth chasing, and send a short, polite request that makes saying yes effortless. This guide walks through each part in the order I do it for clients, and it sits naturally alongside a broader plan for [how to build backlinks](/blog/how-to-build-backlinks) without relying on any single tactic."
+    ],
+    "keyTakeaways": [
+      "An unlinked mention is a warm lead because the author already chose to reference your brand.",
+      "Search engines, alerts, and backlink tools together find most mentions worth reclaiming.",
+      "Qualify before you email: relevance, indexation, and page quality matter more than volume.",
+      "The best request is short, specific, and gives the exact URL to link to.",
+      "Track every ask so you follow up once, politely, and never pester the same editor twice."
+    ],
+    "sections": [
+      {
+        "heading": "What counts as an unlinked brand mention",
+        "paragraphs": [
+          "A mention can be your company name, a product name, a distinctive tagline, or the name of a founder who is publicly tied to the business. It appears in roundups, reviews, podcast show notes, resource lists, news coverage, and comparison articles. If the name is there but no clickable link points to your domain, that is a reclamation opportunity.",
+          "Not every mention should become a link. A passing reference in a forum thread, a scraper site that copies other content, or a page that mentions you in a negative context is usually best left alone. The goal is not to collect links at any cost. It is to help readers who see your name reach the right page, which is exactly the sort of natural link Google describes as helpful for users."
+        ]
+      },
+      {
+        "heading": "How to find mentions without expensive tooling",
+        "paragraphs": [
+          "Start with search operators. Search your brand name in quotes, then exclude your own domain with a minus site operator so your own pages disappear from the results. Repeat the search with common misspellings, your product names, and your founder's name paired with your industry. Work through the first few pages of results and note anything that names you without linking.",
+          "Then set up ongoing alerts so new mentions come to you instead of you hunting for them. A free alert service for your brand name, checked weekly, catches most fresh coverage while the article is still new and the author still remembers writing it. If you already use a backlink tool, its mention or content explorer features can widen the net, but they are a supplement rather than a requirement.",
+          "Keep a simple spreadsheet from day one: the mentioning URL, the author or editor if you can find one, the date you found it, whether it links, and the status of your request. That sheet becomes your memory, and it stops you emailing the same person twice about the same page."
+        ],
+        "bullets": [
+          "Quoted brand search with your own domain excluded",
+          "Product name and founder name variations",
+          "Weekly alerts for fresh mentions",
+          "A tracking sheet with URL, contact, and status"
+        ]
+      },
+      {
+        "heading": "Qualify mentions before you spend time on outreach",
+        "paragraphs": [
+          "Before writing a single email, open each page and judge it like a reader. Is the site real, with genuine content and a clear audience? Is the mention in the main body of the article rather than buried in a comment or a copied sidebar? Is the page indexed and topically relevant to what you sell? A relevant mention on a modest site is worth more than a random name-drop on a huge but unrelated one.",
+          "Prioritise mentions where a link genuinely helps the reader: a tool roundup that lists your product, a how-to article that cites your guide, or a review that discusses your service. These are the requests editors grant most often because the link improves their page. It is the same principle that makes [digital PR campaigns](/blog/digital-pr-campaigns) work, where coverage comes first and links follow naturally."
+        ]
+      },
+      {
+        "heading": "Write a request that is easy to say yes to",
+        "paragraphs": [
+          "Keep the email short and human. Thank the author for the mention, point to the exact sentence or section where your brand appears, and suggest the specific page on your site that readers would want. Give them the full URL so they can copy and paste it in seconds. Never demand a particular anchor text, and never make the request sound like an SEO transaction.",
+          "Tone matters more than cleverness. Editors ignore emails that read like templates, and they respond to ones that sound like a person who actually read the article. Mention one genuine detail from the piece, keep the ask to a single sentence, and sign off with your real name. If you run outreach at any scale, this is the standard a good [link building service](/link-building) should hold itself to as well."
+        ],
+        "bullets": [
+          "Thank them and reference the exact mention",
+          "Suggest one specific, relevant URL",
+          "Do not dictate anchor text or link attributes",
+          "One polite follow-up at most, then let it go"
+        ]
+      },
+      {
+        "heading": "What to do after the link goes live",
+        "paragraphs": [
+          "When an editor adds your link, reply with a brief thank you and check the page once to confirm the link works and points to the right place. Log the result in your sheet. That small courtesy keeps the door open, and editors who linked once are far more likely to include you in future updates or new articles.",
+          "Finally, treat reclamation as a routine rather than a one-off project. Brands that publish useful content, appear on podcasts, or get quoted in their niche accumulate new mentions every month. A short weekly check turns that steady trickle into a reliable source of relevant, editorial links that no outreach campaign has to manufacture from scratch."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Are unlinked brand mentions worth pursuing for a small business?",
+        "a": "Yes, often more than for a large one. A small business usually has fewer mentions, so each one is manageable, and the sites mentioning you tend to be local, niche, or community publications where a link is highly relevant. Start with the mentions you already have before spending money on colder outreach."
+      },
+      {
+        "q": "What if the mention uses the wrong name or outdated information?",
+        "a": "That is actually a helpful reason to get in touch. Politely point out the correct name or detail, offer the accurate information, and suggest linking to your site so readers always land on the current version. Editors appreciate accuracy corrections, and the link request rides along naturally."
+      },
+      {
+        "q": "Should I ask for a specific anchor text?",
+        "a": "No. Suggesting exact anchor text makes a friendly request feel like a paid placement and can put editors off. Your brand name as the anchor is natural and perfectly fine. If they link a different phrase, accept it gracefully, because a relevant editorial link matters far more than the wording."
+      },
+      {
+        "q": "How often should I check for new mentions?",
+        "a": "Weekly is a sensible rhythm for most businesses. Fresh mentions are easier to convert because the author still remembers the article and may still be editing it. A monthly sweep is acceptable if mentions are rare, but do not let a backlog build up for a whole quarter."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Google Search Central: Link best practices",
+        "url": "https://developers.google.com/search/docs/crawling-indexing/links-crawlable"
+      },
+      {
+        "label": "Google Search Central: Spam policies for Google web search",
+        "url": "https://developers.google.com/search/docs/essentials/spam-policies"
+      },
+      {
+        "label": "Google Search Central: SEO starter guide",
+        "url": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide"
+      }
+    ],
+    "relatedService": {
+      "label": "See our link building service",
+      "href": "/link-building"
+    }
+  },
+  {
+    "slug": "how-to-appear-in-google-ai-mode",
+    "image": "/blog/google-ai-mode-answer.webp",
+    "imageAlt": "Illustration of a search bar above a glowing AI answer panel with source cards connected below it.",
+    "title": "How to Appear in Google AI Mode: What Actually Helps",
+    "seoTitle": "How to Appear in Google AI Mode: What Helps",
+    "metaDescription": "There is no switch for Google AI Mode, but helpful, well-structured, crawlable content gives your pages the best chance of being cited in its answers.",
+    "excerpt": "AI Mode pulls from the same index as regular search, so the fundamentals matter more than tricks. Here is what genuinely improves your chances of being cited.",
+    "category": "AI Search",
+    "keyword": "how to appear in google ai mode",
+    "publishDate": "2026-12-26",
+    "readingMinutes": 6,
+    "intro": [
+      "There is no separate submission, schema type, or optimisation switch that gets your site into Google AI Mode. Google has been clear that AI features in Search draw on the same indexed, crawlable content as ordinary results, and that the existing fundamentals of helpful content and technical accessibility are what qualify a page to be shown or cited. Anyone promising a guaranteed placement is selling something Google does not offer.",
+      "That is actually good news, because it means the work overlaps heavily with sound SEO. If you have already read our guide on [how to appear in Google AI Overviews](/blog/how-to-appear-in-google-ai-overviews), much of this will feel familiar. AI Mode goes further with conversational, follow-up style answers, so depth, clarity, and trust signals on your pages matter even more."
+    ],
+    "keyTakeaways": [
+      "AI Mode uses the same index as Search, so crawlability and indexation come first.",
+      "No special markup is required, and structured data must match visible page content.",
+      "Answer the question directly, then support it with depth, evidence, and experience.",
+      "Clear headings and scannable structure help systems extract and cite your content.",
+      "Brand mentions and authoritative links elsewhere support whether you get cited at all."
+    ],
+    "sections": [
+      {
+        "heading": "Start with the same foundations as regular search",
+        "paragraphs": [
+          "Before thinking about AI answers, confirm the basics. Your important pages must be crawlable, indexable, and allowed to appear in search results, because content that Google cannot index cannot be cited. Check that robots rules, noindex tags, or preview controls are not accidentally blocking the pages you most want referenced, and make sure those pages are linked internally so they are easy to discover.",
+          "Page experience still counts in the background. A page that loads slowly, jumps around, or buries its main content under popups is a poor candidate for citation and a poor experience for the reader who clicks through. None of this is glamorous, but in seven years of SEO work I have seen more visibility lost to basic technical neglect than to any missing AI tactic."
+        ]
+      },
+      {
+        "heading": "Write content that answers real questions completely",
+        "paragraphs": [
+          "AI Mode answers are built for questions, often longer and more specific than classic keywords. Pages that state the answer plainly near the top, then explain the reasoning, steps, and caveats underneath, give the system clean material to work with. Vague introductions that circle the topic for several paragraphs before saying anything useful are much harder to cite.",
+          "Depth matters as much as directness. A page that covers the follow-up questions a reader would naturally ask, with first-hand experience and specific detail, is more likely to be useful across a whole conversation rather than a single query. This is the heart of [generative engine optimisation](/services/geo): making your expertise legible to systems that summarise, not just to people who click."
+        ],
+        "bullets": [
+          "Lead with a direct answer, then expand",
+          "Cover the obvious follow-up questions on the same page",
+          "Use first-hand experience and concrete detail",
+          "Keep information current and correct outdated sections"
+        ]
+      },
+      {
+        "heading": "Structure pages so machines and people can parse them",
+        "paragraphs": [
+          "Descriptive headings that mirror the questions readers ask, short paragraphs, and lists where a list genuinely helps all make a page easier to extract from. This is not about writing for robots. It is about removing ambiguity, so both a person skimming and a system summarising can tell exactly which section answers which question.",
+          "Structured data can support that clarity where it accurately describes the visible content, such as product details, events, or organisation information. What it cannot do is manufacture eligibility. Adding markup that does not match the page, or chasing every schema type in the hope of an AI shortcut, wastes time and can create trust problems. Treat schema as labelling, not leverage."
+        ]
+      },
+      {
+        "heading": "Build the authority signals that get you cited",
+        "paragraphs": [
+          "When several pages answer a question equally well, systems still have to choose sources. A site that is mentioned, linked to, and referenced by other credible sites in its niche presents a stronger case than an isolated site saying the same thing. Digital PR, expert commentary, original resources, and genuinely useful tools all build that footprint over time.",
+          "Consistency helps too. A clear About page, named authors with real credentials, accurate contact details, and a coherent topical focus across the site all help establish who you are and what you are qualified to speak about. This overlaps with [answer engine optimisation](/services/aeo) more broadly: being the source that systems and readers can verify, not just the page that matches a phrase."
+        ]
+      },
+      {
+        "heading": "Measure sensibly and avoid the common traps",
+        "paragraphs": [
+          "Do not judge AI visibility by a handful of manual searches. Answers vary by phrasing, location, and context, so a single check proves very little. Instead, watch Search Console for impressions and clicks on question-led queries, track whether branded searches and direct visits grow, and periodically sample a fixed set of important questions to see which sources get cited.",
+          "Avoid the traps that keep circulating: bulk-generated pages targeting every conceivable question, content rewritten to sound like a chatbot, and paying for placements that promise AI citations. Google's spam policies apply to AI features just as they do to classic results. The durable strategy is unglamorous: publish genuinely helpful pages, keep them technically accessible, and earn a reputation worth citing."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Is there a way to submit my site to Google AI Mode?",
+        "a": "No. There is no submission form, feed, or special file for AI Mode. If your pages are indexed and eligible to appear in Google Search, they are eligible to be considered for AI features. The practical work is improving the quality, structure, and accessibility of those pages."
+      },
+      {
+        "q": "Does structured data help me appear in AI Mode?",
+        "a": "It can help Google understand your page more clearly when it accurately reflects the visible content, but it is not a requirement and it does not guarantee citation. Add relevant schema where it genuinely describes the page, and spend the rest of your effort on the content itself."
+      },
+      {
+        "q": "Will AI Mode reduce clicks to my website?",
+        "a": "It can change click behaviour for informational queries, since some readers will be satisfied by the answer itself. That makes being cited, building brand recognition, and publishing content with depth beyond a summary more important, rather than less. Track your own data before assuming the impact."
+      },
+      {
+        "q": "How is AI Mode different from AI Overviews?",
+        "a": "AI Overviews appear within the standard results page as a summary above the listings. AI Mode is a more conversational experience where users ask follow-up questions and the system draws on multiple sources across the exchange. The underlying content requirements are broadly the same for both."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Google Search Central: AI features and your website",
+        "url": "https://developers.google.com/search/docs/appearance/ai-features"
+      },
+      {
+        "label": "Google Search Central: Creating helpful, reliable, people-first content",
+        "url": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content"
+      },
+      {
+        "label": "Google Search Central: Introduction to structured data markup in Google Search",
+        "url": "https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data"
+      },
+      {
+        "label": "Google Search Central: How Google Search works",
+        "url": "https://developers.google.com/search/docs/fundamentals/how-search-works"
+      }
+    ],
+    "relatedService": {
+      "label": "See our GEO service",
+      "href": "/services/geo"
+    }
+  },
+  {
+    "slug": "keyword-cannibalization",
+    "image": "/blog/keyword-cannibalisation-pages.webp",
+    "imageAlt": "Illustration of two overlapping web page panels with crossing arrows competing for one glowing search result marker.",
+    "title": "Keyword Cannibalisation: How to Find It in Search Console and Fix It",
+    "seoTitle": "Keyword Cannibalisation: Find and Fix It",
+    "metaDescription": "Keyword cannibalisation splits your rankings across competing pages. Use Search Console to spot it, then merge, retarget, or re-link pages to fix it properly.",
+    "excerpt": "When two of your own pages chase the same query, Google has to guess which one you mean. Here is how to spot the clash in Search Console and resolve it properly.",
+    "category": "SEO",
+    "keyword": "keyword cannibalization",
+    "publishDate": "2026-12-27",
+    "readingMinutes": 6,
+    "intro": [
+      "Keyword cannibalisation happens when two or more pages on your site target the same search intent, so Google alternates between them instead of ranking one strongly. The symptoms are familiar: positions that yo-yo week to week, clicks split across similar URLs, and a page you care about stuck below a weaker page you had forgotten existed.",
+      "The good news is that you do not need paid tools to find it. Search Console shows you exactly which queries trigger multiple pages, and that data is more reliable than any third-party estimate. This guide explains how I check for cannibalisation during audits, how to decide which page should win, and how to fix the clash without losing the traffic you already have."
+    ],
+    "keyTakeaways": [
+      "Cannibalisation is about shared search intent, not just identical keywords.",
+      "Search Console query data reveals which of your pages compete for the same searches.",
+      "Decide one primary page per intent before changing anything.",
+      "Fixes include merging, retargeting, internal linking, and occasionally redirecting.",
+      "Recheck the same queries after changes settle to confirm one page now leads."
+    ],
+    "sections": [
+      {
+        "heading": "What cannibalisation actually is, and is not",
+        "paragraphs": [
+          "Two pages mentioning the same phrase is not automatically a problem. A product page and a buying guide can both mention a term while serving different intents, and Google is quite capable of showing each for the right query. Cannibalisation only bites when the pages genuinely overlap: same intent, similar content, similar titles, and no clear signal about which one is the main answer.",
+          "It usually creeps in through growth rather than a single mistake. A blog post targets a term your service page already covers. A new location page copies an old one. A category and a tag archive describe the same products. Left alone, the pages dilute each other's relevance, split internal links and backlinks, and make your rankings harder to predict. It is one of the first things I look for on any [SEO audit checklist](/blog/seo-audit-checklist) because the fix is often quick."
+        ]
+      },
+      {
+        "heading": "Find competing pages in Search Console",
+        "paragraphs": [
+          "Open the Performance report, look at queries over a decent date range, and pick a query that matters to the business. Then switch to the Pages view for that query. If two or more of your URLs have meaningful impressions for the same query, and especially if their positions keep swapping, you are looking at cannibalisation rather than a single clear winner.",
+          "Work through your most valuable queries first rather than trying to audit everything at once. Note the competing URLs, their clicks, impressions, and average positions, and check whether the page Google prefers is the one you would choose. Sometimes Google picks the blog post over the service page simply because the post matches the wording more closely, which tells you exactly where the signals need strengthening."
+        ],
+        "bullets": [
+          "Filter Performance data to one important query at a time",
+          "Compare the Pages view for that query",
+          "Flag URLs with overlapping impressions and swapping positions",
+          "Prioritise queries tied to revenue or key services"
+        ]
+      },
+      {
+        "heading": "Decide which page should win",
+        "paragraphs": [
+          "Before editing anything, choose the primary page for that intent. Usually it is the page closest to the money for transactional queries, or the most comprehensive resource for informational ones. Consider which page has the stronger backlinks, the better conversion path, and the content that most completely satisfies the searcher. That page becomes the one everything else supports.",
+          "Then decide what happens to the competing page. It might serve a genuinely different intent once you look closely, in which case it needs retargeting rather than removal. It might be a thinner duplicate that should be merged into the winner. Or it might be an outdated page that has no remaining purpose and should redirect. Naming the outcome for each URL first prevents half-fixes that leave the clash in place."
+        ]
+      },
+      {
+        "heading": "Apply the right fix for each situation",
+        "paragraphs": [
+          "If the pages overlap heavily, merge the best content into the primary page and redirect the weaker URL to it, so links and relevance consolidate in one place. If both pages deserve to exist, differentiate them properly: distinct titles, headings, and angles that match their separate intents, so Google no longer has to guess. Cosmetic tweaks to a title tag alone rarely resolve a real overlap.",
+          "Internal links are your clearest signal of preference. Link to the primary page with descriptive anchor text from relevant articles, and remove or repoint internal links that push the competing page for the same intent. A deliberate [internal linking strategy](/blog/internal-linking-strategy) does a lot of this work quietly, because every link becomes a vote for the page you actually want to rank."
+        ]
+      },
+      {
+        "heading": "Verify the fix and stop it coming back",
+        "paragraphs": [
+          "After making changes, give Google time to recrawl and reprocess before judging the result. Then return to the same queries in Search Console and confirm that one page now takes the clear majority of impressions and clicks, with a steadier average position. If the wrong page still leads, strengthen the primary page's content and internal links further rather than reaching for heavier tools.",
+          "Prevention is mostly process. Keep a simple keyword map that assigns one primary page to each important intent, and check it before publishing new content. Most cannibalisation I see was created by a well-meaning new post that nobody checked against existing pages. If your site has grown quickly and rankings feel unstable, a structured review through our [SEO service](/services/seo) can untangle it systematically."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Is keyword cannibalisation a Google penalty?",
+        "a": "No. There is no penalty involved. Google simply chooses between your similar pages, and that choice can change as signals shift. The cost is diluted relevance and unstable rankings, not a punishment, which is why clarifying which page matters most usually resolves it."
+      },
+      {
+        "q": "Should I delete the weaker page?",
+        "a": "Rarely as a first step. If the page has useful content or backlinks, merge what is valuable into the primary page and redirect the old URL. Deleting outright throws away any equity the page holds and can leave broken links. Only remove a page with no value and no traffic."
+      },
+      {
+        "q": "Can a blog post cannibalise a service page?",
+        "a": "Yes, and it is one of the most common patterns. A detailed blog post can outrank the service page for a commercial query because it matches the wording better. The fix is to retarget the post toward the informational angle and link it clearly to the service page."
+      },
+      {
+        "q": "How long does a cannibalisation fix take to show results?",
+        "a": "It depends on how often Google recrawls the pages involved. Some sites see consolidation within a few weeks, while larger or slower sites take longer. Judge the change on Search Console data over a sensible period rather than checking positions daily."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Google Search Central: Get started with Search Console",
+        "url": "https://developers.google.com/search/docs/monitoring-debug/search-console-start"
+      },
+      {
+        "label": "Google Search Central: SEO starter guide",
+        "url": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide"
+      },
+      {
+        "label": "Google Search Central: Link best practices",
+        "url": "https://developers.google.com/search/docs/crawling-indexing/links-crawlable"
+      }
+    ],
+    "relatedService": {
+      "label": "See our SEO service",
+      "href": "/services/seo"
+    }
+  },
+  {
+    "slug": "do-press-releases-help-seo",
+    "image": "/blog/press-release-coverage-links.webp",
+    "imageAlt": "Illustration of a press release document and megaphone linked to newspaper and news website pages",
+    "title": "Do Press Releases Help SEO? What Google's Rules Actually Say",
+    "seoTitle": "Do Press Releases Help SEO? Google Rules Explained",
+    "metaDescription": "Do press releases help SEO? Learn how Google treats press release links, why they should be qualified, and when coverage still earns real search value.",
+    "excerpt": "Press releases can support visibility and brand searches, but their links should be qualified. Here is how to use them without falling foul of Google rules.",
+    "category": "Link Building",
+    "keyword": "do press releases help seo",
+    "publishDate": "2026-12-28",
+    "readingMinutes": 6,
+    "intro": [
+      "Press releases can help SEO indirectly, but not in the way many sellers promise. A release that earns genuine coverage can put your brand in front of journalists, customers and partners, and that attention can lead to searches, mentions and editorial links later. The links inside the release itself are a different matter. Because you wrote or paid for that content, Google expects those links to be qualified with nofollow or sponsored, so they should not be treated as ordinary editorial endorsements.",
+      "In seven years of link building work, I have seen press releases sold as a shortcut to rankings. That framing usually disappoints. Used honestly, a release is a communications tool first and an SEO asset second. It works best when there is real news behind it and when it sits inside a wider plan, such as [digital PR campaigns](/blog/digital-pr-campaigns) that aim for coverage a journalist would choose to write."
+    ],
+    "keyTakeaways": [
+      "Links inside a press release you wrote or paid for should be qualified with nofollow or sponsored.",
+      "The SEO value comes mainly from genuine coverage, brand searches and later editorial mentions.",
+      "Syndicated copies of the same release on many sites rarely add much search value on their own.",
+      "A release needs real news, such as a launch, award, partnership or useful data, to earn attention.",
+      "Treat press releases as one part of link building, never as a guaranteed route to higher rankings."
+    ],
+    "sections": [
+      {
+        "heading": "What Google actually says about press release links",
+        "paragraphs": [
+          "Google is clear that links placed in content you control should not pass ranking credit as if another site had independently endorsed you. Its guidance on qualifying outbound links says links in press releases and similar distributed articles should use nofollow or sponsored. The reason is simple. A link you placed yourself, or paid to place, is not the same signal as a link an editor chose freely.",
+          "This is not a ban on press releases. Google does not say you must never publish one. It says the relationship behind the link should be declared through the link attribute. If a distribution service promises followed links as the main selling point, that promise itself should make you pause and ask how the placement is being labelled."
+        ]
+      },
+      {
+        "heading": "Where the real SEO value comes from",
+        "paragraphs": [
+          "The useful outcome is coverage. If a trade publication reads your release, checks the story and writes its own piece, that article may link to you editorially because the journalist decided your page helps readers. That is a very different link from one embedded in the syndicated release text. It is also why the difference between [digital PR and link building](/blog/digital-pr-vs-link-building) matters when you plan a campaign.",
+          "Coverage also creates brand demand. People who see your name in a trusted publication may search for it directly, visit your site, or mention you in future content. Those effects are harder to attribute neatly, but they are real marketing value. A release with no news value rarely creates them, however many sites republish it."
+        ],
+        "bullets": [
+          "Genuine editorial coverage written by a journalist who chose the story.",
+          "Brand searches and direct visits from readers who saw the announcement.",
+          "Mentions on relevant sites that help people and search engines connect your brand with a topic.",
+          "Relationships with publications that may cover stronger stories later."
+        ]
+      },
+      {
+        "heading": "Why syndication volume is a weak selling point",
+        "paragraphs": [
+          "Many press release packages boast about the number of sites that will carry your release. Volume sounds impressive in a sales deck, yet identical copies of the same text across low quality sites do not show that anyone valued the story. Search engines are built to group duplicate versions and pick a representative, so a long list of copies is not the same as broad independent coverage.",
+          "I would rather see one relevant publication write a short, accurate piece than a hundred automated copies nobody reads. Relevance matters too. A local business announcing a new service gains little from unrelated sites in other countries, while a specialist tool may benefit from a handful of niche publications its buyers actually follow."
+        ]
+      },
+      {
+        "heading": "How to write a release that can earn coverage",
+        "paragraphs": [
+          "Start with the news test. What changed, who does it affect, and why should a reader care now? A product launch, a meaningful partnership, a local expansion, an award from a credible body or original findings from your own work can pass that test. A minor website redesign or a routine promotion usually cannot, and dressing it up as news fools nobody.",
+          "Then make the journalist's job easy. Put the key facts in the opening lines, name the people involved, include one honest quote, and link to a page that supports the story rather than a generic homepage. Keep the language plain and British readers will thank you for it. Hype, superlatives and keyword stuffed anchor text make a release look like an advert, and editors treat it that way."
+        ],
+        "bullets": [
+          "Lead with what happened, who it affects and why it matters now.",
+          "Use specific facts you can stand behind, with no invented figures.",
+          "Link to the most relevant supporting page, with natural anchor text.",
+          "Qualify links in the distributed release with nofollow or sponsored."
+        ]
+      },
+      {
+        "heading": "Where press releases fit in a link building plan",
+        "paragraphs": [
+          "A sensible plan uses press releases for announcements and uses other methods for steady authority building. Guest articles, resource page outreach, partnerships and genuinely useful content can earn editorial links over time. Our [link building service](/link-building) is built around that slower, relevance first approach rather than bulk placements.",
+          "If you do publish a release, judge it on coverage quality, referral visits and brand searches, not on a count of syndicated copies. Ask any provider how links will be qualified before you pay. An honest answer protects your site and sets the right expectation: a press release can support SEO, but it is not a loophole in Google's rules."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "a": "They are links, but links inside a release you wrote or paid for should be qualified with nofollow or sponsored. That tells Google the link is not an independent editorial endorsement, so you should not rely on it for ranking credit.",
+        "q": "Do press release links count as backlinks?"
+      },
+      {
+        "a": "A normal, honestly labelled release is unlikely to hurt. Risk grows when links are left unqualified at scale, anchor text is stuffed with keywords, or the release is pushed through spammy networks built only to manipulate rankings.",
+        "q": "Can a press release hurt my SEO?"
+      },
+      {
+        "a": "Send one when you have real news, not to a fixed quota. A steady trickle of thin announcements trains editors to ignore you, while occasional releases with genuine substance are far more likely to earn coverage.",
+        "q": "How often should a business send press releases?"
+      },
+      {
+        "a": "Look at genuine coverage on relevant sites, referral traffic, brand searches and enquiries that mention the story. A long list of identical syndicated copies is a weak measure of whether the release worked.",
+        "q": "What should I measure after a press release?"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Google Search Central: Qualify outbound links",
+        "url": "https://developers.google.com/search/docs/crawling-indexing/qualify-outbound-links"
+      },
+      {
+        "label": "Google Search Central: Spam policies",
+        "url": "https://developers.google.com/search/docs/essentials/spam-policies"
+      },
+      {
+        "label": "Google Search Central: Creating helpful content",
+        "url": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content"
+      },
+      {
+        "label": "Google Search Central: SEO starter guide",
+        "url": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide"
+      }
+    ],
+    "relatedService": {
+      "href": "/link-building",
+      "label": "See our link building service"
+    }
+  },
+  {
+    "slug": "sponsored-posts-and-paid-links",
+    "image": "/blog/sponsored-post-rel-label.webp",
+    "imageAlt": "Illustration of a blog article page with a green label pinned to its corner above a link symbol",
+    "title": "Sponsored Posts and Paid Links: How Labelling Works and Why It Matters",
+    "seoTitle": "What Is a Sponsored Post? Paid Link Labelling Guide",
+    "metaDescription": "What is a sponsored post, and how should paid links be labelled? A plain guide to rel sponsored, nofollow, disclosure and protecting both sites involved.",
+    "excerpt": "A sponsored post is paid content, and its links should say so. Here is how rel sponsored labelling works and why it protects publisher and advertiser alike.",
+    "category": "Guest Posting",
+    "keyword": "what is a sponsored post",
+    "publishDate": "2026-12-29",
+    "readingMinutes": 6,
+    "intro": [
+      "A sponsored post is an article a publisher runs because an advertiser paid for it, supplied it, or gave something of value in return. The content may still be useful and well written, but the commercial relationship changes how its links should be handled. Google asks publishers to qualify paid links with rel sponsored, so search engines know the link exists because of a deal rather than a purely editorial choice.",
+      "Labelling is sometimes treated as a nuisance that spoils the value of a placement. I see it the other way. Clear labelling protects the publisher's site, protects the advertiser from building on a link that breaks the rules, and keeps readers from being misled. If you are comparing placements, start with [how dofollow and nofollow links differ](/blog/dofollow-vs-nofollow-links) and then ask how each publisher labels paid work."
+    ],
+    "keyTakeaways": [
+      "A sponsored post is paid content, even when the article itself is genuinely useful to readers.",
+      "Paid links should carry rel sponsored so Google knows a commercial relationship sits behind them.",
+      "Visible disclosure for readers and the link attribute for search engines do different jobs; use both.",
+      "Labelling protects the publisher from spam policy risk and the advertiser from worthless placements.",
+      "Any seller who hides paid labelling or promises secret followed links is a risk to both sides."
+    ],
+    "sections": [
+      {
+        "heading": "What makes a post sponsored",
+        "paragraphs": [
+          "Payment is the obvious trigger, but money is not the only form of value. Free products, free services, affiliate arrangements and reciprocal deals can all make content commercial. If a brand provided the article, approved the wording, chose the anchor text or paid for publication, calling it ordinary editorial content stretches the truth.",
+          "Compare that with [what a guest post is](/blog/what-is-a-guest-post) in its cleanest form: a contributor writes something useful for another site's audience, the editor shapes it, and any link is there because it helps readers. Real life sits on a spectrum between those poles, which is exactly why honest labelling matters more than clever definitions."
+        ]
+      },
+      {
+        "heading": "How rel sponsored labelling works",
+        "paragraphs": [
+          "The label lives in the link code. A paid link can carry rel sponsored on its own or combined with nofollow, and Google treats both as a clear signal that the link should not be counted as an editorial vote. The reader still sees a normal clickable link, and the page can still send referral traffic and brand awareness.",
+          "Labelling does not make a post invisible or worthless. It simply removes the pretence. A sponsored article on a relevant site with a real audience can still introduce your brand to the right readers, earn clicks and support a launch. What it should not do is quietly pass ranking credit as if no money changed hands."
+        ],
+        "bullets": [
+          "rel sponsored marks a link that exists because of payment or another commercial deal.",
+          "rel nofollow is the older, broader signal and can be combined with sponsored.",
+          "rel ugc marks links in comments and other user generated areas.",
+          "Ordinary editorial links to sources you genuinely recommend need no attribute."
+        ]
+      },
+      {
+        "heading": "Disclosure for readers is a separate job",
+        "paragraphs": [
+          "The link attribute speaks to search engines. Disclosure speaks to people. Readers deserve to know when content is advertising, and in the UK that expectation sits behind advertising standards as well as basic trust. A short line such as sponsored content or paid partnership near the top of the article does the job without ruining the reading experience.",
+          "Publishers sometimes worry that disclosure will put readers off. In practice, clear labelling on a good article rarely causes the damage that being caught hiding a deal causes. Audiences forgive advertising. They are far less forgiving when they realise a recommendation was bought and dressed up as independent advice."
+        ]
+      },
+      {
+        "heading": "Why labelling protects both sides",
+        "paragraphs": [
+          "For the publisher, unlabelled paid links are a spam policy risk. A site that sells followed links at scale can lose trust in search, and that loss damages every future advertiser too. For the advertiser, a secretly followed paid link is a fragile asset. It can be discounted, removed, or become part of a pattern that draws attention to the whole link profile.",
+          "This is why I would rather place a clearly labelled article on a relevant site with real readers than chase a hidden followed link on a site that sells to anyone. When we arrange [guest posts](/guest-posts), the conversation about labelling happens before publication, not after a problem appears. Both sides then know exactly what they are getting."
+        ]
+      },
+      {
+        "heading": "Questions to ask before you buy or sell a post",
+        "paragraphs": [
+          "Ask how the post will be disclosed to readers and how its links will be qualified. Ask who writes the content, whether the editor can change it, and whether the site publishes sponsored material in your niche at all. Vague answers, or a promise that nobody will ever know, tell you the placement depends on concealment.",
+          "Also judge the audience, not only the metrics. A sponsored post earns its keep through relevant readers, clicks and enquiries, so check that the site covers your topic and looks maintained. If the only value on offer is a secret ranking boost, walk away. That boost is precisely what Google's rules are written to prevent."
+        ],
+        "bullets": [
+          "How will readers be told this content is sponsored?",
+          "Will paid links carry rel sponsored, and can you show an example?",
+          "Who writes and edits the article, and can the editor refuse weak copy?",
+          "Does this site have a real, relevant audience for the topic?"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "a": "It is an article published because a brand paid for it or gave something of value in return. The content can still be helpful, but readers should be told it is sponsored and its paid links should carry rel sponsored.",
+        "q": "What is a sponsored post in simple terms?"
+      },
+      {
+        "a": "No. The link still works for readers and can send referral visits and enquiries. The attribute only tells search engines not to treat the link as an independent editorial endorsement for ranking purposes.",
+        "q": "Does rel sponsored stop a link from sending traffic?"
+      },
+      {
+        "a": "Not always. A guest post is contributed content written for another site's audience, while a sponsored post involves payment or value changing hands. When money is involved, the sponsored label and disclosure should apply.",
+        "q": "Is a guest post the same as a sponsored post?"
+      },
+      {
+        "a": "Yes, when the site is relevant and has real readers. A well placed sponsored article can build awareness, send qualified traffic and support a launch, even though its links should not pass ranking credit.",
+        "q": "Can sponsored posts still help a business?"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Google Search Central: Qualify outbound links",
+        "url": "https://developers.google.com/search/docs/crawling-indexing/qualify-outbound-links"
+      },
+      {
+        "label": "Google Search Central: Spam policies",
+        "url": "https://developers.google.com/search/docs/essentials/spam-policies"
+      },
+      {
+        "label": "Google Search Central: Creating helpful content",
+        "url": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content"
+      }
+    ],
+    "relatedService": {
+      "href": "/guest-posts",
+      "label": "See our guest posts service"
+    }
+  },
+  {
+    "slug": "link-building-for-saas",
+    "image": "/blog/saas-link-building-growth.webp",
+    "imageAlt": "Illustration of a software dashboard with a rising chart connected by link symbols to smaller website windows",
+    "title": "Link Building for SaaS Companies: What Works When Content Alone Stalls",
+    "seoTitle": "Link Building for SaaS: What Works Beyond Content",
+    "metaDescription": "Link building for SaaS that works when content stalls: integrations, comparison pages, original data, partnerships and outreach your buyers actually trust.",
+    "excerpt": "SaaS content often stalls because every competitor publishes the same guides. These link building approaches give other sites a real reason to cite you.",
+    "category": "Link Building",
+    "keyword": "link building for saas",
+    "publishDate": "2026-12-30",
+    "readingMinutes": 6,
+    "intro": [
+      "Link building for SaaS works when your product gives other sites a reason to mention you that a blog post alone cannot. Integrations, templates, calculators, original data from your own user base and honest comparison pages all create natural link targets. Publishing more generic guides into a crowded niche rarely does, because every competitor is doing the same thing with the same headings.",
+      "I see this pattern often. A SaaS team invests in content for a year, traffic plateaus, and the missing piece turns out to be authority rather than more articles. That is where structured [link building](/link-building) earns its place: earning relevant mentions and links that help your best pages compete, while the product itself supplies the reasons to link."
+    ],
+    "keyTakeaways": [
+      "SaaS content stalls when every competitor publishes near identical guides on the same topics.",
+      "Integrations, templates, tools and original data give other sites concrete reasons to link.",
+      "Comparison and alternative pages attract links when they are honest and kept up to date.",
+      "Partnerships with complementary tools often earn the most relevant SaaS links of all.",
+      "Steady, relevant link earning beats bulk placements that have nothing to do with your buyers."
+    ],
+    "sections": [
+      {
+        "heading": "Why SaaS content alone often stalls",
+        "paragraphs": [
+          "Software niches are crowded and well funded. For almost any how to topic, a new entrant faces established tools with large content teams, strong domains and years of accumulated links. Matching their article count does not close the authority gap, and search engines have little reason to favour the newest copy of a familiar guide.",
+          "The stall is not a sign that content is useless. It is a sign that content needs support. Pages that answer real buyer questions still matter, but they compete far better when relevant sites link to your domain and your product pages. Authority is the multiplier that makes the same content work harder.",
+          "There is also a trust question that pure content cannot answer on its own. A buyer choosing software is choosing a supplier they may rely on for years, so they look for signs that other credible sites take the product seriously. Mentions in niche publications, partner pages and community discussions all feed that judgement. Search engines read similar signals when they decide which domain deserves visibility for competitive terms. When those signals are missing, even a well written guide can sit on page three while a thinner page from a better linked rival holds the traffic. Closing that gap is the practical job of link building, and it is why the work should start with relevance rather than volume."
+        ]
+      },
+      {
+        "heading": "Build linkable product assets, not only articles",
+        "paragraphs": [
+          "The strongest SaaS link targets usually come from the product. A free calculator, a template library, a public benchmark drawn from anonymised usage patterns, or a well documented integration gives bloggers and community managers something concrete to reference. People link to things that save their readers time.",
+          "Original observations deserve special mention. If your tool sees how teams actually work, a careful summary of patterns, with honest method notes and no invented figures, can become a citation source in your niche. Journalists and newsletter writers are always looking for credible data they did not have to collect themselves."
+        ],
+        "bullets": [
+          "Free tools and calculators that solve one narrow problem well.",
+          "Templates, checklists and swipe files your buyers genuinely reuse.",
+          "Integration pages that partner sites have a reason to reference.",
+          "Original data summaries with clear methods and honest limits."
+        ]
+      },
+      {
+        "heading": "Comparison and alternative pages that deserve links",
+        "paragraphs": [
+          "Buyers search for alternatives and head to head comparisons before they commit to a subscription, so those pages carry commercial weight. They also attract links from review roundups and community threads when they are fair. A page that admits where a rival is stronger reads as trustworthy; a page that claims victory on every line reads as an advert.",
+          "Keep these pages current. Pricing, features and integrations change, and an outdated comparison quietly erodes trust with readers and with the sites that linked to it. The same maintenance mindset applies in other sectors, as our guide to [link building strategies for ecommerce](/blog/link-building-strategies-for-ecommerce) shows for stores."
+        ]
+      },
+      {
+        "heading": "Partnerships are the most natural SaaS links",
+        "paragraphs": [
+          "Every integration partner, agency partner and complementary tool in your stack is a potential relevant link. Partner directories, joint webinars, shared guides and customer stories all create pages where linking to you is the obvious, helpful thing to do. These links tend to be topical, durable and hard for competitors to copy.",
+          "Start by listing the tools your customers use alongside yours, then look for co-marketing that serves both audiences. A joint template or a shared benchmark gives both sides something worth promoting. That is slower than buying placements, but the relevance is exactly what search engines and buyers both reward."
+        ]
+      },
+      {
+        "heading": "Outreach that respects how SaaS buyers read",
+        "paragraphs": [
+          "Guest articles still work in SaaS when they are written for a specific audience and say something only your team could say. A practitioner piece on a niche publication, drawing on real implementation experience, beats a generic listicle on an unrelated site every time. Editors in software niches can spot filler quickly, and so can their readers.",
+          "Pace matters as well. A steady rhythm of relevant links, month after month, looks like a growing product because it is one. That is the model behind our [managed link building](/managed-link-building): planned outreach, relevant placements and honest reporting, with no promise of guaranteed rankings. Combine it with product assets worth citing and the content you already have starts to move."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "a": "Usually because competitors publish similar guides from stronger domains with more links. The content may be fine, but without authority behind it, search engines keep favouring established sites on the same topics.",
+        "q": "Why does SaaS content stop growing traffic?"
+      },
+      {
+        "a": "Free tools, templates, integration pages, original data summaries and honest comparison pages tend to earn links because other sites can reference them to help their own readers, not as a favour to you.",
+        "q": "What pages earn the most links for a SaaS company?"
+      },
+      {
+        "a": "Yes, when the publication reaches your buyers and the article shares real practitioner insight. Generic listicles on unrelated sites add little, while a strong piece in a niche community can earn traffic and links.",
+        "q": "Are guest posts still useful for SaaS link building?"
+      },
+      {
+        "a": "Expect gradual movement rather than a sudden jump. Relevant links, kept up to date comparison pages and growing brand mentions compound over months, and no honest provider can guarantee specific rankings or dates.",
+        "q": "How quickly should a SaaS team expect results?"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Google Search Central: Creating helpful content",
+        "url": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content"
+      },
+      {
+        "label": "Google Search Central: SEO starter guide",
+        "url": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide"
+      },
+      {
+        "label": "Google Search Central: Spam policies",
+        "url": "https://developers.google.com/search/docs/essentials/spam-policies"
+      },
+      {
+        "label": "Google Search Central: How Search works",
+        "url": "https://developers.google.com/search/docs/fundamentals/how-search-works"
+      }
+    ],
+    "relatedService": {
+      "href": "/managed-link-building",
+      "label": "See our managed link building"
+    }
+  },
+  {
+    "slug": "how-to-check-backlink-quality",
+    "image": "/blog/backlink-quality-checks.webp",
+    "imageAlt": "Magnifying glass inspecting a row of interlocking chain links with one link highlighted in green",
+    "title": "How to Check Backlink Quality: 8 Signals to Run Before You Trust a Link",
+    "seoTitle": "How to Check Backlink Quality: 8 Signals",
+    "metaDescription": "Learn how to check backlink quality with 8 practical signals covering relevance, real traffic, editorial standards, placement, anchors and link attributes.",
+    "excerpt": "A backlink is only worth trusting after a few simple checks. Here are the eight signals I run through before I count any link as a quality link.",
+    "category": "Link Building",
+    "keyword": "how to check backlink quality",
+    "publishDate": "2026-12-31",
+    "readingMinutes": 6,
+    "intro": [
+      "To check backlink quality, look past the headline metric and run eight practical signals: topical relevance, a real audience, editorial standards, a clean outbound link pattern, sensible placement, natural anchor text, the right link attributes, and an indexable page that is likely to stay live. A link that passes most of these checks is usually worth trusting.",
+      "I have spent seven years in SEO, and the pattern is consistent. Weak links are usually easy to spot once you open the page and read it like a visitor, not like a spreadsheet. I use the same checks inside a wider [link audit process](/blog/link-audit-seo) and before any new placement."
+    ],
+    "keyTakeaways": [
+      "Relevance comes first. A link from a closely related topic usually beats a stronger looking link from an unrelated site.",
+      "Check for a real audience and real editorial standards, not just a domain score in a tool.",
+      "Read the page. Placement, surrounding copy and anchor text tell you whether the link belongs there.",
+      "Confirm the link attributes and that the page can be indexed and found by search engines.",
+      "Judge the eight signals together. One weakness may be fine, but a cluster of weaknesses is a warning."
+    ],
+    "sections": [
+      {
+        "heading": "Signals 1 and 2: relevance and a real audience",
+        "paragraphs": [
+          "The first signal is topical relevance. Ask whether the linking page and the wider site genuinely cover subjects close to yours. A home improvement article linking to a guide on kitchen renovation makes sense to a reader. The same link dropped into an unrelated finance roundup looks placed, even if the site itself is well known. Relevance also works at page level, so read the actual article rather than judging the homepage alone.",
+          "The second signal is whether the site has a real audience. Look for signs of normal publishing behaviour: articles written for a clear readership, sensible categories, recent updates, and pages that appear in search results for their own topics. Traffic estimates from tools can support this judgement, but they should never replace it."
+        ]
+      },
+      {
+        "bullets": [
+          "Original articles with a clear audience and a consistent publishing rhythm.",
+          "Selective outbound links that a reader would expect to find on the page.",
+          "No long lists of unrelated commercial links across recent posts."
+        ],
+        "heading": "Signals 3 and 4: editorial standards and outbound links",
+        "paragraphs": [
+          "Next, check editorial standards. Does the site publish useful, original content with a consistent voice? Are author names, dates and contact details handled in a normal way? Thin articles written only to host links, copied content, and pages stuffed with unrelated commercial anchors all point the other way.",
+          "Then look at the outbound link pattern. Open a few recent articles and see where they link. A healthy site links out selectively to relevant sources. A risky site links to casinos, loans, essay services and dozens of unrelated businesses in the same week. That pattern is a key clue in [how to spot a private blog network](/blog/how-to-spot-a-pbn)."
+        ]
+      },
+      {
+        "heading": "Signals 5 and 6: placement and anchor text",
+        "paragraphs": [
+          "Placement is the fifth signal. A link inside the main body copy, surrounded by relevant sentences, carries more weight with readers and looks far more natural than a link hidden in a footer, a sidebar blogroll, or a long list at the bottom of the page.",
+          "Anchor text is the sixth signal. Natural anchors describe the destination in plain language, use a brand name, or form part of a normal sentence. Repeated exact match anchors across many sites look engineered, and anchors that promise more than the landing page delivers are poor practice for readers."
+        ]
+      },
+      {
+        "heading": "Signals 7 and 8: link attributes and indexability",
+        "paragraphs": [
+          "The seventh signal is the link attribute. A standard editorial link has no special attribute, while paid or sponsored placements should be qualified in line with Google guidance, and user generated links are handled differently again. There is nothing automatically wrong with a qualified link, but you should know what you are getting before you pay for it.",
+          "The eighth signal is whether the page can be indexed and is likely to stay live. Check that the article URL loads properly, is not blocked from indexing, and sits within the normal structure of the site rather than on an orphan page nobody can reach. A stable publishing history matters too, because deleted posts and changed URLs waste spend."
+        ]
+      },
+      {
+        "bullets": [
+          "Pass: relevant, read by real people, clean outbound pattern, natural placement and anchor.",
+          "Pause: one or two weaknesses that the publisher can explain or fix before publication.",
+          "Walk away: off topic, thin content, spammy outbound links or unclear attributes."
+        ],
+        "heading": "Putting the eight signals together",
+        "paragraphs": [
+          "No single signal decides quality on its own. I score a link in my head across all eight, then look for clusters. A relevant site with real readers, clean outbound links and sensible placement will usually pass even if its headline metrics are modest. A site that is off topic, thin on content, heavy with commercial outbound links and vague about attributes will usually fail, even if a tool paints it green.",
+          "Keep a short record of what you checked for each placement, including the page URL, the anchor used and the date you verified it live. If you would rather start from a vetted list than check every site from scratch, you can [browse publisher websites](/websites) and still run these eight signals on the shortlist before you commit."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "a": "Open the linking page and read it. Check that the topic is relevant, the content looks genuinely useful, the link sits naturally in the copy, and the anchor text reads like normal language. Then confirm the page is indexable and glance at recent posts to see whether outbound links look selective or spammy.",
+        "q": "What is the quickest way to check backlink quality?"
+      },
+      {
+        "a": "No. Domain scores are third party estimates, not a Google metric, and they say nothing about relevance, placement or editorial standards on the actual page. Use a score as one input alongside the eight signals, never as the whole decision.",
+        "q": "Is a high domain score enough on its own?"
+      },
+      {
+        "a": "Not at all. A qualified link on a relevant site with real readers can still send referral traffic and support brand visibility. The key point is honesty: you should know which attribute will be used before you agree to the placement, and the price should reflect it.",
+        "q": "Are nofollow or sponsored links always low quality?"
+      },
+      {
+        "a": "A light check every few months is sensible for your most important placements. Confirm the page is still live, the link and anchor are unchanged, and the site has not drifted into spammy outbound linking. Sites change hands and standards slip, so quality is not a one time judgement.",
+        "q": "How often should I recheck links I already have?"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Google Search Central: Spam policies for Google web search",
+        "url": "https://developers.google.com/search/docs/essentials/spam-policies"
+      },
+      {
+        "label": "Google Search Central: Qualify outbound links",
+        "url": "https://developers.google.com/search/docs/crawling-indexing/qualify-outbound-links"
+      },
+      {
+        "label": "Google Search Central: Creating helpful, reliable, people-first content",
+        "url": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content"
+      },
+      {
+        "label": "Google Search Central: SEO starter guide",
+        "url": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide"
+      }
+    ],
+    "relatedService": {
+      "href": "/websites",
+      "label": "Browse publisher websites"
+    }
   }
 ];
 
