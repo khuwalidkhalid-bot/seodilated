@@ -62,7 +62,7 @@ export default function ServiceDetailsSection() {
                     className="learn-more"
                     style={{ marginTop: 0 }}
                   >
-                    Learn more →
+                    {s.title} service details →
                   </Link>
                 </div>
               </div>
