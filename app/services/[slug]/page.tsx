@@ -41,7 +41,7 @@ function renderRichText(text: string): React.ReactNode {
 const SERVICE_SEO_TITLES: Record<string, string> = {
   seo: "SEO Services",
   "advance-seo": "Advance SEO Services (AEO & GEO)",
-  aeo: "AEO Services (Answer Engine Optimization)",
+  aeo: "Standalone Answer Engine Optimization Service: Scope & Process",
   geo: "GEO Services (Generative Engine Optimization)",
   "social-media-marketing": "Social Media Marketing Services",
   "complete-ecommerce-management": "Complete Ecommerce Management Services",
