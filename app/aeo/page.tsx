@@ -9,7 +9,7 @@ import {
 } from "@/lib/seo";
 
 export const metadata: Metadata = pageMetadata({
-  title: "AEO Services: Answer Engine Optimization",
+  title: "AEO Services: Get Cited by ChatGPT & AI Overviews",
   description:
     "AEO services from SEODilated: structured answers, entity clarity and brand mentions that help ChatGPT and AI Overviews surface and cite your business.",
   path: "/aeo",
