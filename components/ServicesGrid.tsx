@@ -79,7 +79,7 @@ export default function ServicesGrid({ limit }: { limit?: number }) {
               <>
                 <br />
                 <Link href={`/services/${slug}`} className="learn-more">
-                  Learn more →
+                  {s.title} service details →
                 </Link>
               </>
             )}
