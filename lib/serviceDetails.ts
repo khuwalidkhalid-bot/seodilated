@@ -226,7 +226,7 @@ export const serviceDetails: ServiceDetail[] = [
     summary:
       "Already have SEO running, with us or with someone else? AEO adds the answer layer on its own: your content structured so AI Overviews, ChatGPT, Gemini and voice assistants can quote your business accurately, with your AI answer presence tracked and reported.",
     metaDescription:
-      "AEO services from SEODilated: answer engine optimization that structures your content so ChatGPT and AI Overviews surface and cite your business.",
+      "Standalone AEO service detail: scope, process and deliverables for structuring your content so answer engines quote your business, alongside your existing SEO.",
     intro: [
       "Plenty of sites have [their SEO handled](/services/seo), by an in-house team, another agency, or a project that is already running, and still have a gap: when a buyer asks an AI assistant instead of reading ten blue links, the business [never appears in the answer](/blog/how-to-appear-in-chatgpt-answers). That gap is exactly what AEO closes, and it does not require you to move your whole SEO programme to get it.",
       "This standalone service audits how answer engines currently treat your brand, restructures your key content so it can be quoted, and tracks your presence in AI answers over time. It runs cleanly alongside an existing SEO setup, and we are happy to coordinate with whoever runs yours.",
