@@ -1970,10 +1970,11 @@ export const blogPosts: BlogPost[] = [
     "category": "Ecommerce SEO",
     "keyword": "ecommerce seo tips",
     "publishDate": "2026-12-01",
+    "updatedDate": "2026-12-22",
     "readingMinutes": 7,
     "intro": [
       "Product pages rank when they are clear, crawlable and genuinely useful to the buyer. The ten fixes in this guide cover the work I check first on any store: product titles that name the item plainly, unique descriptions written for real customers, crawlable links from category pages, [internal links](/blog/internal-linking-strategy) that point to the products that matter, images that load fast with honest alt text, and review and stock information that stays accurate. None of these is a trick, and none works alone, but together they give Google a store it can understand and trust.",
-      "Over seven years of SEO work I have seen the same pattern again and again. A store owner spends on ads and new design while the product pages underneath carry thin copy, broken links and duplicate titles. The fixes below cost little and most can be done by the store team in a few weeks. Start with the pages that already earn sales or sit close to page one, then work through the rest in order of revenue."
+      "Over seven years of SEO work I have seen the same pattern again and again. A store owner spends on ads and new design while the product pages underneath carry thin copy, broken links and duplicate titles. The fixes below cost little and most can be done by the store team in a few weeks. Start with the pages that already earn sales or sit close to page one, then work through the rest in order of revenue. If you would rather hand the whole store to one team, our [complete ecommerce management service](/services/complete-ecommerce-management) covers SEO, content, links and day to day management together."
     ],
     "keyTakeaways": [
       "Product pages rank when titles, descriptions and links are written for real buyers, not copied from a supplier feed.",
@@ -1986,8 +1987,8 @@ export const blogPosts: BlogPost[] = [
       {
         "heading": "Write product titles and descriptions for buyers first",
         "paragraphs": [
-          "A product title should name the item the way a customer would search for it, with the brand, model and one defining feature, and nothing more. Titles stuffed with extra keywords read badly and rarely help, because Google already understands the page from the title, headings and surrounding text. Keep the format consistent across the store so buyers can scan a category page quickly and compare products without guessing what each one is.",
-          "Descriptions need the same honesty. Write a short paragraph that explains what the product does, who it suits and what is included in the box, then add the specifications buyers actually check, such as size, material, compatibility and warranty. Copying the supplier description word for word leaves your page identical to dozens of other stores, which gives Google no reason to prefer yours. [Unique copy](/services/content-writing) takes time, so start with best sellers and work down the list."
+          "A product title should name the item the way a customer would search for it, with the brand, model and one defining feature, and nothing more. Titles stuffed with extra keywords read badly and rarely help, because Google already understands the page from the title, headings and surrounding text. Keep the format consistent across the store so buyers can scan a category page quickly and compare products without guessing what each one is. Our [keyword research checklist](/blog/keyword-research-checklist) helps you choose the terms buyers actually use before you rewrite any titles.",
+          "Descriptions need the same honesty. Write a short paragraph that explains what the product does, who it suits and what is included in the box, then add the specifications buyers actually check, such as size, material, compatibility and warranty. Copying the supplier description word for word leaves your page identical to dozens of other stores, which gives Google no reason to prefer yours. [Unique copy](/services/content-writing) takes time, so start with best sellers and work down the list. [Ahrefs' ecommerce SEO guide](https://ahrefs.com/blog/ecommerce-seo/) makes the same point: unique product and category descriptions help both visitors and search engines understand the page."
         ],
         "bullets": [
           "Name the brand, model and key feature in every title.",
@@ -1999,7 +2000,7 @@ export const blogPosts: BlogPost[] = [
       {
         "heading": "Make every product page crawlable and reachable",
         "paragraphs": [
-          "A product page can only rank if Google can find it, crawl it and index it. That sounds obvious, yet I regularly find stores where new products are linked only from a search results page or a JavaScript widget, which means crawlers may never reach them. Every product should sit no more than three clicks from the homepage, reached through normal category links that appear in the page HTML. Check the path yourself by clicking from the homepage, not by trusting the sitemap alone.",
+          "A product page can only rank if Google can find it, crawl it and index it. That sounds obvious, yet I regularly find stores where new products are linked only from a search results page or a JavaScript widget, which means crawlers may never reach them. Every product should sit no more than three clicks from the homepage, reached through [normal category links](https://developers.google.com/search/docs/specialty/ecommerce/help-google-understand-your-ecommerce-site-structure) that appear in the page HTML. Google's ecommerce structure guidance is explicit here: link from menus to category pages, from category pages to sub-category pages, and from there to all product pages. Check the path yourself by clicking from the homepage, not by trusting the sitemap alone.",
           "Search Console shows which product URLs are indexed and which are excluded, and that report is the first place I look on a new store. Common causes of missing pages include accidental noindex tags left from staging, products hidden behind login walls, and URLs that change every time a filter is applied. Fix the cause rather than resubmitting the same URL. Once the path is clean, most products appear in the index within days, though ranking takes longer."
         ]
       },
@@ -2019,7 +2020,7 @@ export const blogPosts: BlogPost[] = [
       {
         "heading": "Fix faceted navigation and duplicate pages",
         "paragraphs": [
-          "Filters for size, colour, price and brand are useful for shoppers, but each combination can create a new URL that Google may crawl and index. A store with a few hundred products can end up with thousands of near identical pages, which dilutes ranking signals and wastes crawl budget on pages nobody searches for. Decide which filtered views deserve to exist, such as a popular brand or colour, and prevent the rest from being crawled or indexed.",
+          "Filters for size, colour, price and brand are useful for shoppers, but each combination can create a new URL that Google may crawl and index. A store with a few hundred products can end up with thousands of near identical pages, which dilutes ranking signals and wastes crawl budget on pages nobody searches for. Decide which filtered views deserve to exist, such as a popular brand or colour, and [prevent the rest from being crawled or indexed](https://developers.google.com/crawling/docs/faceted-navigation). Google's faceted navigation guidance recommends preventing crawling of filtered URLs you do not need in search, while keeping individual product pages and the unfiltered listing crawlable.",
           "Canonical tags help, but they are a hint rather than a command, so they work best alongside clean internal linking that points at the main version of each page. Keep one URL per product, avoid session parameters in links, and check that the same product does not appear under two different category paths with different URLs. When duplicates already exist, choose the strongest version, redirect the rest and update every internal link."
         ]
       },
@@ -2027,8 +2028,11 @@ export const blogPosts: BlogPost[] = [
         "heading": "Speed, images and reviews that support the sale",
         "paragraphs": [
           "Product images sell the item, but large uncompressed files slow the page and frustrate shoppers on mobile connections. Compress images before upload, serve them at the size the page actually displays, and use a modern format where your platform supports it. Add honest alt text, which helps accessibility and gives search engines a clearer picture of the page. A page that loads quickly keeps shoppers on it, and that behaviour supports rankings over time.",
-          "Reviews and stock information deserve the same care. Display genuine customer reviews near the product, answer the common questions buyers ask, and keep stock status accurate so nobody reaches checkout only to find the item unavailable. Structured data for products can help search engines understand price, availability and review details, but it only works when the visible page shows the same facts. Add it once the page content is right, not as a substitute for it."
-        ]
+          "Reviews and stock information deserve the same care. Display genuine customer reviews near the product, answer the common questions buyers ask, and keep stock status accurate so nobody reaches checkout only to find the item unavailable. [Structured data for products](https://developers.google.com/search/docs/appearance/structured-data/product) can help search engines understand price, availability and review details, and Google notes it can surface those details in richer search results, but it only works when the visible page shows the same facts. Add it once the page content is right, not as a substitute for it."
+        ],
+        "image": "/blog/ecommerce-product-page-example-mock.webp",
+        "imageAlt": "Rendered product page example showing a crawlable category breadcrumb, clear product title, unique description, accurate price and stock status, genuine reviews and a fast compressed product image",
+        "imageCaption": "Illustration: a rendered product-page mock-up showing the fixes in this guide, not a screenshot of a real store."
       }
     ],
     "faqs": [
@@ -2065,6 +2069,22 @@ export const blogPosts: BlogPost[] = [
       {
         "label": "Google Search Central: Core Web Vitals",
         "url": "https://developers.google.com/search/docs/appearance/core-web-vitals"
+      },
+      {
+        "label": "Google Search Central: Help Google understand your ecommerce website structure",
+        "url": "https://developers.google.com/search/docs/specialty/ecommerce/help-google-understand-your-ecommerce-site-structure"
+      },
+      {
+        "label": "Google Search Central: Managing crawling of faceted navigation URLs",
+        "url": "https://developers.google.com/crawling/docs/faceted-navigation"
+      },
+      {
+        "label": "Google Search Central: Introduction to Product structured data",
+        "url": "https://developers.google.com/search/docs/appearance/structured-data/product"
+      },
+      {
+        "label": "Ahrefs: Ecommerce SEO, a beginner's guide",
+        "url": "https://ahrefs.com/blog/ecommerce-seo/"
       }
     ],
     "relatedService": {
