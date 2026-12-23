@@ -32,6 +32,7 @@ export const SERVICE_NAMES = [
   "Content Writing",
   "Performance Optimization",
   "Guest Posting",
+  "Niche Edits",
   "Link Building",
 ];
 
