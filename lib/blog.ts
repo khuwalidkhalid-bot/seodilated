@@ -2103,6 +2103,7 @@ export const blogPosts: BlogPost[] = [
     "category": "SEO",
     "keyword": "keyword research checklist",
     "publishDate": "2026-12-02",
+    "updatedDate": "2026-12-23",
     "readingMinutes": 7,
     "intro": [
       "Good keyword research answers one question: which search terms are worth your time. The checklist in this guide starts with seed terms taken from real customers, expands them with related searches and questions, checks the intent behind each term, and ends with a shortlist mapped to specific pages. Terms that match your service, match what the searcher wants and sit within reach of your site are the ones to target. Everything else goes on a list for later, or gets dropped.",
@@ -2119,7 +2120,7 @@ export const blogPosts: BlogPost[] = [
       {
         "heading": "Start with seed terms from real customers",
         "paragraphs": [
-          "Seed terms are the starting words and phrases your customers actually use, and the best source is your own business. Read enquiry emails, support tickets and sales call notes, and write down the exact words customers use to describe their problem. A plumber hears blocked drain at midnight, while a tool might suggest drainage solutions, and the customer wording is usually closer to what people type into Google.",
+          "Seed terms are the starting words and phrases your customers actually use, and the best source is your own business. Read enquiry emails, support tickets and sales call notes, and write down the exact words customers use to describe their problem. A plumber hears blocked drain at midnight, while a tool might suggest drainage solutions, and the customer wording is usually closer to what people type into Google. [Ahrefs' keyword research guide](https://ahrefs.com/blog/how-to-choose-keywords-for-seo/) starts the same way, with seed keywords taken from what customers would type to find what you offer.",
           "Add the terms from your [service pages](/services/seo) and your own knowledge of the niche, then keep the list short, around twenty to thirty seeds for a small site. A long seed list creates noise, while a short list keeps the research focused on terms connected to work you actually do. Every seed should relate to a service you offer or a problem you solve, because a term with no matching page is a term you cannot target properly."
         ],
         "bullets": [
@@ -2139,7 +2140,7 @@ export const blogPosts: BlogPost[] = [
       {
         "heading": "Check search intent before you commit",
         "paragraphs": [
-          "Search intent is what the searcher wants to achieve, and it decides whether your page can rank at all. Search the term and read the top results: if they are guides, the searcher wants to learn; if they are product or service pages, the searcher wants to buy or hire. A service page will struggle against a results page full of guides, and a guide will struggle against a results page full of shops, so match your page type to the intent you see.",
+          "Search intent is what the searcher wants to achieve, and it decides whether your page can rank at all. Search the term and read the top results: if they are guides, the searcher wants to learn; if they are product or service pages, the searcher wants to buy or hire. A service page will struggle against a results page full of guides, and a guide will struggle against a results page full of shops, so match your page type to the intent you see. That fits [Google's guidance on helpful, people-first content](https://developers.google.com/search/docs/fundamentals/creating-helpful-content), which asks whether the page genuinely helps the person searching rather than existing only to attract search traffic.",
           "Look closely at the format too. Short answers, lists, comparisons and local results each signal a different expectation, and your page should meet the one in front of you. If the intent is unclear or mixed, note the term and move on rather than forcing a page into the wrong shape. I would rather drop a term than publish a page that fights the results page it needs to join."
         ],
         "bullets": [
@@ -2153,13 +2154,13 @@ export const blogPosts: BlogPost[] = [
         "heading": "Judge difficulty honestly",
         "paragraphs": [
           "Difficulty is not a number in a tool, it is a judgement about the pages you must beat. Open the top results and ask whether they are strong: established sites with deep content, many quality links and clear expertise. A new or small site can outrank weak pages, thin directory listings and outdated posts, but it will rarely outrank a detailed guide from a trusted brand on the first attempt. Be honest about where your site stands today.",
-          "Use the tool difficulty score only as a rough filter, then confirm it by reading the results yourself. I sort terms into three groups: terms I can target now, terms to target after [building more content and links](/blog/how-to-build-backlinks), and terms to leave alone for now. This keeps the plan realistic and stops the team writing pages that never had a chance. Review the groups every few months, because a term that was too hard can become reachable as your site grows."
+          "Use the [tool difficulty score](https://ahrefs.com/blog/how-to-choose-keywords-for-seo/) only as a rough filter, since Ahrefs itself treats difficulty as one check alongside intent and business potential, then confirm it by reading the results yourself. I sort terms into three groups: terms I can target now, terms to target after [building more content and links](/blog/how-to-build-backlinks), and terms to leave alone for now. This keeps the plan realistic and stops the team writing pages that never had a chance. Review the groups every few months, because a term that was too hard can become reachable as your site grows."
         ]
       },
       {
         "heading": "Build a shortlist and map terms to pages",
         "paragraphs": [
-          "A shortlist is a small set of terms you will actually target, usually one primary term per page plus a handful of close variations that the same page can cover. Choose terms that combine a clear service match, the right intent and a difficulty your site can handle, and write the mapping down in a simple sheet: term, page, intent, and the reason you chose it. This document becomes the plan for writing, and it stops two pages competing for the same term.",
+          "A shortlist is a small set of terms you will actually target, usually one primary term per page plus a handful of close variations that the same page can cover. Choose terms that combine a clear service match, the right intent and a difficulty your site can handle, and write the mapping down in a simple sheet: term, page, intent, and the reason you chose it. This document becomes the plan for writing, and it stops two pages competing for the same term. Once the mapping is set, our [internal linking strategy guide](/blog/internal-linking-strategy) shows how to link those pages together so the structure supports each target term.",
           "Keep the rest of the research rather than deleting it. Terms that are too hard today may fit in six months, and terms with the wrong intent may fit a different page type later. Revisit the list each quarter, check whether the results pages have changed, and promote terms when your site is stronger. Research is not a one off task, it is a record that grows with the business."
         ]
       }
@@ -2175,7 +2176,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         "q": "How often should I redo keyword research?",
-        "a": "Review your list each quarter and redo the full process when you add a service, enter a new market or notice traffic falling. Search results change as competitors publish and Google updates how it answers, so a term that fitted last year may need a different page today."
+        "a": "Review your list each quarter and redo the full process when you add a service, enter a new market or notice traffic falling. Search results change as competitors publish and Google updates [how Search works](https://developers.google.com/search/docs/fundamentals/how-search-works), so a term that fitted last year may need a different page today."
       },
       {
         "q": "Should I target low volume keywords?",
@@ -2198,6 +2199,10 @@ export const blogPosts: BlogPost[] = [
       {
         "label": "Google Search Central: How to make your links crawlable",
         "url": "https://developers.google.com/search/docs/crawling-indexing/links-crawlable"
+      },
+      {
+        "label": "Ahrefs: How to Find and Choose the Right Keywords for SEO",
+        "url": "https://ahrefs.com/blog/how-to-choose-keywords-for-seo/"
       }
     ],
     "relatedService": {
