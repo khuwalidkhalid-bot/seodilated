@@ -74,6 +74,9 @@ export default function Footer() {
                 <Link href="/guest-posts">Guest Posts</Link>
               </li>
               <li>
+                <Link href="/niche-edits">Niche Edits</Link>
+              </li>
+              <li>
                 <Link href="/aeo">AEO</Link>
               </li>
               {serviceDetails

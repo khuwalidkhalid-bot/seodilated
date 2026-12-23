@@ -1185,7 +1185,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Niche edits vs guest posts",
         "paragraphs": [
           "Neither format wins outright. A guest post gives you a new article, control over the context, and a fresh referring domain, but it costs more and takes weeks. A niche edit is faster and usually cheaper, and it places your link inside a page with history, but you control far less of the text around it. The choice depends on what your site needs next.",
-          "If your site is new, or the page you want to rank has thin content and no links yet, [guest posts build the base](/blog/guest-posts-vs-niche-edits). If you already have solid pages sitting just outside the positions you want, niche edits are often the smarter spend. Most mature campaigns end up using both: guest posts to widen the base, niche edits to push the specific pages that are close. That mix is how our [link building service](/link-building) plans placements."
+          "If your site is new, or the page you want to rank has thin content and no links yet, [guest posts build the base](/blog/guest-posts-vs-niche-edits). If you already have solid pages sitting just outside the positions you want, niche edits are often the smarter spend. Most mature campaigns end up using both: guest posts to widen the base, niche edits to push the specific pages that are close. That mix is how our [link building service](/link-building) plans placements, and insertions on their own are covered by our [niche edits service](/niche-edits)."
         ]
       }
     ],

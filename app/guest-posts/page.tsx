@@ -158,7 +158,7 @@ export default function GuestPostsPage() {
           <div className="section-head">
             <span className="eyebrow">Why Guest Posts Work</span>
             <h2>One placement, four kinds of value.</h2>
-            <p>A well-placed <Link href="/blog/what-is-a-guest-post">guest post</Link> is not just a link. It is authority, audience and brand trust arriving in a single placement.</p>
+            <p>A well-placed <Link href="/blog/what-is-a-guest-post">guest post</Link> is not just a link. It is authority, audience and brand trust arriving in a single placement. For links inside existing articles instead, see our <Link href="/niche-edits">niche edits service</Link>.</p>
           </div>
           <div className="grid grid-2">
             {benefits.map((b) => (

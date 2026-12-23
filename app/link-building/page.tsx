@@ -172,7 +172,7 @@ export default function LinkBuildingPage() {
           <div className="section-head">
             <span className="eyebrow">Link Types</span>
             <h2>Three ways we build your links.</h2>
-            <p>Most campaigns mix <Link href="/guest-posts">guest posts</Link> and <Link href="/blog/what-are-niche-edits">niche edits</Link>. If you want it fully handled, the <Link href="/managed-link-building">managed service</Link> runs the whole program for you.</p>
+            <p>Most campaigns mix <Link href="/guest-posts">guest posts</Link> and <Link href="/niche-edits">niche edits</Link> (our guide explains <Link href="/blog/what-are-niche-edits">what niche edits are</Link>). If you want it fully handled, the <Link href="/managed-link-building">managed service</Link> runs the whole program for you.</p>
           </div>
           <div className="grid grid-3">
             {types.map((t) => (
