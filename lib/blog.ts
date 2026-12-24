@@ -2457,10 +2457,11 @@ export const blogPosts: BlogPost[] = [
     "category": "Link Building",
     "keyword": "link audit seo",
     "publishDate": "2026-12-05",
+    "updatedDate": "2026-12-24",
     "readingMinutes": 7,
     "intro": [
-      "A link audit is a structured review of the websites linking to yours, done so you can see which links help your rankings, which are harmless noise, and which few genuinely deserve action. Most site owners never do one until something goes wrong: a ranking drop, a manual action, or a frightening score from a backlink tool. By then they are working under pressure, which is the worst time to judge hundreds of links.",
-      "I run link audits for clients as routine maintenance, and the process below is the one I use. It takes an export, some grouping, and honest judgement page by page. The goal is not a perfect profile. No real website has one. The goal is to know what you have, to remove or disavow only what truly needs it, and to stop worrying about the rest."
+      "A link audit is a structured review of the websites linking to yours, done so you can see which links help your rankings, which are harmless noise, and which few genuinely deserve action. Most site owners never do one until something goes wrong: a ranking drop, a [manual action](https://support.google.com/webmasters/answer/2604824), or a frightening score from a backlink tool. By then they are working under pressure, which is the worst time to judge hundreds of links.",
+      "I run link audits for clients as routine maintenance inside our [SEO service](/services/seo), and the process below is the one I use. It takes an export, some grouping, and honest judgement page by page. The goal is not a perfect profile. No real website has one. The goal is to know what you have, to remove or disavow only what truly needs it, and to stop worrying about the rest."
     ],
     "keyTakeaways": [
       "A link audit reviews your whole backlink profile in groups, not link by link.",
@@ -2500,8 +2501,8 @@ export const blogPosts: BlogPost[] = [
       {
         "heading": "What to do with the links you flag",
         "paragraphs": [
-          "Most flagged links need no action at all. Scraper sites, weak directories and old blog comments are the normal mess that collects around any website, and Google is built to ignore them. Deleting or disavowing at random can remove links that were doing no harm, and it burns time you could spend building links that actually help.",
-          "For the small group that genuinely worries you, try removal first. Contact the site owner and ask for the link to be removed, and keep a note of what you asked and when. That record matters if you ever need to show Google you tried. Only consider a disavow file when there is a manual action, or a clear scheme of links you bought or built that cannot be removed. Keep the file narrow and precise, listing domains rather than single URLs where the whole domain is the problem."
+          "Most flagged links need no action at all. Scraper sites, weak directories and old blog comments are the normal mess that collects around any website, and [Google is built to ignore them](https://ahrefs.com/blog/toxic-backlinks/). Deleting or disavowing at random can remove links that were doing no harm, and it burns time you could spend building links that actually help.",
+          "For the small group that genuinely worries you, try removal first. Contact the site owner and ask for the link to be removed, and keep a note of what you asked and when. That record matters if you ever need to show Google you tried. Only consider a [disavow file](https://support.google.com/webmasters/answer/9044175) when there is a manual action, or a clear scheme of links you bought or built that cannot be removed, the pattern [Google's spam policies](https://developers.google.com/search/docs/essentials/spam-policies) treat as link spam. Keep the file narrow and precise, listing domains rather than single URLs where the whole domain is the problem."
         ]
       },
       {
@@ -2552,6 +2553,14 @@ export const blogPosts: BlogPost[] = [
       {
         "label": "Google Search Central: Qualify your outbound links to Google",
         "url": "https://developers.google.com/search/docs/crawling-indexing/qualify-outbound-links"
+      },
+      {
+        "label": "Google Search: Manual Actions report",
+        "url": "https://support.google.com/webmasters/answer/2604824"
+      },
+      {
+        "label": "Ahrefs: Toxic backlinks",
+        "url": "https://ahrefs.com/blog/toxic-backlinks/"
       }
     ],
     "relatedService": {
