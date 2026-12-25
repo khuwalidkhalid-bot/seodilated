@@ -2690,6 +2690,7 @@ export const blogPosts: BlogPost[] = [
     "category": "Link Building",
     "keyword": "what is anchor text",
     "publishDate": "2026-12-07",
+    "updatedDate": "2026-12-25",
     "readingMinutes": 6,
     "intro": [
       "Anchor text is the clickable words in a hyperlink: the blue underlined phrase you click to move from one page to another. It matters for two reasons. First, it tells the reader what they will find if they click, so it is a small promise about the page on the other side. Second, it gives search engines a clue about what the linked page is about, because the words people use to link to a page often describe it accurately.",
@@ -2713,8 +2714,8 @@ export const blogPosts: BlogPost[] = [
       {
         "heading": "The main types of anchor text",
         "paragraphs": [
-          "Branded anchors use a business or site name, such as SEODilated. Generic anchors use phrases like click here, read more, or this guide. Naked URLs use the raw address itself, such as www.example.com. Exact match anchors repeat the keyword the linked page targets, and partial match anchors include the keyword inside a longer phrase, such as a practical guide to link audits.",
-          "None of these types is good or bad on its own. A natural link profile contains all of them, because real people link in different ways. The problem starts when one type dominates, especially exact match. If fifty sites all link to your page with the same commercial phrase, that pattern suggests [the links were arranged, not earned](/blog/what-is-a-toxic-backlink), and Google's spam policies treat that kind of manipulation seriously."
+          "Branded anchors use a business or site name, such as SEODilated. Generic anchors use phrases like click here, read more, or this guide. Naked URLs use the raw address itself, such as www.example.com. Exact match anchors repeat the keyword the linked page targets, and partial match anchors include the keyword inside a longer phrase, such as a practical guide to link audits. [Ahrefs' anchor text glossary](https://ahrefs.com/seo/glossary/anchor-text) classifies the same core types: exact match, partial match, branded, generic and naked URL.",
+          "None of these types is good or bad on its own. A natural link profile contains all of them, because real people link in different ways. The problem starts when one type dominates, especially exact match. If fifty sites all link to your page with the same commercial phrase, that pattern suggests [the links were arranged, not earned](/blog/what-is-a-toxic-backlink), and [Google's spam policies](https://developers.google.com/search/docs/essentials/spam-policies) treat that kind of manipulation seriously."
         ],
         "bullets": [
           "Branded: the business or site name.",
@@ -2727,7 +2728,7 @@ export const blogPosts: BlogPost[] = [
       {
         "heading": "How Google reads anchor text",
         "paragraphs": [
-          "Google uses anchor text as one signal about the linked page, alongside the content of the page itself, the links pointing at it, and many other factors. A relevant anchor helps Google understand what a page covers, especially when the linking page is itself relevant to the topic. But anchor text is a supporting signal, not a ranking switch, and it cannot rescue a page whose content does not deserve to rank.",
+          "Google uses anchor text as one signal about the linked page, alongside the content of the page itself, the links pointing at it, and many other factors. A relevant anchor helps Google understand what a page covers, especially when the linking page is itself relevant to the topic. But anchor text is a supporting signal, not a ranking switch, and it cannot rescue a page whose content does not deserve to rank. [Google's link best practices](https://developers.google.com/search/docs/crawling-indexing/links-crawlable) ask for anchor text that is descriptive, reasonably concise and relevant to both the page it sits on and the page it links to. Anchor text is also separate from link attributes, which our [dofollow vs nofollow guide](/blog/dofollow-vs-nofollow-links) explains.",
           "That is why over optimising anchors backfires. Years ago, repeating a keyword in every anchor was a common tactic, and it worked until Google learned to recognise the pattern. Today, a profile full of identical commercial anchors is a red flag, while a varied profile built from real mentions looks like what it is: a site people link to because it is useful."
         ]
       },
@@ -2741,8 +2742,8 @@ export const blogPosts: BlogPost[] = [
       {
         "heading": "Common anchor text mistakes to avoid",
         "paragraphs": [
-          "The most common mistake is repeating the same money keyword across every link you build or buy. It is easy to do, because it feels logical: if the page targets a phrase, surely every link should use it. In practice, that is the fastest way to make a link profile look manufactured, and it is one of the first things an auditor checks. Our link audit guide shows how to spot this pattern in your own profile.",
-          "Other mistakes are smaller but still worth fixing. Click here on its own tells the reader nothing, so pair it with a description or replace it. Long anchors that swallow a whole sentence are hard to read and harder to trust. And anchors that promise one thing and deliver another, such as linking free guide to a signup form, break trust with the reader. Write anchors the way you would want them written if you were the reader, and the rankings will take care of themselves more often than not.",
+          "The most common mistake is repeating the same money keyword across every link you build or buy. It is easy to do, because it feels logical: if the page targets a phrase, surely every link should use it. In practice, that is the fastest way to make a link profile look manufactured, and it is one of the first things an auditor checks. Our link audit guide shows how to spot this pattern in your own profile. It is also why our [link building service](/link-building) does not repeat one commercial anchor across placements.",
+          "Other mistakes are smaller but still worth fixing. Click here on its own tells the reader nothing, so pair it with a description or replace it. Google names click here and read more as too generic in its [link best practices](https://developers.google.com/search/docs/crawling-indexing/links-crawlable). Long anchors that swallow a whole sentence are hard to read and harder to trust. And anchors that promise one thing and deliver another, such as linking free guide to a signup form, break trust with the reader. Write anchors the way you would want them written if you were the reader, and the rankings will take care of themselves more often than not.",
           "Dutch readers often ask wat is een anchor tekst, and the answer is the same in any language: the clickable words that describe where a link leads. That is why anchor review belongs in every seo audit checklist, and why it also matters for aeo services, because AI answer systems read link context when they decide which pages to cite. Clear, honest anchors help readers, search engines and AI systems understand your pages in the same way."
         ],
         "bullets": [
@@ -2787,6 +2788,10 @@ export const blogPosts: BlogPost[] = [
       {
         "label": "Google Search Central: SEO starter guide",
         "url": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide"
+      },
+      {
+        "label": "Ahrefs: What is anchor text?",
+        "url": "https://ahrefs.com/seo/glossary/anchor-text"
       }
     ],
     "relatedService": {
