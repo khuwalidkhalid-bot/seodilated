@@ -2810,10 +2810,11 @@ export const blogPosts: BlogPost[] = [
     "category": "Link Building",
     "keyword": "broken link building",
     "publishDate": "2026-12-08",
+    "updatedDate": "2026-12-26",
     "readingMinutes": 7,
     "intro": [
       "[Broken link building](/link-building) is a simple idea: find a link on someone else's website that no longer works, then offer your page as a replacement. The site owner gets a dead link fixed, their readers stop hitting an error page, and you earn a link from a relevant page. Everyone gains something, which is why this tactic has lasted while so many link building tricks have not.",
-      "It works best when you already have a genuinely useful page to offer. If your page is a thin rewrite of the dead one, the site owner has no reason to accept, and you will burn a contact for nothing. This guide walks through the full process: finding broken links worth replacing, checking the fit, and [writing a pitch that gets a yes](/blog/guest-post-outreach-email-template)."
+      "It works best when you already have a genuinely useful page to offer, the kind of [helpful, people-first content](https://developers.google.com/search/docs/fundamentals/creating-helpful-content) Google asks sites to publish. If your page is a thin rewrite of the dead one, the site owner has no reason to accept, and you will burn a contact for nothing. This guide walks through the full process: finding broken links worth replacing, checking the fit, and [writing a pitch that gets a yes](/blog/guest-post-outreach-email-template)."
     ],
     "keyTakeaways": [
       "Broken link building replaces a dead link with your working page.",
@@ -2827,13 +2828,13 @@ export const blogPosts: BlogPost[] = [
         "heading": "What broken link building is",
         "paragraphs": [
           "Every website accumulates dead links over time. Pages move, sites close, and resources disappear, but the links pointing at them stay behind. A visitor who clicks one lands on an error page, and the site owner usually has no idea it is there. Broken link building is the practice of finding those dead links, then contacting the owner with a working replacement.",
-          "The replacement should be your page, but only when it genuinely fits. If the dead link pointed at a guide to winter pruning, your replacement should be a guide to winter pruning, not a product page that mentions pruning once. The fit is the whole tactic. A site owner who receives a relevant replacement is being helped. One who receives an irrelevant pitch is being spammed."
+          "The replacement should be your page, but only when it genuinely fits. If the dead link pointed at a guide to winter pruning, your replacement should be a guide to winter pruning, not a product page that mentions pruning once. The fit is the whole tactic. A site owner who receives a relevant replacement is being helped. One who receives an irrelevant pitch is being spammed, and links created mainly to manipulate rankings fall foul of [Google's spam policies](https://developers.google.com/search/docs/essentials/spam-policies)."
         ]
       },
       {
         "heading": "Finding broken links worth replacing",
         "paragraphs": [
-          "Start with resource pages, guides and roundups in your niche, because those pages link out the most and are the most likely to contain dead links. A backlink tool can show you which links on a page return errors, and a browser extension that highlights broken links will do the same job while you browse. Work through a short list of the best pages in your niche rather than scanning the whole internet.",
+          "Start with resource pages, guides and roundups in your niche, because those pages link out the most and are the most likely to contain dead links. [Ahrefs' broken link building guide](https://ahrefs.com/blog/broken-link-building/) makes the same point: resource pages are rarely updated, so they often link to dead resources. A backlink tool can show you which links on a page return errors, and a browser extension that highlights broken links will do the same job while you browse. Work through a short list of the best pages in your niche rather than scanning the whole internet.",
           "Judge each dead link before you pitch it. Check what the dead page used to be, using an archived copy if you need to, and ask whether your page covers the same ground properly. A dead link on a page with real traffic and a clear topic is worth more than ten on abandoned blogs. Record the page, the dead URL, and what it used to contain, so your pitch can be specific."
         ],
         "bullets": [
@@ -2860,8 +2861,8 @@ export const blogPosts: BlogPost[] = [
       {
         "heading": "What to do when it works, and when it does not",
         "paragraphs": [
-          "When a site owner accepts, check the live link once it is placed. Confirm it points at the right page, uses sensible anchor text, and works. Then record it alongside your other placements, and send a short thank you. That small courtesy is how a one off replacement becomes a relationship, and the next time you publish a useful resource, that editor is far more likely to link to it without being asked.",
-          "When it does not work, learn from the pattern rather than the single rejection. If nobody replies, your targets may be wrong or your pitch may be too long. If owners reply but decline, your replacement page may not be good enough yet, and improving it is a better use of time than sending more emails. Broken link building rewards patience and good content, not volume, and the results compound as your resource pages improve."
+          "When a site owner accepts, check the live link once it is placed. Confirm it points at the right page, uses [sensible, descriptive anchor text](https://developers.google.com/search/docs/crawling-indexing/links-crawlable), and works. Then record it alongside your other placements, whether earned this way or placed on [publisher sites that accept guest posts](/websites), and send a short thank you. That small courtesy is how a one off replacement becomes a relationship, and the next time you publish a useful resource, that editor is far more likely to link to it without being asked.",
+          "When it does not work, learn from the pattern rather than the single rejection. If nobody replies, your targets may be wrong or your pitch may be too long. If owners reply but decline, your replacement page may not be good enough yet, and improving it is a better use of time than sending more emails. Broken link building rewards patience and good content, not volume, and the results compound as your resource pages improve. Treat it as one route inside a wider [how to build backlinks](/blog/how-to-build-backlinks) approach, not a tactic to run on its own."
         ],
         "bullets": [
           "Check every accepted link once it is live, then record it.",
@@ -2901,6 +2902,10 @@ export const blogPosts: BlogPost[] = [
       {
         "label": "Google Search Central: Spam policies for Google web search",
         "url": "https://developers.google.com/search/docs/essentials/spam-policies"
+      },
+      {
+        "label": "Ahrefs: Broken Link Building: The Complete Guide",
+        "url": "https://ahrefs.com/blog/broken-link-building/"
       }
     ],
     "relatedService": {
