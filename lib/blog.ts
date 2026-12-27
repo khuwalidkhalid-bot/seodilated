@@ -2924,6 +2924,7 @@ export const blogPosts: BlogPost[] = [
     "category": "Guest Posting",
     "keyword": "how to write a guest post",
     "publishDate": "2026-12-09",
+    "updatedDate": "2026-12-27",
     "readingMinutes": 7,
     "intro": [
       "Writing a guest post that gets published starts before you type a word. It starts with choosing a site whose readers you can genuinely help, and an angle that fits what that site already publishes. Editors reject most guest posts for the same two reasons: the topic does not fit their readers, or the article says nothing they have not already published. Both problems are decided before the writing begins.",
@@ -2941,13 +2942,13 @@ export const blogPosts: BlogPost[] = [
         "heading": "Start with the reader, not your link",
         "paragraphs": [
           "Every guest post has two audiences: the editor who decides whether to publish it, and the readers who decide whether to finish it. Both ask the same question, which is what will the reader be able to do differently after reading this? If you cannot answer that in one sentence, the angle needs more work. A post about a problem you actually solved, a process you use every week, or a mistake that cost you time will always beat a general overview of a topic.",
-          "Be honest about your motive too. Most people write guest posts partly for the link, and editors know that. The deal works when the article is useful enough that the link is a fair exchange. If the article only exists to carry a link, the editor will see it, and so will the readers. Write the article you would want to read if you found it on that site."
+          "Be honest about your motive too. Most people write guest posts partly for the link, and editors know that. The deal works when the article is useful enough that the link is a fair exchange. If the article only exists to carry a link, it also runs against [Google's spam policies](https://developers.google.com/search/docs/essentials/spam-policies) on links created mainly to manipulate rankings, and the editor will see it, and so will the readers. Write the article you would want to read if you found it on that site."
         ]
       },
       {
         "heading": "Study the site before you pitch",
         "paragraphs": [
-          "Read at least five recent articles on the target site before you propose anything. Note the length, the structure, the tone, and the kind of examples they use. Check what they have already covered on your topic, so you do not pitch a duplicate, and read their guidelines page if they have one. Editors notice when a writer has done this homework, and they notice just as quickly when one has not.",
+          "Read at least five recent articles on the target site before you propose anything. Note the length, the structure, the tone, and the kind of examples they use. Check what they have already covered on your topic, so you do not pitch a duplicate, and read their guidelines page if they have one. For example, [Search Engine Journal's editorial guidelines](https://www.searchenginejournal.com/writers-guidelines-for-search-engine-journal/) require posts to be 100% original and pitch free, with a 1,000-word minimum. Editors notice when a writer has done this homework, and they notice just as quickly when one has not.",
           "Then pitch one specific idea, not a vague offer to write anything. A short email works best: the proposed title, two or three lines on what the article will cover, and one line on why it fits their readers. If you have published work elsewhere, link to your best example. Our [guest post outreach email template](/blog/guest-post-outreach-email-template) shows the shape of a pitch that gets replies, with examples you can adapt."
         ],
         "bullets": [
@@ -2967,7 +2968,7 @@ export const blogPosts: BlogPost[] = [
       {
         "heading": "Writing the draft",
         "paragraphs": [
-          "Write in your own voice, using plain language and specific detail. Draw on your own work wherever you can: a client problem you solved, a process you refined, a comparison you actually tested. General advice is easy to find and hard to publish, because every site already has plenty of it. Specific experience is what makes an article worth an editor's time.",
+          "Write in your own voice, using plain language and specific detail. Draw on your own work wherever you can: a client problem you solved, a process you refined, a comparison you actually tested. General advice is easy to find and hard to publish, because every site already has plenty of it. Specific experience is what makes an article worth an editor's time, and it is also what [Google's guidance on helpful, people-first content](https://developers.google.com/search/docs/fundamentals/creating-helpful-content) asks writers to show: first-hand expertise, not a rewrite of what already ranks.",
           "Keep the length the editor asked for, and do not pad it to hit a word count. If the article is done in fewer words than expected, that is fine, as long as every part of the promise in the introduction is delivered. Read the draft aloud before you send it: awkward sentences, repeated words and missing steps are much easier to hear than to see on screen."
         ]
       },
@@ -2975,7 +2976,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Editing, submitting and following up",
         "paragraphs": [
           "Expect edits. An editor who asks for changes is an editor who wants to publish your work, so treat their notes as part of the job, not as criticism. Make the changes promptly, keep a note of what you changed, and ask if anything is unclear rather than guessing. A writer who handles edits well gets invited back, and a second invitation is worth more than a first acceptance.",
-          "After you submit, wait. Editors are busy, and a week without a reply is normal. One polite follow up after seven to ten days is reasonable. If there is still no reply, move on to the next site rather than chasing the same editor. Once the post is live, share it, reply to comments, and thank the editor. That follow through is what turns a single guest post into an ongoing relationship."
+          "After you submit, wait. Editors are busy, and a week without a reply is normal. One polite follow up after seven to ten days is reasonable. If there is still no reply, move on to the next site rather than chasing the same editor. Once the post is live, share it, reply to comments, and thank the editor. That follow through is what turns a single guest post into an ongoing relationship. If you would rather have the pitching and placement handled for you, our [guest posting service](/guest-posts) covers that work."
         ],
         "bullets": [
           "Treat edits as a sign the editor wants to publish your work.",
@@ -2992,7 +2993,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         "q": "Can I include a link to my own site in a guest post?",
-        "a": "Usually yes, within the site's rules. Most sites allow one relevant link in the body and a link in the author bio. Keep the body link genuinely useful to the reader, use natural anchor text, and follow Google's guidance on qualifying links where appropriate. A link that exists only to pass ranking credit should be qualified."
+        "a": "Usually yes, within the site's rules. Most sites allow one relevant link in the body and a link in the author bio. Keep the body link genuinely useful to the reader, use natural anchor text, and follow [Google's guidance on qualifying outbound links](https://developers.google.com/search/docs/crawling-indexing/qualify-outbound-links) where appropriate. A link that exists only to pass ranking credit should be qualified."
       },
       {
         "q": "What if the editor rejects my guest post?",
@@ -3000,7 +3001,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         "q": "How do I find sites that accept guest posts?",
-        "a": "Start with sites you already read in your niche, and check whether they publish guest authors or have a write for us page. Our beginner's guide to what a guest post is covers the search in more detail. Look for real recent articles and genuine readers, and avoid sites that publish anything for anyone."
+        "a": "Start with sites you already read in your niche, and check whether they publish guest authors or have a write for us page. Our beginner's guide to [what a guest post is](/blog/what-is-a-guest-post) covers the search in more detail, and our [publisher marketplace](/websites) lists sites that accept guest posts. Look for real recent articles and genuine readers, and avoid sites that publish anything for anyone."
       }
     ],
     "sources": [
@@ -3015,6 +3016,10 @@ export const blogPosts: BlogPost[] = [
       {
         "label": "Google Search Central: Qualify your outbound links to Google",
         "url": "https://developers.google.com/search/docs/crawling-indexing/qualify-outbound-links"
+      },
+      {
+        "label": "Search Engine Journal: Rules for guest contributors",
+        "url": "https://www.searchenginejournal.com/writers-guidelines-for-search-engine-journal/"
       }
     ],
     "relatedService": {
