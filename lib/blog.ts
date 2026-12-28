@@ -3029,8 +3029,8 @@ export const blogPosts: BlogPost[] = [
   },
   {
     "slug": "internal-linking-strategy",
-    "image": "/blog/internal-linking-structure.webp",
-    "imageAlt": "Website pages connected by internal links in a clear site structure with a home page at the top",
+    "image": "/blog/internal-linking-hub-and-spoke.webp",
+    "imageAlt": "Hub and spoke diagram of internal links on seodilated.com, with the link building page as the hub linking to guest posts, publisher sites, managed link building and related guides",
     "title": "Internal Linking Strategy: Help Google and Readers Find Pages",
     "seoTitle": "Internal Linking Strategy: A Practical Guide",
     "metaDescription": "A good internal linking strategy connects your best pages so readers and search engines find them. Learn how to plan hubs, choose anchors and fix orphans.",
@@ -3038,6 +3038,7 @@ export const blogPosts: BlogPost[] = [
     "category": "SEO",
     "keyword": "internal linking strategy",
     "publishDate": "2026-12-10",
+    "updatedDate": "2026-12-28",
     "readingMinutes": 7,
     "intro": [
       "An internal linking strategy is a plan for how the pages on your website link to each other. Every internal link is a path, and the paths you build decide which pages readers can reach easily, which pages search engines crawl often, and which pages your site treats as important. A site with no plan still has links, but they grow randomly, and the pages that need the most support are often the ones nobody links to.",
@@ -3054,7 +3055,7 @@ export const blogPosts: BlogPost[] = [
       {
         "heading": "What internal linking actually does",
         "paragraphs": [
-          "Internal links do three jobs at once. For readers, they offer the next step: a related guide, a service page, or the detail behind a claim. For search engines, they show how pages relate to each other and which pages sit at the centre of a topic. And for crawling, they are the routes Google follows to discover new pages, which is why a page with no links pointing at it can sit undiscovered for months.",
+          "Internal links do three jobs at once. For readers, they offer the next step: a related guide, a service page, or the detail behind a claim. For search engines, they show how pages relate to each other and which pages sit at the centre of a topic. And for crawling, they are the routes Google follows to discover new pages, which is why a page with no links pointing at it can sit undiscovered for months. [Google uses links to find new pages to crawl](https://developers.google.com/search/docs/crawling-indexing/links-crawlable) and as a signal when judging how relevant a page is.",
           "That is also why internal linking is one of the cheapest improvements in SEO. It needs no new content, no outreach, and no budget. You are simply connecting pages you already have, in a way that reflects what matters most on your site. The return is real: better crawling, clearer topical structure, and readers who stay longer because the next useful page is one click away."
         ]
       },
@@ -3062,7 +3063,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Plan hubs before you add links",
         "paragraphs": [
           "Start by choosing hub pages, one for each main topic your site covers. A hub is the strongest, most complete page on that topic: a service page, a detailed guide, or a category page. Every supporting page on the same topic should link back to the hub, and the hub should link out to the best supporting pages. That shape tells Google the hub is the centre of the topic, and it gives readers a natural place to start.",
-          "Draw the structure on paper before you touch a single link. List your hubs, list the supporting pages under each one, and mark where the gaps are. You will usually find two problems straight away: supporting pages that never link to their hub, and hubs that link to nothing. Fix those first, because the structure is more important than the number of links. A site with fifty well placed links outperforms a site with five hundred random ones."
+          "If you have not mapped topics to pages yet, our [keyword research checklist](/blog/keyword-research-checklist) covers that step first. Draw the structure on paper before you touch a single link. List your hubs, list the supporting pages under each one, and mark where the gaps are. You will usually find two problems straight away: supporting pages that never link to their hub, and hubs that link to nothing. Fix those first, because the structure is more important than the number of links. A site with fifty well placed links outperforms a site with five hundred random ones."
         ],
         "bullets": [
           "Choose one hub page per main topic, the strongest page on that topic.",
@@ -3074,14 +3075,14 @@ export const blogPosts: BlogPost[] = [
       {
         "heading": "Choose anchor text that describes the page",
         "paragraphs": [
-          "Anchor text is the clickable wording of a link, and on your own site you control it completely. Use wording that tells the reader exactly what they will find: link the phrase that describes the destination, not a vague click here, and not the same keyword phrase from every page. A reader deciding whether to click should be able to predict the destination from the anchor alone.",
+          "Anchor text is the clickable wording of a link, and on your own site you control it completely. Use wording that tells the reader exactly what they will find: link the phrase that describes the destination, not a vague click here, and not the same keyword phrase from every page. [Google's link best practices](https://developers.google.com/search/docs/crawling-indexing/links-crawlable) put it plainly: good anchor text is descriptive, reasonably concise and relevant to both pages. A reader deciding whether to click should be able to predict the destination from the anchor alone.",
           "Vary the wording naturally. If ten pages all link to [your SEO service](/services/seo) with the same phrase, the pattern looks mechanical, and it wastes the chance to describe the page from different angles. One page might link with our SEO service, another with how we handle technical SEO, and a third with a plain mention of the service in context. Our [guide to anchor text](/blog/what-is-anchor-text) covers the different types in detail, and the same principles apply to internal links."
         ]
       },
       {
         "heading": "Fix orphan and buried pages",
         "paragraphs": [
-          "An orphan page is a page that no other page on your site links to. Visitors can only reach it by typing the address or finding it in search, and search engines may not crawl it often. A site audit usually turns up several, often good pages that were published, shared once, and then forgotten. Linking to them from the relevant hub and from related articles is usually all it takes to bring them back into circulation.",
+          "An orphan page is a page that no other page on your site links to. Visitors can only reach it by typing the address or finding it in search, and search engines may not crawl it often. A site audit usually turns up several, often good pages that were published, shared once, and then forgotten. Linking to them from the relevant hub and from related articles is usually all it takes to bring them back into circulation. As [Ahrefs notes in its internal links guide](https://ahrefs.com/seo/glossary/internal-link), an orphan page can still be indexed, but internal links signal its importance to Google and can influence rankings and recrawl frequency.",
           "Buried pages are the related problem: pages that exist in the structure but sit many clicks from the homepage, behind categories nobody visits. Check how many clicks your important pages are from the homepage, and shorten the path where it matters. A service page should be one or two clicks away, not five. Navigation menus, related article blocks and contextual links in the body all help, but the body links matter most, because they carry context with them."
         ]
       },
@@ -3089,7 +3090,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Keep the structure maintained",
         "paragraphs": [
           "Internal linking is not a one off task. Every new article you publish should link to the relevant hub and to two or three related pages, and older articles should gain a link to the new one where it fits. That habit keeps the structure growing with the site instead of falling behind it, and it takes only a few minutes per article once it becomes routine.",
-          "Review the structure every few months, and always after a redesign or a migration. Check for broken internal links, pages that lost their links during a rebuild, and hubs that have grown stale as new supporting pages were added. Our [SEO audit template](/blog/seo-audit-template) includes an internal link check in its crawling section, and it is a good place to record what you find. A site whose links are maintained stays easy to use, easy to crawl, and easy to trust, which is exactly what both readers and search engines reward.",
+          "Review the structure every few months, and always after a redesign or a migration. Check for broken internal links, pages that lost their links during a rebuild, and hubs that have grown stale as new supporting pages were added. [Ahrefs recommends auditing internal links regularly](https://ahrefs.com/seo/glossary/internal-link) for exactly these problems: broken links, redirecting URLs and orphan pages. Our [SEO audit template](/blog/seo-audit-template) includes an internal link check in its crawling section, and it is a good place to record what you find. A site whose links are maintained stays easy to use, easy to crawl, and easy to trust, which is exactly what both readers and search engines reward.",
           "A simple way to keep this honest is to run a link audit every few months and compare what you find against your internal linking strategy. The audit shows broken links, orphan pages and hubs that have lost support, while the strategy tells you which pages should be connected first. Fixing the gaps in that order keeps the work focused, instead of turning into random link adding."
         ],
         "bullets": [
@@ -3103,7 +3104,7 @@ export const blogPosts: BlogPost[] = [
     "faqs": [
       {
         "q": "How many internal links should a page have?",
-        "a": "There is no fixed number. A page should link where the reader would benefit, and nowhere else. A long guide might naturally link to ten related pages, while a short service page might link to three. Forcing links to hit a target number makes pages harder to read, and Google's guidance has always been to link where it helps the reader."
+        "a": "There is no fixed number. A page should link where the reader would benefit, and nowhere else. A long guide might naturally link to ten related pages, while a short service page might link to three. Forcing links to hit a target number makes pages harder to read, and [Google's guidance](https://developers.google.com/search/docs/crawling-indexing/links-crawlable) is that every page you care about should have a link from at least one other page on your site, placed in context where it helps the reader."
       },
       {
         "q": "Do internal links help rankings?",
@@ -3134,6 +3135,10 @@ export const blogPosts: BlogPost[] = [
       {
         "label": "Google Search Central: Build and submit a sitemap",
         "url": "https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap"
+      },
+      {
+        "label": "Ahrefs: What are internal links?",
+        "url": "https://ahrefs.com/seo/glossary/internal-link"
       }
     ],
     "relatedService": {
