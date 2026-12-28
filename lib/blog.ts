@@ -3157,6 +3157,7 @@ export const blogPosts: BlogPost[] = [
     "category": "Link Building",
     "keyword": "how much do niche edits cost",
     "publishDate": "2026-12-11",
+    "updatedDate": "2026-12-28",
     "readingMinutes": 7,
     "intro": [
       "A niche edit has no fixed price. Two links that look similar on paper can cost very different amounts, because the price is set by the site, the page, the placement and the work behind it. Anyone who quotes one flat rate for every niche edit is selling a shortcut, not a service. Cost follows quality, and quality is something you can learn to judge before you pay.",
@@ -3201,7 +3202,7 @@ export const blogPosts: BlogPost[] = [
       {
         "heading": "How to judge a niche edit",
         "paragraphs": [
-          "Before you buy, check three things. First, is the site relevant to your niche and does it publish real content? Second, is the page indexed, with traffic, and ranking for anything? Third, will the link sit in the body of the article with natural anchor text? If the answer to all three is yes, the price is usually fair. If any answer is no, walk away, whatever the price.",
+          "Before you buy, check three things. First, is the site relevant to your niche and does it publish real content? Second, is the page indexed, with traffic, and ranking for anything? Third, will the link sit in the body of the article with natural anchor text? If the answer to all three is yes, the price is usually fair. If any answer is no, walk away, whatever the price. Before paying, also run the checks in our guide to [how to spot a PBN](/blog/how-to-spot-a-pbn), because a network site can look convincing at first glance.",
           "One strong niche edit is worth more than five weak ones. It is better to buy fewer links on good sites than to spread the same budget across low quality placements that add nothing. If you want help choosing, our [link building service](/link-building) starts with a look at your site and your competitors before we suggest a placement. That is how you spend money on links that actually help."
         ],
         "bullets": [
@@ -5339,6 +5340,731 @@ export const blogPosts: BlogPost[] = [
     "relatedService": {
       "href": "/websites",
       "label": "Browse publisher websites"
+    }
+  },
+  {
+    "slug": "what-is-topical-authority",
+    "image": "/blog/topical-authority-topic-cluster.webp",
+    "imageAlt": "A central hub page connected to a cluster of smaller related article pages, forming a topic map",
+    "title": "What Is Topical Authority? A Plain Guide for Small Sites",
+    "seoTitle": "What Is Topical Authority? A Plain Guide",
+    "metaDescription": "Topical authority means covering a subject in depth so search engines trust your site on it. Here is how small sites can build it, one cluster at a time.",
+    "excerpt": "Topical authority is earned by covering a subject properly, not by publishing random posts. Here is how a small site builds it without a huge content team.",
+    "category": "SEO",
+    "keyword": "what is topical authority",
+    "publishDate": "2027-01-01",
+    "readingMinutes": 6,
+    "intro": [
+      "Topical authority means your website is recognised as a reliable source on a particular subject because you cover that subject in depth, from several angles, with pages that support each other. It is not a score Google publishes, and there is no certificate to apply for. It is simply what happens when your content, your internal links and your external mentions all point to the same conclusion: this site knows this topic.",
+      "In seven years of SEO work I have seen small sites outrank much bigger ones this way. They did not publish more content overall. They published the right content around one subject, linked it together properly through a sensible [internal linking strategy](/blog/internal-linking-strategy), and kept it updated. This guide explains how to do the same without writing hundreds of articles."
+    ],
+    "keyTakeaways": [
+      "Topical authority is built by covering one subject in depth, not by publishing on everything.",
+      "A cluster works best with one strong hub page and supporting articles that answer related questions.",
+      "Internal links between cluster pages show search engines how your content fits together.",
+      "Depth beats volume: a few complete, updated pages beat many thin ones.",
+      "Links and mentions from relevant sites reinforce the topic you want to be known for."
+    ],
+    "sections": [
+      {
+        "heading": "What topical authority actually means",
+        "paragraphs": [
+          "Think of it from a reader's point of view. If a site has one article about guest posting, you learn one thing. If it also explains what a guest post is, how outreach works, what placements cost and how to judge quality, you start to trust it as a source on that subject. Search engines read the same signals through your pages, your headings and your links.",
+          "This is why random blogging rarely builds anything. Ten unrelated posts give a search engine ten weak signals. Ten connected posts around one subject give one strong signal, repeated in a way that is easy to understand. The subject also needs to match what you sell, because authority in the wrong topic does not help your service pages."
+        ]
+      },
+      {
+        "heading": "Start with one topic you can own",
+        "paragraphs": [
+          "Pick a topic close to your money pages, where you have real experience and where the questions are specific enough for a small site to answer well. A local accountant will not own the topic of tax, but could own tax questions for contractors in their city. Specificity is your advantage, because large sites usually write for everyone and answer nobody precisely.",
+          "Use [keyword research](/blog/keyword-research-checklist) to list the questions people actually ask around that topic, then group them. Questions that share the same intent belong on one page. Questions with different intent each deserve their own page. That grouping exercise is the whole plan, so take it seriously before you write anything."
+        ],
+        "bullets": [
+          "One hub page that covers the main topic and links out to every supporting article.",
+          "Supporting articles that each answer one clear question in full.",
+          "Service or product pages linked from the cluster where they genuinely help the reader.",
+          "No orphan pages: every article should be reachable from at least one other page."
+        ]
+      },
+      {
+        "heading": "Write depth, not filler",
+        "paragraphs": [
+          "Depth means answering the question completely: the definition, the process, the common mistakes, the costs or trade-offs where relevant, and what to do next. It does not mean padding an article to an arbitrary word count. A complete answer in 900 words beats a vague one in 2,000 words every time, because readers and search engines both reward usefulness.",
+          "Write from experience where you can. Examples from real work, honest limits and clear opinions are exactly what generic content lacks. Google's guidance on [helpful, people-first content](https://developers.google.com/search/docs/fundamentals/creating-helpful-content) makes the same point: content written to help a specific reader tends to perform better than content written only to rank."
+        ]
+      },
+      {
+        "heading": "Link the cluster together properly",
+        "paragraphs": [
+          "Internal links are how you show the shape of your expertise. The hub page links to each supporting article with descriptive anchor text. Supporting articles link back to the hub and sideways to related pieces where a reader would naturally want more detail. Done well, a visitor can move through the whole topic without ever returning to a search engine.",
+          "Keep anchors descriptive and varied rather than repeating one exact phrase everywhere. If two pages start competing for the same query, that is a sign the cluster needs tidying, which is exactly the problem covered in our guide to [keyword cannibalisation](/blog/keyword-cannibalization). One page per intent keeps the signal clean."
+        ]
+      },
+      {
+        "heading": "Reinforce the topic from outside your site",
+        "paragraphs": [
+          "Your own pages make the claim. Other sites confirm it. Links and mentions from relevant publications, directories and industry sites tell search engines that your topic coverage is recognised beyond your own domain. This is where [link building](/link-building) and topical authority meet: a link from a site in your niche supports both the page it points to and the subject that page belongs to.",
+          "Be patient with the order of work. Build the cluster first, then earn links to its strongest pages. Sending links to a thin site with no supporting content wastes most of their value, because there is nothing around the linked page to reinforce what it is about."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Is topical authority a Google ranking factor?",
+        "a": "Google does not publish a topical authority score, so treat the term as a description of an outcome rather than a dial you can turn. Sites that cover a subject in depth, with clear internal linking and relevant external mentions, tend to rank more consistently across that subject. The practical work is the same either way: complete content, sensible structure and earned links."
+      },
+      {
+        "q": "How many articles do I need for topical authority?",
+        "a": "There is no fixed number. A tight cluster of one hub page and six to ten genuinely useful supporting articles can establish a small site in a narrow topic. What matters is whether the obvious questions in that topic are answered well and linked together, not whether you hit an arbitrary count."
+      },
+      {
+        "q": "Can a new website build topical authority?",
+        "a": "Yes, and narrow topics are where new sites have their best chance. Choose one subject close to what you sell, answer its questions completely, and resist the urge to blog about everything. Our SEO for a new website guide covers the order to do this in during the first months."
+      },
+      {
+        "q": "Does topical authority help AI search answers?",
+        "a": "It helps in the same indirect way it helps ordinary search. AI systems cite sources they can find and understand, and a site with clear, connected coverage of a subject is easier to understand and quote than a site with one isolated page. It is not a guarantee of citation, but it improves your chances."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Google Search Central: Creating helpful, reliable, people-first content",
+        "url": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content"
+      },
+      {
+        "label": "Google Search Central: SEO starter guide",
+        "url": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide"
+      },
+      {
+        "label": "Google Search Central: How to make your links crawlable",
+        "url": "https://developers.google.com/search/docs/crawling-indexing/links-crawlable"
+      }
+    ],
+    "relatedService": {
+      "label": "See our SEO service",
+      "href": "/services/seo"
+    }
+  },
+  {
+    "slug": "image-seo",
+    "image": "/blog/image-seo-alt-text-optimisation.webp",
+    "imageAlt": "A framed landscape photo with a magnifying glass, a tag and resize arrows beside it",
+    "title": "Image SEO: Alt Text, File Names and Sizes That Help Pages Rank",
+    "seoTitle": "Image SEO: Alt Text, File Names and Sizes",
+    "metaDescription": "Image SEO is mostly simple habits: descriptive file names, honest alt text, sensible sizes and modern formats. Here is the checklist we use on every page.",
+    "excerpt": "Images can bring search traffic and support the page they sit on, or they can slow it down and say nothing. Here are the habits that make them work.",
+    "category": "SEO",
+    "keyword": "image seo",
+    "publishDate": "2027-01-02",
+    "readingMinutes": 6,
+    "intro": [
+      "Image SEO is the practice of preparing images so search engines can understand them and visitors can load them quickly: descriptive file names, honest alt text, sensible dimensions, modern formats and placement near relevant copy. None of it is complicated, yet it is one of the most skipped parts of on-page SEO, because images feel like decoration rather than content.",
+      "On our own site every blog post carries a header image at 1200 by 675 pixels in WebP format with a descriptive file name and alt text. That standard came from watching oversized, unnamed images quietly drag down page speed and add nothing to relevance. This guide covers the checks that matter, in the order I run them."
+    ],
+    "keyTakeaways": [
+      "Name image files descriptively before upload, using plain words separated by hyphens.",
+      "Alt text should describe the image for someone who cannot see it, not repeat keywords.",
+      "Resize images to the size they are displayed at and compress them before upload.",
+      "WebP usually gives smaller files than JPEG or PNG at similar quality.",
+      "Place images near relevant text and link them where a larger view helps the reader."
+    ],
+    "sections": [
+      {
+        "heading": "Start with the file name",
+        "paragraphs": [
+          "A file called IMG_4821.jpg tells a search engine nothing. A file called guest-post-outreach-email-workflow.webp describes the image before anyone opens it. Rename files before uploading, using short descriptive words separated by hyphens, and keep the name honest. The name should match what the image actually shows, not the keyword you wish the page ranked for.",
+          "This takes seconds per image and it is the one step you cannot easily fix later, because renaming a file after upload changes its URL. Build the habit into your publishing process rather than treating it as a clean-up job for later."
+        ]
+      },
+      {
+        "heading": "Write alt text for people first",
+        "paragraphs": [
+          "Alt text exists so that someone using a screen reader, or someone whose image failed to load, still understands what the image shows. Write a short, plain description of the image itself. If the image is purely decorative, an empty alt attribute is the correct choice, because it tells assistive technology to skip it.",
+          "Keyword stuffing alt text helps nobody and reads badly. One natural mention of the subject is fine when it genuinely describes the picture. Google's [image SEO guidance](https://developers.google.com/search/docs/appearance/google-images) is clear that descriptive, useful alt text is what helps images appear in image search results."
+        ],
+        "bullets": [
+          "Good: a balance scale comparing two website pages, one with a green link icon.",
+          "Bad: best cheap guest post service buy guest posts SEO link building.",
+          "Keep it to one short sentence in most cases.",
+          "Do not start with the words image of, unless the format itself matters."
+        ]
+      },
+      {
+        "heading": "Size and compress before upload",
+        "paragraphs": [
+          "Uploading a 4000 pixel photo to display at 800 pixels wastes bandwidth on every visit and slows the page, especially on mobile connections. Resize images to roughly the largest size they will be displayed at, then compress them. For blog headers we use 1200 by 675, which covers full width display and social sharing previews without excess weight.",
+          "Format matters too. WebP generally produces smaller files than JPEG or PNG at similar visual quality, and browser support is now broad. PNG still suits graphics that need transparency or crisp line art. If page speed is a wider problem, our [performance optimisation service](/services/performance-optimization) looks at images alongside scripts, fonts and hosting."
+        ]
+      },
+      {
+        "heading": "Place images where they support the copy",
+        "paragraphs": [
+          "Search engines read the text around an image to understand it, so placement is part of the signal. Put the image near the paragraph it illustrates, use a caption when it adds context, and make sure the page title and headings match the subject. An image dropped at the bottom of an unrelated page contributes very little.",
+          "For product and service pages, original images beat stock photos. A real photo of your product, your work or your premises is unique, more trustworthy and more likely to earn clicks in image results. Stock images are fine for illustration, but they appear on thousands of other sites, so they carry less distinctive value."
+        ]
+      },
+      {
+        "heading": "Check indexing and structured data",
+        "paragraphs": [
+          "Images need to be crawlable to appear in image search. Avoid blocking image folders in robots.txt, and include important images in your sitemap where your platform supports it. For products, recipes and articles, [structured data](https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data) can make images eligible for richer results, provided the markup matches what is visible on the page.",
+          "Finally, audit what you already have. Our [SEO audit checklist](/blog/seo-audit-checklist) includes image checks, and they usually surface the same findings: oversized uploads, missing alt text and file names that say nothing. Fixing the worst offenders on your highest traffic pages is a quick win. The same applies to [ecommerce product pages](/blog/ecommerce-seo-tips), where image quality directly affects both rankings and sales."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Does alt text help SEO?",
+        "a": "Yes, in a supporting way. Alt text helps search engines understand what an image shows, which helps the image appear in image search and reinforces the topic of the page. It is not a place to stuff keywords. Write it for a person who cannot see the image and the SEO benefit follows naturally."
+      },
+      {
+        "q": "What size should blog images be?",
+        "a": "For a header image that also serves as the social sharing preview, 1200 by 675 pixels is a practical standard. In-page images should be resized to about the width they display at. The goal is simple: no image should be much larger than the space it occupies on screen."
+      },
+      {
+        "q": "Is WebP better than JPEG for SEO?",
+        "a": "WebP usually gives a smaller file at similar quality, and smaller files mean faster pages, which is the real benefit. The format itself is not a ranking factor. Use WebP where your platform supports it, keep PNG for transparency and line art, and compress whatever format you choose."
+      },
+      {
+        "q": "Should every image have alt text?",
+        "a": "Every informative image should. Purely decorative images should have an empty alt attribute so screen readers skip them. The mistake to avoid is leaving alt text missing entirely on images that carry meaning, because then neither visitors nor search engines get the information."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Google Search Central: Image SEO best practices",
+        "url": "https://developers.google.com/search/docs/appearance/google-images"
+      },
+      {
+        "label": "Google Search Central: SEO starter guide",
+        "url": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide"
+      },
+      {
+        "label": "Google Search Central: Introduction to structured data",
+        "url": "https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data"
+      }
+    ],
+    "relatedService": {
+      "label": "See our performance optimisation service",
+      "href": "/services/performance-optimization"
+    }
+  },
+  {
+    "slug": "product-page-seo-checklist",
+    "image": "/blog/product-page-seo-checklist.webp",
+    "imageAlt": "An ecommerce product page layout beside a checklist panel with green tick marks",
+    "title": "Product Page SEO Checklist: Pages That Have to Sell and Rank",
+    "seoTitle": "Product Page SEO Checklist for Online Stores",
+    "metaDescription": "A practical product page SEO checklist covering titles, descriptions, images, reviews, structured data and internal links, for pages that must sell and rank.",
+    "excerpt": "Product pages have two jobs: rank in search and persuade a buyer. This checklist covers the checks that serve both, in the order I run them for stores.",
+    "category": "Ecommerce SEO",
+    "keyword": "product page seo checklist",
+    "publishDate": "2027-01-03",
+    "readingMinutes": 6,
+    "intro": [
+      "A product page ranks and sells when it answers the buyer's questions completely: what the product is, who it suits, what it costs, whether it is in stock, how delivery and returns work, and why this store is safe to buy from. Search engines reward the same completeness, because a page that satisfies a shopper usually satisfies a search query too.",
+      "Most product pages I audit fail on basics rather than clever tactics: copied manufacturer descriptions, thin titles, missing delivery information and no reviews. This checklist works through the fixes in a sensible order. It pairs with our guide to [ecommerce category page SEO](/blog/ecommerce-category-page-seo), because category and product pages support each other."
+    ],
+    "keyTakeaways": [
+      "Write unique titles and descriptions; copied manufacturer copy rarely ranks or persuades.",
+      "Show price, stock, delivery and returns information clearly on the page.",
+      "Use original images with descriptive file names and alt text.",
+      "Reviews and questions from real buyers add unique content and trust.",
+      "Link product pages from category pages, guides and related products."
+    ],
+    "sections": [
+      {
+        "heading": "Titles and descriptions that earn the click",
+        "paragraphs": [
+          "The title tag should name the product plainly, with the detail buyers search for: brand, model, size or key attribute where relevant. The meta description should read like a short sales line with a reason to click, not a keyword list. Google may rewrite either one, but a clear, accurate version gives it the best material to work with, as its [title link guidance](https://developers.google.com/search/docs/appearance/title-link) explains.",
+          "On the page, the product name should be the main heading, followed by a description written for your customers. Manufacturer copy appears on every store selling the same item, so it gives search engines no reason to prefer your page and gives buyers no reason to trust your expertise. Even a short unique paragraph covering who the product suits and what problem it solves changes the page."
+        ]
+      },
+      {
+        "heading": "The buying information buyers look for",
+        "paragraphs": [
+          "Price, availability, delivery cost and timing, and returns terms should be visible without hunting. Hiding delivery charges until checkout is one of the fastest ways to lose a sale and earn a bounce back to the search results. If a product is out of stock, say so honestly, offer a notification option or a close alternative, and keep the page live if the product will return.",
+          "Specifications belong in a tidy table or list: dimensions, materials, compatibility, warranty. Buyers compare on these details, and search engines extract them for long-tail queries. Writing them as readable text rather than an image of a spec sheet makes them usable for both."
+        ],
+        "bullets": [
+          "Price and stock status visible near the buy button.",
+          "Delivery options, costs and timeframes stated on the page.",
+          "Returns terms summarised with a link to the full policy.",
+          "Specifications in text, not locked inside an image or PDF."
+        ]
+      },
+      {
+        "heading": "Images that show the product properly",
+        "paragraphs": [
+          "Product images carry the sale. Show the product from the angles a buyer would inspect in a shop, include a sense of scale where size matters, and keep backgrounds clean and consistent. Original photography also helps in image search, where shoppers often start. Our [image SEO guide](/blog/image-seo) covers file names, alt text and sizing in detail.",
+          "Keep image files reasonably sized so the page loads quickly on mobile, where much shopping now happens. A beautiful gallery that takes ten seconds to appear sells nothing. Compress, resize to display size and lazy load images below the first screen where your platform allows it."
+        ]
+      },
+      {
+        "heading": "Reviews, questions and structured data",
+        "paragraphs": [
+          "Reviews are unique content you do not have to write. They answer objections, mention use cases you would never think of, and reassure the next buyer. Ask for them after delivery, publish them honestly including the critical ones, and reply where a response helps. A questions and answers section works the same way for pre-sale doubts.",
+          "Product [structured data](https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data) can make your page eligible for richer search results showing price, availability and review ratings. The markup must match what is visible on the page. Marking up prices or ratings that visitors cannot see breaks Google's rules and risks losing the enhancement entirely."
+        ]
+      },
+      {
+        "heading": "Internal links and page hygiene",
+        "paragraphs": [
+          "Product pages should be reachable within a few clicks from the homepage, through category pages that link to them with descriptive anchors. Related product links, buying guides and blog posts that mention the product all help search engines understand where the page fits. Our wider [ecommerce SEO tips](/blog/ecommerce-seo-tips) cover how these pieces connect across a store.",
+          "Watch for duplicate product URLs created by colour or size variants, tracking parameters or multiple categories. Choose one main URL per product and point the variants to it with canonical tags where appropriate. When a product is discontinued permanently, redirect its page to the closest alternative rather than leaving a dead end for visitors and links."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "How long should a product description be?",
+        "a": "Long enough to answer the buyer's real questions, and no longer. For a simple product that might be a short paragraph plus specifications. For an expensive or technical product, buyers expect detail on suitability, compatibility and care. Completeness matters more than word count."
+      },
+      {
+        "q": "Should I keep out of stock product pages live?",
+        "a": "If the product will return, keep the page live, mark it clearly as out of stock and offer alternatives or a stock notification. If it is gone for good, redirect the URL to the closest equivalent product or its category page, so visitors and existing links land somewhere useful."
+      },
+      {
+        "q": "Do product reviews help SEO?",
+        "a": "They help in practical ways: fresh unique content on the page, answers to real buyer questions, and ratings that can appear in search results through structured data. They also help conversion, which is the point of the page. Publish genuine reviews only, including critical ones."
+      },
+      {
+        "q": "What is the most common product page SEO mistake?",
+        "a": "Copied manufacturer descriptions. When fifty stores publish identical copy, search engines have little reason to rank any particular one, and buyers learn nothing about why they should choose you. A unique, helpful description is the single highest value fix on most product pages."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Google Search Central: Influencing title links in search results",
+        "url": "https://developers.google.com/search/docs/appearance/title-link"
+      },
+      {
+        "label": "Google Search Central: Introduction to structured data",
+        "url": "https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data"
+      },
+      {
+        "label": "Google Search Central: Image SEO best practices",
+        "url": "https://developers.google.com/search/docs/appearance/google-images"
+      },
+      {
+        "label": "Google Search Central: SEO starter guide",
+        "url": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide"
+      }
+    ],
+    "relatedService": {
+      "label": "See our ecommerce SEO service",
+      "href": "/services/complete-ecommerce-management"
+    }
+  },
+  {
+    "slug": "faceted-navigation-seo",
+    "image": "/blog/faceted-navigation-filter-index.webp",
+    "imageAlt": "Ecommerce filter panels feeding a funnel that reduces many duplicate page cards to a few clean pages",
+    "title": "Faceted Navigation SEO: How to Stop Filters Flooding Your Index",
+    "seoTitle": "Faceted Navigation SEO: Filters and Indexing",
+    "metaDescription": "Faceted navigation can create thousands of duplicate URLs that waste crawl budget. Here is how to choose which filter pages to index, block or canonicalise.",
+    "excerpt": "Filters help shoppers narrow a catalogue, but left unmanaged they generate endless near-duplicate URLs. Here is how to keep the useful ones and control the rest.",
+    "category": "Ecommerce SEO",
+    "keyword": "faceted navigation seo",
+    "publishDate": "2027-01-04",
+    "readingMinutes": 6,
+    "intro": [
+      "Faceted navigation is the filter system on a category page: size, colour, brand, price range and so on. It is excellent for shoppers and dangerous for SEO, because every combination of filters can create a new URL. A store with a few hundred products can generate tens of thousands of near-duplicate pages, most of which should never be indexed.",
+      "The fix is not to remove filters. It is to decide deliberately which filtered pages deserve to exist in search results, which should point to a main category page, and which search engines should not crawl at all. This guide explains how to make those decisions without breaking the shopping experience."
+    ],
+    "keyTakeaways": [
+      "Every filter combination can create a URL, so unmanaged filters flood your index with duplicates.",
+      "Index only filtered pages that match real search demand and hold enough products.",
+      "Use canonical tags to point minor variations back to the main category page.",
+      "Block crawling of combinations with no search value, such as sorting and price sliders.",
+      "Keep filter URLs clean and consistent so rules are easy to apply."
+    ],
+    "sections": [
+      {
+        "heading": "Why filters cause SEO problems",
+        "paragraphs": [
+          "A category page with five filter groups, each with several options, can produce thousands of combinations: red shoes, red shoes size nine, red shoes size nine under a certain price, sorted by newest, and so on. Most of these pages contain nearly identical product lists. Search engines spend crawl time on them instead of your real pages, and the duplicates dilute the signals pointing at your main category page.",
+          "The symptoms are recognisable: Search Console reports huge numbers of discovered or duplicate pages, category rankings wobble, and new products take a long time to be indexed. It is one of the most common technical findings in [ecommerce SEO](/services/complete-ecommerce-management) audits of larger stores."
+        ]
+      },
+      {
+        "heading": "Decide which filter pages deserve indexing",
+        "paragraphs": [
+          "Some filtered pages match genuine searches. If people search for a specific brand within a category, or a product type with a defining attribute, a dedicated page can rank and sell. The test is demand plus substance: is there real search interest, and does the page hold enough products to be a satisfying result? Both need to be true.",
+          "Pages that pass the test should be treated as real landing pages: a clean URL, a unique title and heading, a short introduction, and internal links from the parent category. This is the same thinking behind our [category page SEO guide](/blog/ecommerce-category-page-seo). A filtered page you want indexed should look deliberate, not accidental."
+        ],
+        "bullets": [
+          "Index: high demand combinations with plenty of products and a unique title.",
+          "Canonicalise: minor variations that shoppers use but nobody searches for.",
+          "Block from crawling: sorting options, price ranges and multi-select combinations.",
+          "Never index: empty results, single product filters and session-based URLs."
+        ]
+      },
+      {
+        "heading": "Canonical tags for minor variations",
+        "paragraphs": [
+          "For variations that are useful to shoppers but not worth indexing, a canonical tag pointing to the main category page tells search engines which version counts. This consolidates ranking signals onto the page you actually want to rank. Google's [canonicalisation guidance](https://developers.google.com/search/docs/crawling-indexing/canonicalization) explains how it chooses between duplicate URLs when you do not specify.",
+          "Canonicals are a hint, not an order, and they work best when the pages are genuinely similar. If a filtered page shows a very different product set, a canonical to the parent may be ignored. That is another reason to reserve indexing for combinations with real demand and treat the rest consistently."
+        ]
+      },
+      {
+        "heading": "Control crawling of low value combinations",
+        "paragraphs": [
+          "Sorting parameters, price sliders and multi-select filters almost never match searches, so search engines do not need to crawl them. Robots.txt rules can block those URL patterns, provided your URLs follow a predictable structure. Google's advice on [URL structure](https://developers.google.com/search/docs/crawling-indexing/url-structure) is worth reading before you write those rules, because a sloppy pattern can block pages you care about.",
+          "Be careful with the order of operations. Blocking a URL in robots.txt prevents crawling, which also prevents search engines from seeing a noindex tag or canonical on that page. For pages already indexed that you want removed, allow crawling first with a noindex instruction, then block once they drop out. Rushing this sequence is a classic way to leave duplicate pages stuck in the index."
+        ]
+      },
+      {
+        "heading": "Keep the shopping experience intact",
+        "paragraphs": [
+          "None of this requires making filters worse for customers. Shoppers can still filter by size, colour and price exactly as before. The changes sit underneath: which URLs search engines crawl, which they index, and which page gets the credit. Test the store thoroughly after any change, especially pagination, because filters and page numbers interact in ways that surprise people.",
+          "Review the setup whenever the catalogue changes significantly. A filter combination that held three products last year might hold fifty now and deserve its own page. Treat faceted navigation as ongoing housekeeping, like the checks in our [ecommerce SEO tips](/blog/ecommerce-seo-tips), rather than a one-time project."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Should filter pages be indexed?",
+        "a": "Only the combinations that match real search demand and contain enough products to satisfy a visitor. Those pages should be built properly with unique titles and introductions. All other combinations should canonicalise to the parent category or be blocked from crawling, so they do not dilute your main pages."
+      },
+      {
+        "q": "Is noindex or robots.txt better for filter URLs?",
+        "a": "They do different jobs. Noindex removes a page from search results but still requires crawling to be seen. Robots.txt stops crawling, which saves crawl budget but also hides any noindex or canonical on the page. For already indexed duplicates, use noindex first, then block crawling once they are out."
+      },
+      {
+        "q": "Can faceted navigation hurt a small store?",
+        "a": "Yes, though the scale is smaller. Even a modest catalogue can generate hundreds of duplicate filter URLs, which is enough to confuse indexing on a young site. The same rules apply: index deliberate combinations, canonicalise minor variations and block sorting and price parameters."
+      },
+      {
+        "q": "How do I know which filters people search for?",
+        "a": "Check Search Console queries for your category pages, look at your own site search data, and test likely combinations in a keyword tool. If shoppers repeatedly filter by an attribute and search engines show demand for that phrasing, the combination is a candidate for its own page."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Google Search Central: What is URL canonicalisation",
+        "url": "https://developers.google.com/search/docs/crawling-indexing/canonicalization"
+      },
+      {
+        "label": "Google Search Central: URL structure best practices",
+        "url": "https://developers.google.com/search/docs/crawling-indexing/url-structure"
+      },
+      {
+        "label": "Google Search Central: SEO starter guide",
+        "url": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide"
+      }
+    ],
+    "relatedService": {
+      "label": "See our ecommerce SEO service",
+      "href": "/services/complete-ecommerce-management"
+    }
+  },
+  {
+    "slug": "what-should-an-seo-report-include",
+    "image": "/blog/monthly-seo-report-metrics.webp",
+    "imageAlt": "A clean report dashboard with a rising line chart, bar charts and a magnifying glass checking the metrics",
+    "title": "What a Monthly SEO Report Should Include (and What to Ignore)",
+    "seoTitle": "What Should an SEO Report Include?",
+    "metaDescription": "A useful monthly SEO report shows work done, rankings, traffic, conversions and next steps. Here is what to ask for, and the vanity metrics to ignore.",
+    "excerpt": "If your SEO report is a pile of charts with no explanation, you are not being reported to, you are being decorated. Here is what a useful report contains.",
+    "category": "SEO",
+    "keyword": "what should an seo report include",
+    "publishDate": "2027-01-05",
+    "readingMinutes": 6,
+    "intro": [
+      "A monthly SEO report should answer four questions in plain language: what work was done, what changed as a result, what it means for the business, and what happens next month. Rankings, traffic and conversions belong in it, but only with context. A chart without an explanation is decoration, not reporting.",
+      "I have seen reports from other providers that clients forwarded to me, full of impressive looking graphs that said nothing about whether the phone rang more often. This guide sets out what to ask for, whether your SEO is done by an agency, a freelancer or your own team, and which numbers you can safely ignore."
+    ],
+    "keyTakeaways": [
+      "Start with work completed: pages improved, content published, links earned.",
+      "Report rankings for agreed keywords, with movement explained rather than just shown.",
+      "Traffic matters most when split by landing page and tied to enquiries or sales.",
+      "Conversions are the point; everything else is a leading indicator.",
+      "Every report should end with next steps and anything blocking progress."
+    ],
+    "sections": [
+      {
+        "heading": "Work completed, in plain language",
+        "paragraphs": [
+          "The first section should list what was actually done: pages rewritten, technical fixes shipped, articles published, links placed with their URLs. This is the part you are paying for, so it should be specific enough to check. Vague lines about ongoing optimisation tell you nothing and cannot be verified.",
+          "If link building is part of the retainer, ask for the live URLs of placements, not just counts. A [managed link building](/managed-link-building) report that hides the actual pages is a warning sign we discuss in our guide to [how much link building costs](/blog/how-much-does-link-building-cost). You should always be able to click through and see what you bought."
+        ]
+      },
+      {
+        "heading": "Rankings with context",
+        "paragraphs": [
+          "Ranking reports should track an agreed set of keywords that match what you sell and where you sell it, measured consistently month to month. Movement should be explained: a drop after a site change, a gain after new content, a competitor entering the results. Positions also vary by location and device, so treat single day snapshots with suspicion and look at the trend.",
+          "Be wary of reports padded with keywords nobody searches for, chosen because they rank easily. Ranking first for a phrase with no demand is worth nothing. The keyword list itself is worth reviewing every few months against what customers actually type, which is the same discipline as keyword research done properly."
+        ],
+        "bullets": [
+          "Agreed target keywords tied to services or products, not vanity phrases.",
+          "Month on month movement with a short explanation for big changes.",
+          "Visibility across the whole keyword set, not just a few winners.",
+          "Honest reporting of drops, with a plan to address them."
+        ]
+      },
+      {
+        "heading": "Traffic that connects to the business",
+        "paragraphs": [
+          "Organic traffic is useful when it is broken down by landing page, so you can see which pages attract visitors and whether those pages are the ones that generate enquiries. Total sessions going up while your service pages stay flat is not progress, it is usually a blog post doing well. That can be valuable, but the report should say which it is.",
+          "Search Console data belongs here too: impressions, clicks and average position for your important queries, straight from Google. It is free, it is the closest thing to ground truth, and any provider should be happy to show it. If you do not have access to your own Search Console and analytics accounts, fix that before anything else."
+        ]
+      },
+      {
+        "heading": "Conversions are the point",
+        "paragraphs": [
+          "Enquiries, calls, bookings and sales from organic search are the numbers that justify the spend. Tracking is not always perfect, especially for phone calls, but a report that never mentions conversions is avoiding the only question that matters. Even a simple count of form submissions and tracked calls, compared month on month, changes the conversation.",
+          "This also keeps expectations honest. SEO builds over months, and early reports will mostly show work done and leading indicators moving. That is normal. What is not normal is a year of reports with rising charts and no change in enquiries. Our guide to [how many backlinks you need to rank](/blog/how-many-backlinks-do-i-need-to-rank) makes the same point about judging effort by outcomes."
+        ]
+      },
+      {
+        "heading": "Vanity metrics and next steps",
+        "paragraphs": [
+          "Domain scores from third party tools, total backlink counts with no quality check, and social follower numbers are the usual padding. They are not meaningless in every context, but they do not show whether SEO is working, and they are easy to inflate. If a report leads with them, ask what changed for rankings, traffic and enquiries instead.",
+          "A good report ends with next month's plan and anything blocking progress: approvals needed, content waiting on you, technical issues your developer must fix. That turns the report into a working document rather than a receipt. If your current provider cannot explain their report in a ten minute call, the report is the problem, and possibly the provider too. Our [SEO service](/services/seo) reports are built around the four questions at the top of this guide."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "How often should SEO be reported?",
+        "a": "Monthly suits most businesses. SEO moves slowly enough that weekly reports mostly show noise, and quarterly reports leave problems unaddressed for too long. Monthly reporting with a short call to explain the numbers gives you oversight without drowning you in charts."
+      },
+      {
+        "q": "What if rankings go down one month?",
+        "a": "Ask why, and expect a specific answer. Algorithm updates, competitor activity, site changes and seasonal demand all move rankings. A single month dip with an explanation and a response plan is normal. Repeated drops with no explanation are a reason to question the work."
+      },
+      {
+        "q": "Should I have access to my own analytics?",
+        "a": "Yes, always. Search Console and analytics should sit under accounts you own, with your provider given access. If a provider insists on reporting only from their own tools and will not share raw data, you cannot verify anything they tell you."
+      },
+      {
+        "q": "Are domain authority scores useful in reports?",
+        "a": "Only as rough context. Scores like Domain Authority and Domain Rating are third party estimates, not Google metrics, and they can rise while your rankings and enquiries fall. A report that celebrates a score increase without showing business results is showing you the wrong thing."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Google Search Central: SEO starter guide",
+        "url": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide"
+      },
+      {
+        "label": "Google Search Central: Creating helpful, reliable, people-first content",
+        "url": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content"
+      },
+      {
+        "label": "Google Search Central: Spam policies for Google web search",
+        "url": "https://developers.google.com/search/docs/essentials/spam-policies"
+      }
+    ],
+    "relatedService": {
+      "label": "See our SEO service",
+      "href": "/services/seo"
+    }
+  },
+  {
+    "slug": "tiered-link-building",
+    "image": "/blog/tiered-link-building-layers.webp",
+    "imageAlt": "A layered pyramid of website pages linking upwards through a middle layer to one top page",
+    "title": "Tiered Link Building: What It Is, How It Works and the Risk",
+    "seoTitle": "Tiered Link Building: How It Works and Risks",
+    "metaDescription": "Tiered link building points links at your links to boost them. Here is how the layers work, why sellers use it, and where the risk really sits for your site.",
+    "excerpt": "Tiered link building is sold as a clever way to strengthen your backlinks. Here is what the layers actually are, and why the risk usually outweighs the gain.",
+    "category": "Link Building",
+    "keyword": "tiered link building",
+    "publishDate": "2027-01-06",
+    "readingMinutes": 6,
+    "intro": [
+      "Tiered link building means building links to the pages that link to you, in layers. Your website sits at the top. Tier one links point directly at your site, usually from guest posts or similar placements. Tier two links point at those tier one pages to strengthen them, and tier three links point at tier two. The idea is to pass more authority up the chain while keeping the weakest links at a distance from your site.",
+      "You will meet this term in cheap link packages, where it is presented as sophisticated. Sometimes it is used carefully. More often it is a way to inflate link counts with low quality placements. This guide explains how it works, where the risk sits, and what to do instead."
+    ],
+    "keyTakeaways": [
+      "Tier one links point at your site; lower tiers point at the pages linking to you.",
+      "The aim is to strengthen tier one pages without exposing your site to weak links.",
+      "In practice, lower tiers are usually bulk, low quality links that add little.",
+      "Google treats link schemes as spam regardless of how many layers hide them.",
+      "One strong, relevant link beats a pyramid of weak ones."
+    ],
+    "sections": [
+      {
+        "heading": "How the layers are supposed to work",
+        "paragraphs": [
+          "Imagine a guest post on a decent blog linking to your service page. That is tier one. If other pages link to that guest post, it may become stronger and pass more value to you. Those are tier two. Tier three links then point at the tier two pages. Sellers argue the distance protects your site, because the spammiest links never touch your domain directly.",
+          "The logic is not entirely imaginary. Links do pass value through pages, which is why internal linking works. The problem is what fills the lower tiers in real packages: automated blog comments, forum profiles, article directories and other bulk placements that exist only to be counted. Weak pages linking to weak pages add very little, however neatly the pyramid is drawn."
+        ]
+      },
+      {
+        "heading": "Why sellers like it",
+        "paragraphs": [
+          "Tiered packages let a seller advertise huge link numbers at a low price. A package promising hundreds of links sounds substantial until you learn that only a handful point at your site and the rest point at each other. The reporting looks busy, the cost to deliver is tiny, and the buyer struggles to judge quality because the structure is deliberately complicated.",
+          "Compare that with straightforward [link building](/link-building), where every placement is a real page you can open, read and judge. Transparency is the difference. If a provider cannot show you the exact pages linking to your site and explain why each one is there, the structure is hiding something."
+        ],
+        "bullets": [
+          "Ask how many links point directly at your site, not at other links.",
+          "Ask to see the tier one pages before you pay.",
+          "Be suspicious of packages sold mainly on total link count.",
+          "Check whether lower tiers are automated bulk placements."
+        ]
+      },
+      {
+        "heading": "Where the risk sits",
+        "paragraphs": [
+          "Google's [spam policies](https://developers.google.com/search/docs/essentials/spam-policies) treat link schemes as a violation whether the links point at your site or at pages built to support it. Layers do not make a scheme invisible; they make it more obviously engineered. If tier one pages are part of an obvious network, the risk lands on your site anyway, because those are the links pointing at you.",
+          "There is also a practical risk. Tier one pages built only for links tend to disappear, get deindexed or fill up with other buyers' links. When they do, whatever value the pyramid was supposed to pass evaporates. Our guide to [toxic backlinks](/blog/what-is-a-toxic-backlink) explains how to judge whether links you already have are worth worrying about."
+        ]
+      },
+      {
+        "heading": "Is there a legitimate version?",
+        "paragraphs": [
+          "Supporting a genuinely good piece of content with promotion is normal marketing. If you publish a strong guest article or a digital PR story, sharing it, linking to it from your own relevant pages and earning further mentions all help it perform. That is not tiered link building in the package sense; it is simply promoting good content, and every link involved would pass a quality check on its own.",
+          "The dividing line is intent and quality. Links built to help real readers find real content are fine. Links built in bulk to manipulate rankings, hidden behind layers, are the scheme Google describes. Our explainer on [white hat link building](/blog/what-is-white-hat-link-building) sets out where that line sits in practice."
+        ]
+      },
+      {
+        "heading": "What to do instead",
+        "paragraphs": [
+          "Spend the budget on fewer, better tier one links: relevant sites with real readers, sensible placement and natural anchor text. Then support your own pages with internal links so the value spreads where you need it. That approach is slower to describe in a sales page and much easier to verify, which is exactly why honest providers prefer it.",
+          "If you are comparing packages, judge them by the pages you can inspect. Browse real publisher sites through [our websites list](/websites), check relevance and traffic, and ask what each placement costs and why. A short list of links you understand beats a pyramid you cannot."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Is tiered link building against Google's rules?",
+        "a": "Building links in layers to manipulate rankings falls under Google's link scheme policy, even if the weakest links do not point directly at your site. Promoting genuinely good content so real readers find it is different. The distinction is whether the links exist for readers or only for rankings."
+      },
+      {
+        "q": "Do tier two links strengthen tier one links?",
+        "a": "In principle, a page with good links pointing to it can pass more value onward. In practice, tier two links in cheap packages are bulk, low quality placements that add very little. The theory is sound; the typical execution is not."
+      },
+      {
+        "q": "How can I tell if a package uses tiered links?",
+        "a": "Ask how many links point directly at your website and ask to see those pages. If the headline number is hundreds but only a few links touch your domain, the rest are lower tiers. Reputable providers will show you placements and explain each one."
+      },
+      {
+        "q": "What should I buy instead of a tiered package?",
+        "a": "Fewer placements on relevant sites with real audiences, where you can see the page, the placement and the anchor text before paying. Support them with good internal linking on your own site. It costs more per link and delivers value you can actually verify."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Google Search Central: Spam policies for Google web search",
+        "url": "https://developers.google.com/search/docs/essentials/spam-policies"
+      },
+      {
+        "label": "Google Search Central: Qualify outbound links",
+        "url": "https://developers.google.com/search/docs/crawling-indexing/qualify-outbound-links"
+      },
+      {
+        "label": "Google Search Central: SEO starter guide",
+        "url": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide"
+      }
+    ],
+    "relatedService": {
+      "label": "See our link building service",
+      "href": "/link-building"
+    }
+  },
+  {
+    "slug": "what-are-editorial-links",
+    "image": "/blog/editorial-link-publication.webp",
+    "imageAlt": "An online article page with one highlighted green hyperlink in the body text and an editorial checkmark badge",
+    "title": "What Are Editorial Links? Why They Are the Links Worth Having",
+    "seoTitle": "What Are Editorial Links? A Plain Guide",
+    "metaDescription": "Editorial links are links a publisher chooses to add because your content helps their readers. Here is why they matter and how to earn more of them honestly.",
+    "excerpt": "Editorial links are the links every SEO strategy claims to want. Here is what makes a link editorial, why it carries weight, and how to earn them.",
+    "category": "Guest Posting",
+    "keyword": "what are editorial links",
+    "publishDate": "2027-01-07",
+    "readingMinutes": 6,
+    "intro": [
+      "An editorial link is a link a publisher adds to their content because it genuinely helps their readers, chosen by an editor or writer rather than placed by the site being linked to. A journalist citing your research, a blogger recommending your guide, or a trade publication referencing your service are all editorial links. Nobody bought the placement and nobody inserted it themselves.",
+      "They are the links search engines value most, because they represent an independent vote of confidence. They are also the hardest to get at scale, which is why so much of the link building industry imitates them. This guide explains what makes a link editorial, how it differs from other link types, and how to earn more of them."
+    ],
+    "keyTakeaways": [
+      "Editorial links are chosen by the publisher because the destination helps readers.",
+      "They carry weight because they are independent, relevant and hard to fake at scale.",
+      "Guest posts can be editorial when the content is genuinely useful and properly reviewed.",
+      "Paid placements should be labelled; unlabelled paid links are not editorial.",
+      "Earning editorial links means publishing things worth citing and telling the right people."
+    ],
+    "sections": [
+      {
+        "heading": "What makes a link editorial",
+        "paragraphs": [
+          "Three things: choice, context and independence. The publisher chose to add the link. It sits inside relevant content where a reader would naturally click it. And the decision was theirs, made for their audience rather than because you paid for that specific placement. A link meeting those tests is editorial whether it points to a homepage, a guide or a product page.",
+          "Anchor text usually reflects this. Editorial anchors read like part of a sentence, use a brand name, or describe the destination plainly. Repeated exact match commercial anchors across many sites are a sign of placement, not editorial choice, which is why our [anchor text guide](/blog/what-is-anchor-text) treats natural wording as the standard."
+        ]
+      },
+      {
+        "heading": "Editorial links versus other link types",
+        "paragraphs": [
+          "A directory listing you submitted yourself is not editorial, even on a good directory. A forum signature is not editorial. A paid placement is not editorial, and Google asks for paid links to be qualified with the appropriate attribute, as its guidance on [qualifying outbound links](https://developers.google.com/search/docs/crawling-indexing/qualify-outbound-links) sets out. None of these links are automatically worthless, but they do not carry the same independent endorsement.",
+          "Guest posts sit in the middle. A [guest post](/guest-posts) written to a publication's standards, reviewed by an editor and published because it serves their readers has an editorial character, even though you pitched it. A thin article placed on a site that publishes anything for a fee does not. The difference is visible the moment you read the site, which is why judging the publication matters more than the label."
+        ],
+        "bullets": [
+          "Editorial: a trade magazine cites your guide in its own article.",
+          "Editorial in spirit: a guest article an editor reviewed and chose to publish.",
+          "Not editorial: a paid placement, however well written the surrounding copy.",
+          "Not editorial: links you placed yourself in comments, profiles or directories."
+        ]
+      },
+      {
+        "heading": "Why search engines value them",
+        "paragraphs": [
+          "Links work as signals because they are hard to earn honestly. An editorial link from a relevant, trusted publication tells a search engine that an independent party found your content worth sending readers to. That is a stronger signal than a link you arranged, and it is why a handful of editorial links often outperforms a large pile of placed ones.",
+          "This is also why schemes that imitate editorial links attract penalties. Google's [spam policies](https://developers.google.com/search/docs/essentials/spam-policies) target link schemes precisely because they fake this endorsement. The closer a tactic gets to manufacturing editorial looking links at scale, the more risk it carries for the site receiving them."
+        ]
+      },
+      {
+        "heading": "How to earn editorial links",
+        "paragraphs": [
+          "Start by publishing things worth citing: original data, clear guides, tools, or a genuinely expert view on a question your industry argues about. Then tell the people who write about your topic. Journalists, bloggers and editors cannot cite what they have never seen, so outreach is part of earning links, not a separate trick. Our guide to [finding guest post opportunities](/blog/how-to-find-guest-post-opportunities) covers how to identify the right publications.",
+          "Relationships compound. A publication that has cited you once and found the experience easy will consider you again. Respond quickly to requests for comment, provide usable quotes and facts, and never make an editor regret linking to you by changing the destination page into a sales pitch afterwards."
+        ]
+      },
+      {
+        "heading": "A realistic place in your strategy",
+        "paragraphs": [
+          "Pure editorial link earning is slow, so most businesses combine it with legitimate outreach based placements: guest articles on real publications, digital PR, and partnerships. The goal is a profile that looks like what it is, a business being talked about by relevant sites. If every link you have was bought last month with identical anchors, no label will save the pattern.",
+          "Judge opportunities by the publication first. Read recent articles, check whether real readers would visit, and ask whether you would be proud to show the link to a customer. If the answer is yes, it is the right kind of link, whether it arrived through a pitch, a [guest post](/blog/what-is-a-guest-post) or a journalist finding you on their own."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Are guest post links editorial links?",
+        "a": "They can be close, when the article is written for the publication's readers, reviewed by an editor and published on merit. They are not editorial when the site publishes anything for a fee with no review. Judge the publication and the process, not the label in the sales pitch."
+      },
+      {
+        "q": "Do editorial links have to be dofollow?",
+        "a": "No. Editorial describes how the link was chosen, not its attribute. Some publications qualify outbound links as a matter of policy, and those links can still send readers and support your reputation. An unqualified link from a relevant publication is generally the strongest form, but attribute alone does not define quality."
+      },
+      {
+        "q": "How many editorial links do I need?",
+        "a": "There is no target number. A few relevant editorial links from trusted sites in your niche usually matter more than a large volume of placed links. Focus on earning links from publications your customers actually read, and let the count follow from that."
+      },
+      {
+        "q": "Can I buy editorial links?",
+        "a": "If you pay for a specific placement, it is a paid link rather than an editorial one, and it should be labelled accordingly. You can pay for the work of outreach, content and digital PR that earns editorial coverage, which is a different thing from buying the link itself."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Google Search Central: Qualify outbound links",
+        "url": "https://developers.google.com/search/docs/crawling-indexing/qualify-outbound-links"
+      },
+      {
+        "label": "Google Search Central: Spam policies for Google web search",
+        "url": "https://developers.google.com/search/docs/essentials/spam-policies"
+      },
+      {
+        "label": "Google Search Central: Creating helpful, reliable, people-first content",
+        "url": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content"
+      }
+    ],
+    "relatedService": {
+      "label": "See our guest posting service",
+      "href": "/guest-posts"
     }
   }
 ];
