@@ -335,7 +335,16 @@ export default function ManagedPage() {
               <Link href="/link-building">Link building</Link> is easy to
               start and hard to run well. These are the operational problems
               that land on anyone doing it themselves, and what a managed
-              campaign absorbs.
+              campaign absorbs. That care matters because{" "}
+              <a
+                href="https://developers.google.com/search/docs/essentials/spam-policies"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Google&apos;s spam policies
+              </a>{" "}
+              treat links created mainly to manipulate rankings as link spam,
+              so quality checks are not optional.
             </p>
           </div>
           <div className="grid grid-3">
@@ -356,9 +365,18 @@ export default function ManagedPage() {
             <span className="eyebrow">The Service</span>
             <h2>Every layer of the campaign, covered.</h2>
             <p>
-              Not an agency layer over someone else's work. One team runs
+              Not an agency layer over someone else&apos;s work. One team runs
               every operational layer between your brief and a live,
-              verified link.
+              verified link. Anchor text is planned to stay descriptive and
+              relevant, in line with{" "}
+              <a
+                href="https://developers.google.com/search/docs/crawling-indexing/links-crawlable"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Google&apos;s link best practices
+              </a>
+              .
             </p>
           </div>
           <div className="grid grid-3">
@@ -431,7 +449,17 @@ export default function ManagedPage() {
             <h2>Your budget is your link budget.</h2>
             <p>
               Three tiles are the whole pricing model. Everything else is
-              detail we agree in your plan.
+              detail we agree in your plan. For context,{" "}
+              <a
+                href="https://ahrefs.com/blog/buy-backlinks/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Ahrefs&apos; outreach study
+              </a>{" "}
+              found paid guest posts averaged $77.80 across 180 sites and
+              paid niche edits $361.44 across 450 sites, which is why
+              per-placement approval matters before budget is committed.
             </p>
           </div>
           <div className="grid grid-3">
@@ -454,6 +482,15 @@ export default function ManagedPage() {
             <p>
               Two layers of defence on every placement: strict checks before
               a link is made, and a replacement promise after it goes live.
+              Link attributes are checked against{" "}
+              <a
+                href="https://developers.google.com/search/docs/crawling-indexing/qualify-outbound-links"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Google&apos;s guidance on qualifying outbound links
+              </a>
+              , including sponsored for paid placements.
             </p>
           </div>
           <div className="grid grid-3">
