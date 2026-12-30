@@ -172,7 +172,7 @@ export default function LinkBuildingPage() {
           <div className="section-head">
             <span className="eyebrow">Link Types</span>
             <h2>Three ways we build your links.</h2>
-            <p>Most campaigns mix <Link href="/guest-posts">guest posts</Link> and <Link href="/niche-edits">niche edits</Link> (our guide explains <Link href="/blog/what-are-niche-edits">what niche edits are</Link>). If you want it fully handled, the <Link href="/managed-link-building">managed service</Link> runs the whole program for you.</p>
+            <p>Most campaigns mix <Link href="/guest-posts">guest posts</Link> and <Link href="/niche-edits">niche edits</Link> (our guide explains <Link href="/blog/what-are-niche-edits">what niche edits are</Link>). If you want it fully handled, the <Link href="/managed-link-building">managed service</Link> runs the whole program for you. New to the basics? Our guide on <Link href="/blog/how-to-build-backlinks">how to build backlinks</Link> walks through the process step by step.</p>
           </div>
           <div className="grid grid-3">
             {types.map((t) => (
@@ -191,7 +191,7 @@ export default function LinkBuildingPage() {
           <div className="section-head">
             <span className="eyebrow">Quality Checks</span>
             <h2>Checked before placement. Covered after it.</h2>
-            <p>A link is only worth buying if the site behind it is real. These six checks run on <Link href="/websites">every publisher</Link> before it is ever proposed to you.</p>
+            <p>A link is only worth buying if the site behind it is real. These six checks run on <Link href="/websites">every publisher</Link> before it is ever proposed to you. That caution is deliberate: <a href="https://developers.google.com/search/docs/essentials/spam-policies" target="_blank" rel="noopener noreferrer">Google&apos;s spam policies</a> treat links created mainly to manipulate rankings as link spam, so relevance and editorial quality are not optional extras.</p>
           </div>
           <div className="grid grid-3">
             {checks.map((c) => (
@@ -209,8 +209,21 @@ export default function LinkBuildingPage() {
           <div className="section-head">
             <span className="eyebrow">What Is Included</span>
             <h2>Everything inside a link building order.</h2>
-            <p>No stripped-back version and no upsell ladder. This is the full scope, agreed with you before work starts.</p>
+            <p>No stripped-back version and no upsell ladder. This is the full scope, agreed with you before work starts. As <a href="https://ahrefs.com/blog/link-building/" target="_blank" rel="noopener noreferrer">Ahrefs&apos; link building guide</a> puts it, links from relevant pages on authoritative websites have the most influence on rankings, which is why every placement below is sourced and checked by hand.</p>
           </div>
+          <figure style={{ margin: "0 0 30px" }}>
+            <img
+              src="/blog/link-building-live-link-report-sample.webp"
+              alt="Sample SEODilated live-link report showing host page, anchor text, placement type and live status for each link"
+              width={1200}
+              height={675}
+              loading="lazy"
+              className="blog-hero-img"
+            />
+            <figcaption style={{ marginTop: 10, fontSize: 14, color: "var(--muted)" }}>
+              A sample of the live-link report layout. Every row links to the exact live URL, so each placement can be opened and verified.
+            </figcaption>
+          </figure>
           <ul className="check-list">
             {included.map((item) => (
               <li className="check-item" key={item.title}>
@@ -230,6 +243,7 @@ export default function LinkBuildingPage() {
           <div className="section-head">
             <span className="eyebrow">How It Works</span>
             <h2>Four steps, brief to live link.</h2>
+            <p>Anchor text is agreed with you at the strategy step, kept descriptive and relevant in line with <a href="https://developers.google.com/search/docs/crawling-indexing/links-crawlable" target="_blank" rel="noopener noreferrer">Google&apos;s link best practices</a>, so the finished profile reads naturally.</p>
           </div>
           <div className="grid grid-4">
             {steps.map((s) => (
@@ -271,6 +285,7 @@ export default function LinkBuildingPage() {
           <div className="section-head">
             <span className="eyebrow">Common Questions</span>
             <h2>Asked about link building.</h2>
+            <p>On attributes: <a href="https://developers.google.com/search/docs/crawling-indexing/qualify-outbound-links" target="_blank" rel="noopener noreferrer">Google&apos;s guidance on qualifying outbound links</a> asks publishers to mark paid placements with rel=&quot;sponsored&quot;, which is why some quality sites only offer that option.</p>
           </div>
           <div className="faq-list">
             {faqs.map((f) => (
