@@ -158,7 +158,7 @@ export default function GuestPostsPage() {
           <div className="section-head">
             <span className="eyebrow">Why Guest Posts Work</span>
             <h2>One placement, four kinds of value.</h2>
-            <p>A well-placed <Link href="/blog/what-is-a-guest-post">guest post</Link> is not just a link. It is authority, audience and brand trust arriving in a single placement. For links inside existing articles instead, see our <Link href="/niche-edits">niche edits service</Link>.</p>
+            <p>A well-placed <Link href="/blog/what-is-a-guest-post">guest post</Link> is not just a link. It is authority, audience and brand trust arriving in a single placement. <a href="https://ahrefs.com/blog/guest-blogging/" target="_blank" rel="noopener noreferrer">Ahrefs&apos; guest blogging guide</a> lists the same benefits for the writer: building links, exposing the brand to a new audience and building reputation. For links inside existing articles instead, see our <Link href="/niche-edits">niche edits service</Link>.</p>
           </div>
           <div className="grid grid-2">
             {benefits.map((b) => (
@@ -176,8 +176,19 @@ export default function GuestPostsPage() {
           <div className="section-head">
             <span className="eyebrow">What Is Included</span>
             <h2>Every guest post order includes all of this.</h2>
-            <p><Link href="/websites">Publisher sourcing</Link>, writing, placement, verification and reporting sit in one price per placement, quoted before you pay.</p>
+            <p><Link href="/websites">Publisher sourcing</Link>, writing, placement, verification and reporting sit in one price per placement, quoted before you pay. Anchor text is kept descriptive and relevant, following <a href="https://developers.google.com/search/docs/crawling-indexing/links-crawlable" target="_blank" rel="noopener noreferrer">Google&apos;s link best practices</a>.</p>
           </div>
+          <figure style={{ margin: "0 0 30px" }}>
+            <img
+              src="/blog/guest-posts-published-placement-example.webp"
+              alt="Example of a published guest post placement showing the article headline, guest author byline, in-article link and author bio"
+              width={1200}
+              height={675}
+              loading="lazy"
+              className="blog-hero-img"
+            />
+            <figcaption>Illustration: a rendered mock-up of a published guest post placement, not a screenshot.</figcaption>
+          </figure>
           <ul className="check-list">
             {included.map((item) => (
               <li className="check-item" key={item.title}>
@@ -197,6 +208,7 @@ export default function GuestPostsPage() {
           <div className="section-head">
             <span className="eyebrow">How It Works</span>
             <h2>From brief to live guest post in four steps.</h2>
+            <p>Every article is written for the publisher&apos;s readers first. Under <a href="https://developers.google.com/search/docs/essentials/spam-policies" target="_blank" rel="noopener noreferrer">Google&apos;s spam policies</a>, links created primarily to manipulate search rankings are link spam, so relevance and editorial quality come before the link.</p>
           </div>
           <div className="grid grid-4">
             {steps.map((s) => (
@@ -253,6 +265,7 @@ export default function GuestPostsPage() {
           <div className="section-head">
             <span className="eyebrow">Common Questions</span>
             <h2>Asked about guest posts.</h2>
+            <p>Where a publisher marks a paid placement with a sponsored attribute, that follows <a href="https://developers.google.com/search/docs/crawling-indexing/qualify-outbound-links" target="_blank" rel="noopener noreferrer">Google&apos;s guidance on qualifying outbound links</a>, and we tell you before the link goes live.</p>
           </div>
           <div className="faq-list">
             {faqs.map((f) => (
