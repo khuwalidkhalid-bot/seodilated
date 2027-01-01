@@ -162,7 +162,7 @@ export default function AeoPage() {
           <div className="section-head">
             <span className="eyebrow">Why AEO, Why Now</span>
             <h2>Search changed. The answer is the new ranking.</h2>
-            <p>Three shifts made AEO a service in its own right, separate from <Link href="/services/seo">the SEO work</Link> that still matters underneath it.</p>
+            <p>Three shifts made AEO a service in its own right, separate from <Link href="/services/seo">the SEO work</Link> that still matters underneath it. <a href="https://developers.google.com/search/docs/appearance/ai-features" target="_blank" rel="noopener noreferrer">Google&apos;s AI features guidance</a> says its generative AI features are rooted in core Search ranking systems and retrieve pages from the Search index, while <a href="https://platform.openai.com/docs/bots" target="_blank" rel="noopener noreferrer">OpenAI&apos;s crawler documentation</a> warns that sites opted out of OAI-SearchBot will not be shown in ChatGPT search answers.</p>
           </div>
           <div className="grid grid-3">
             {shifts.map((s) => (
@@ -207,7 +207,7 @@ export default function AeoPage() {
           <div className="section-head">
             <span className="eyebrow">What Is Included</span>
             <h2>Everything inside an AEO engagement.</h2>
-            <p>Audit, content, entity work and <Link href="/link-building">mentions</Link> in one scope, led by a specialist certified by Semrush in AI Search Essentials and Off-Page SEO.</p>
+            <p>Audit, content, entity work and <Link href="/link-building">mentions</Link> in one scope, led by a specialist certified by Semrush in AI Search Essentials and Off-Page SEO. That mix matters because <a href="https://ahrefs.com/blog/where-does-chatgpt-get-its-information/" target="_blank" rel="noopener noreferrer">Ahrefs&apos; study of 4,000 ChatGPT answers</a> found 59% of citations for brand questions went to company websites, so your own pages and brand facts carry real weight.</p>
           </div>
           <ul className="check-list">
             {included.map((item) => (
@@ -228,6 +228,7 @@ export default function AeoPage() {
           <div className="section-head">
             <span className="eyebrow">How It Works</span>
             <h2>Four steps to answer visibility.</h2>
+            <p>The same process sits behind our <Link href="/services/geo">GEO service</Link> for generated answers, and our guide on <Link href="/blog/how-to-appear-in-chatgpt-answers">how to appear in ChatGPT answers</Link> walks through the checks in detail.</p>
           </div>
           <div className="grid grid-4">
             {steps.map((s) => (
